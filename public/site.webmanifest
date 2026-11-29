@@ -1,0 +1,23 @@
+{
+  "name": "BridgingTheGap.eu.com",
+  "short_name": "BridgingTheGap",
+  "description": "A collaboration of integration architects creating a simple, vendor-agnostic guide to integration architecture.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fafafa",
+  "theme_color": "#fafafa",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

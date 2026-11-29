@@ -4,13 +4,25 @@ export const SITE_LOGO = `${SITE_URL}/logo.webp`
 // 1200x630 share card for pages without their own image
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.png`
 
-// Brand identity used in schema.org structured data (page titles keep using SITE_NAME)
-export const BRAND_NAME = 'Bridging the Gap'
-export const BRAND_ALTERNATE_NAMES = ['BridgingTheGap', 'bridgingthegap.eu.com']
+// One brand name everywhere (SITE_NAME); these are other spellings people search for
+export const BRAND_ALTERNATE_NAMES = ['Bridging the Gap', 'BridgingTheGap']
 export const BRAND_URL = `${SITE_URL}/`
+export const SITE_DESCRIPTION =
+  'BridgingTheGap.eu.com is a collaboration of integration architects working together to create a simple guide to integration architecture'
+
+// Official profiles: tells search engines these accounts belong to the same organization
+export const BRAND_PROFILES = [
+  'https://www.youtube.com/@BridgingTheGap-eu-com',
+  'https://github.com/BridgingTheGapEuCom',
+  'https://discord.gg/xgBaEU9kf'
+]
+
+// Stable id so every page's structured data points at the same organization
+export const ORGANIZATION_ID = `${SITE_URL}/#organization`
 
 export const PUBLISHER_SCHEMA = {
   '@type': 'Organization',
+  '@id': ORGANIZATION_ID,
   name: SITE_NAME,
   url: BRAND_URL,
   logo: { '@type': 'ImageObject', url: SITE_LOGO }

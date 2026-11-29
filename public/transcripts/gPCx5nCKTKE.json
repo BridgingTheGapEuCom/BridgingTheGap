@@ -1,0 +1,5787 @@
+[
+  {
+    "startTime": 64.71,
+    "person": "Karol",
+    "text": " Good morning, good afternoon, and good evening, everybody, wherever you are, and whatever time zone you're watching us from, and welcome to another episode of Loosely Coupled by Bridging the Gap."
+  },
+  {
+    "startTime": 74.57,
+    "person": "Karol",
+    "text": " My name is Karol Skrzymowski, and I'll be your host this afternoon, because for many reasons,"
+  },
+  {
+    "startTime": 80.25,
+    "person": "Karol",
+    "text": " we're doing this on a Saturday afternoon instead of the typical Wednesday evening, and today"
+  },
+  {
+    "startTime": 85.27,
+    "person": "Karol",
+    "text": " I have, as always, some coffee with me, just to get my brain going, and before we jump"
+  },
+  {
+    "startTime": 90.79,
+    "person": "Karol",
+    "text": " into the live stream, a few, few, few, few, few advertisements, that being, if you're"
+  },
+  {
+    "startTime": 96.85,
+    "person": "Karol",
+    "text": " new here, and you haven't subscribed to our YouTube channel, this is a QR code for you,"
+  },
+  {
+    "startTime": 102.19,
+    "person": "Karol",
+    "text": " scan it, run it, and you're basically subscribed."
+  },
+  {
+    "startTime": 105.95,
+    "person": "Karol",
+    "text": " Now, other than that, we have upcoming events at Bridging the Gap."
+  },
+  {
+    "startTime": 110.51,
+    "person": "Karol",
+    "text": " There will be a lot, lot, lot more events coming in 2027."
+  },
+  {
+    "startTime": 115.91,
+    "person": "Karol",
+    "text": " We're going to be planning workshops, webinars, alongside Loosely Coupled as well, so check it out with this QR code right here, and then lastly, we have a community Discord, so if you want to chat with us, not only me, but also all the other folks that are behind Bridging the Gap, pop on in."
+  },
+  {
+    "startTime": 135.47,
+    "person": "Karol",
+    "text": " Maybe we can collaborate, do something fun together."
+  },
+  {
+    "startTime": 138.15,
+    "person": "Karol",
+    "text": " Why not?"
+  },
+  {
+    "startTime": 139.43,
+    "person": "Karol",
+    "text": " There's always an option."
+  },
+  {
+    "startTime": 141.37,
+    "person": "Karol",
+    "text": " And, today, hey, we're talking about exactly what we just, what I just advertised."
+  },
+  {
+    "startTime": 146.25,
+    "person": "Karol",
+    "text": " We're talking about building communities, and specifically, we're talking about building successful communities of practise, and who better to talk about this with than Emily Webber, the author of Building Successful Communities of Practise, and an organisational consultant."
+  },
+  {
+    "startTime": 162.99,
+    "person": "Karol",
+    "text": " Emily, welcome to Loosely Coupled."
+  },
+  {
+    "startTime": 165.35,
+    "person": "Emily",
+    "text": " Hi, thank you for having me."
+  },
+  {
+    "startTime": 168.99,
+    "person": "Karol",
+    "text": " Emily, tell us a little bit about yourself, and, well, this is the second edition, right?"
+  },
+  {
+    "startTime": 173.55,
+    "person": "Karol",
+    "text": " So, you already wrote this book, what, 10 years ago?"
+  },
+  {
+    "startTime": 176.43,
+    "person": "Emily",
+    "text": " 10 years ago, yeah, yeah."
+  },
+  {
+    "startTime": 178.15,
+    "person": "Karol",
+    "text": " All right, so what's the story, and why the second edition?"
+  },
+  {
+    "startTime": 183.09,
+    "person": "Emily",
+    "text": " Well, so, a little bit about myself, I'm an organisational consultant."
+  },
+  {
+    "startTime": 188.37,
+    "person": "Emily",
+    "text": " As you said, I've been working mostly in tech and digital organisations, and mostly in government for the last many years."
+  },
+  {
+    "startTime": 198.21,
+    "person": "Emily",
+    "text": " And I've been working as an independent consultant for 12 years now."
+  },
+  {
+    "startTime": 201.15,
+    "person": "Emily",
+    "text": " I think my company just turned 12."
+  },
+  {
+    "startTime": 203.89,
+    "person": "Emily",
+    "text": " But I've always, I think I've always been kind of dabbling in bringing people together around things that they care about."
+  },
+  {
+    "startTime": 212.25,
+    "person": "Emily",
+    "text": " So, I've been, like, when I was, lived in a block of flats, I bought, got a residence association together, kind of did some campaigning against some things that we didn't want to happen, those kind of things."
+  },
+  {
+    "startTime": 225.07,
+    "person": "Emily",
+    "text": " And I've always believed, I also, yeah, I set up a community website, actually, for that area of London that I used to live in, because I always believed that we're better together."
+  },
+  {
+    "startTime": 234.19,
+    "person": "Emily",
+    "text": " But one thing that I found, I, years ago, I was working for an organisation that was about 40 people."
+  },
+  {
+    "startTime": 243.07,
+    "person": "Emily",
+    "text": " And 40 people in an organisation is a kind of a magic number, where everybody kind of knows each other, and can talk to each other really easily."
+  },
+  {
+    "startTime": 254.39,
+    "person": "Emily",
+    "text": " And I moved from there to an organisation that was about 300 people."
+  },
+  {
+    "startTime": 258.75,
+    "person": "Emily",
+    "text": " And I've gone from knowing everyone to, like, knowing that there were other people that did the same role as me, but not really knowing how to talk to them, or find them, or, you know, get their advice, and that kind of thing."
+  },
+  {
+    "startTime": 271.65,
+    "person": "Emily",
+    "text": " And that, I mean, I was there a little while, I was there for a little while, when somebody said to me, wouldn't it be really good if, I was a delivery manager there, that was Government Digital Service, someone said, wouldn't it be really good if we got the delivery managers together?"
+  },
+  {
+    "startTime": 284.89,
+    "person": "Emily",
+    "text": " And I said, well, why don't we?"
+  },
+  {
+    "startTime": 288.17,
+    "person": "Emily",
+    "text": " And that's kind of where my, I guess, where I started out my kind of professional communities of practise life."
+  },
+  {
+    "startTime": 296.89,
+    "person": "Emily",
+    "text": " And that was in 2013, probably."
+  },
+  {
+    "startTime": 305.59,
+    "person": "Emily",
+    "text": " And it's kind of, and it's kind of gone on from there."
+  },
+  {
+    "startTime": 308.25,
+    "person": "Emily",
+    "text": " So then I wrote a book about, the first book in 2016, after my work at Government Digital Service, and then some subsequent work at some other government organisations as well."
+  },
+  {
+    "startTime": 320.89,
+    "person": "Emily",
+    "text": " And that was a kind of a handbook, really, I guess, to start in community practise."
+  },
+  {
+    "startTime": 325.55,
+    "person": "Emily",
+    "text": " And 10 years on, I've been working with lots of different organisations, and there's some things that I would change about the first book."
+  },
+  {
+    "startTime": 333.59,
+    "person": "Emily",
+    "text": " There's lots of things that I've learned since then."
+  },
+  {
+    "startTime": 335.45,
+    "person": "Emily",
+    "text": " And there's lots of changes that have happened in that space, just generally."
+  },
+  {
+    "startTime": 341.29,
+    "person": "Emily",
+    "text": " So I thought that was time to update it."
+  },
+  {
+    "startTime": 343.97,
+    "person": "Karol",
+    "text": " Looking at the time span, the first edition was in what, 2016?"
+  },
+  {
+    "startTime": 350.61,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 350.91,
+    "person": "Karol",
+    "text": " 15?"
+  },
+  {
+    "startTime": 351.43,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 351.65,
+    "person": "Karol",
+    "text": " And we had COVID in the meantime, massive digitalisation of the workspace, remote work became the default."
+  },
+  {
+    "startTime": 362.31,
+    "person": "Karol",
+    "text": " Now it's more of a hybrid work for most companies, but it's still, a lot of people are working majorly remotely, not in the offices."
+  },
+  {
+    "startTime": 370.39,
+    "person": "Karol",
+    "text": " So this actually made a lot more challenges to keep communities alive, because we used to meet in the office, that was perfect, to keep those relationships, know people, et cetera."
+  },
+  {
+    "startTime": 383.15,
+    "person": "Karol",
+    "text": " When we're working completely remotely, digitally, you probably emit a large number of those interactions that happen organically, right?"
+  },
+  {
+    "startTime": 393.81,
+    "person": "Karol",
+    "text": " And you do mention those interactions, organic interactions in the book, as a quite substantial element of communities of practise, that this needs to happen, these organic interactions one by one, or by a coffee machine, or whatever, so that people can get to know each other and relate to the topics that they are actually handling in their work life, right?"
+  },
+  {
+    "startTime": 420.09,
+    "person": "Emily",
+    "text": " Yes."
+  },
+  {
+    "startTime": 422.17,
+    "person": "Emily",
+    "text": " Although, I kind of look at it like this."
+  },
+  {
+    "startTime": 424.29,
+    "person": "Emily",
+    "text": " So obviously, the way that we work in terms of in the office, out of the office hybrid has changed for a lot of people."
+  },
+  {
+    "startTime": 432.33,
+    "person": "Emily",
+    "text": " For some organisations, that's been the case the whole time."
+  },
+  {
+    "startTime": 436.23,
+    "person": "Emily",
+    "text": " And for a lot of the government organisations that I've worked with, they've always been fairly distributed anyway."
+  },
+  {
+    "startTime": 443.03,
+    "person": "Emily",
+    "text": " So they'll have five different offices around the UK, for example."
+  },
+  {
+    "startTime": 448.97,
+    "person": "Emily",
+    "text": " So some of that isn't new."
+  },
+  {
+    "startTime": 450.67,
+    "person": "Emily",
+    "text": " But I think it's always worth looking at companies that are natively distributed."
+  },
+  {
+    "startTime": 458.13,
+    "person": "Emily",
+    "text": " So if you look at Automatic, for example, the way that they talk about how they stay connected is they've always been fully remote, but they have a get together once a year where everybody has this great kind of energising time, where they get together for a number of days, somewhere nice, and talk with each other."
+  },
+  {
+    "startTime": 479.69,
+    "person": "Emily",
+    "text": " And they talk about that kind of fuelling the connections that keeps them going for the rest of the year."
+  },
+  {
+    "startTime": 485.97,
+    "person": "Emily",
+    "text": " And there's some things that I wrote on my blog, which is emilyweber.co.uk, a while ago about this idea about, you know, there's real value in things like serendipity and the, you know, waiting outside a meeting room, chatting to someone, all the kind of things that used to kind of come for free."
+  },
+  {
+    "startTime": 506.97,
+    "person": "Emily",
+    "text": " And I don't think they were necessarily free, but they're thought of as free."
+  },
+  {
+    "startTime": 510.33,
+    "person": "Emily",
+    "text": " And it feels like we're still not."
+  },
+  {
+    "startTime": 512.67,
+    "person": "Emily",
+    "text": " Most organisations still aren't saying, well, that stuff used to happen."
+  },
+  {
+    "startTime": 516.69,
+    "person": "Emily",
+    "text": " And we have building managers and we have people that look after that space."
+  },
+  {
+    "startTime": 519.35,
+    "person": "Emily",
+    "text": " But we don't necessarily have someone that looks after this non-physical space."
+  },
+  {
+    "startTime": 525.19,
+    "person": "Emily",
+    "text": " Like there isn't a serendipity officer in an organisation, which I kind of feel like there should be."
+  },
+  {
+    "startTime": 531.43,
+    "person": "Emily",
+    "text": " Who's like making sure those connections happen."
+  },
+  {
+    "startTime": 535.67,
+    "person": "Emily",
+    "text": " But I think there are, I think it's possible to create connections and create serendipity without being in a physical space as well."
+  },
+  {
+    "startTime": 550.15,
+    "person": "Karol",
+    "text": " We are actually trying to do this at Bridging the Gap because the core team of Bridging the Gap is fully distributed."
+  },
+  {
+    "startTime": 559.45,
+    "person": "Karol",
+    "text": " So I'm living in the Netherlands."
+  },
+  {
+    "startTime": 561.71,
+    "person": "Karol",
+    "text": " Radek, the other co-founder, is living in Spain."
+  },
+  {
+    "startTime": 564.89,
+    "person": "Karol",
+    "text": " Two other members, Dominik and Hubert, are living in Poland, but one of them is in Warsaw."
+  },
+  {
+    "startTime": 570.15,
+    "person": "Karol",
+    "text": " The other one is in the city 200 kilometres away."
+  },
+  {
+    "startTime": 574.11,
+    "person": "Karol",
+    "text": " At least they work in the same company, so that's easier for them."
+  },
+  {
+    "startTime": 576.67,
+    "person": "Karol",
+    "text": " And then the fifth member is living in Germany."
+  },
+  {
+    "startTime": 582.73,
+    "person": "Karol",
+    "text": " So that makes it difficult, but on that note of substituting the physical space, at the beginning of this year I attended a conference in the US that was completely digital."
+  },
+  {
+    "startTime": 598.47,
+    "person": "Karol",
+    "text": " But they provided a 2D map, like a game map, of a space where people could actually walk around and explore and talk to other people and join different rooms, like physically walk in the map space."
+  },
+  {
+    "startTime": 615.43,
+    "person": "Karol",
+    "text": " And we actually have an office for Bridging the Gap that is exactly that."
+  },
+  {
+    "startTime": 620.07,
+    "person": "Karol",
+    "text": " We use Work Adventure, which is an open source project."
+  },
+  {
+    "startTime": 623.07,
+    "person": "Karol",
+    "text": " They have a SaaS platform."
+  },
+  {
+    "startTime": 624.89,
+    "person": "Karol",
+    "text": " You can get an office for yourself if you want to distribute it."
+  },
+  {
+    "startTime": 627.83,
+    "person": "Karol",
+    "text": " And we stopped holding all meetings on Google Meet."
+  },
+  {
+    "startTime": 631.37,
+    "person": "Karol",
+    "text": " Instead, we hold all the meetings in the office."
+  },
+  {
+    "startTime": 634.97,
+    "person": "Karol",
+    "text": " We actually literally spawn in the office at the entrance, walk into the meeting room."
+  },
+  {
+    "startTime": 640.59,
+    "person": "Karol",
+    "text": " My avatar is sitting there by the desk somewhere in the office, and when people come in for the meeting, they just pop by me and say, hey, we have a meeting, come on."
+  },
+  {
+    "startTime": 648.99,
+    "person": "Karol",
+    "text": " We just walk into the meeting room and have a meeting and discuss stuff."
+  },
+  {
+    "startTime": 653.59,
+    "person": "Karol",
+    "text": " And this has been going on for a month now, and it's actually quite fun."
+  },
+  {
+    "startTime": 658.87,
+    "person": "Karol",
+    "text": " Because then the conversations actually happen outside of the meeting space."
+  },
+  {
+    "startTime": 663.61,
+    "person": "Karol",
+    "text": " Then we just sit elsewhere and just have a chat like one-on-one or so."
+  },
+  {
+    "startTime": 668.51,
+    "person": "Karol",
+    "text": " But that also means we do have those chats over WhatsApp, over a quick Google Meet if needed, etc., depending on what we're doing."
+  },
+  {
+    "startTime": 676.55,
+    "person": "Karol",
+    "text": " But that's a completely different story."
+  },
+  {
+    "startTime": 678.75,
+    "person": "Karol",
+    "text": " But it makes that possible, that if we log into that office, we can at any point in time just walk to another person's avatar and just chat."
+  },
+  {
+    "startTime": 688.29,
+    "person": "Karol",
+    "text": " If they're available at the moment."
+  },
+  {
+    "startTime": 689.99,
+    "person": "Karol",
+    "text": " If they're not on Google Distributor."
+  },
+  {
+    "startTime": 692.23,
+    "person": "Emily",
+    "text": " See who's around."
+  },
+  {
+    "startTime": 694.33,
+    "person": "Emily",
+    "text": " So I run a fully distributed meetup, which also has a community with it as well, and I've been running that for eight years now."
+  },
+  {
+    "startTime": 705.47,
+    "person": "Emily",
+    "text": " And I actually held an online conference, which sounds like, yeah, everyone was doing that."
+  },
+  {
+    "startTime": 710.93,
+    "person": "Emily",
+    "text": " So I held an online conference before the pandemic, so before everyone else had gone online."
+  },
+  {
+    "startTime": 716.47,
+    "person": "Emily",
+    "text": " And the meetup was online long before the pandemic started in 2018."
+  },
+  {
+    "startTime": 724.69,
+    "person": "Emily",
+    "text": " And there were kind of some principles in that that I don't necessarily see that other people have taken through."
+  },
+  {
+    "startTime": 730.47,
+    "person": "Emily",
+    "text": " But there's some real – so when I'm running my online community, there's some things that I always do."
+  },
+  {
+    "startTime": 737.73,
+    "person": "Emily",
+    "text": " There's some clear rules about things."
+  },
+  {
+    "startTime": 739.89,
+    "person": "Emily",
+    "text": " So it's people – there's a few hundred people."
+  },
+  {
+    "startTime": 743.33,
+    "person": "Emily",
+    "text": " It's not huge."
+  },
+  {
+    "startTime": 744.37,
+    "person": "Emily",
+    "text": " I actually often remove people from the community if they're not engaged in it anymore, that they're just – it's run on Slack."
+  },
+  {
+    "startTime": 751.87,
+    "person": "Emily",
+    "text": " So if they're just kind of there, but they're not actually engaged in any way."
+  },
+  {
+    "startTime": 757.25,
+    "person": "Emily",
+    "text": " But there's clear rules, like everyone has to have a profile photo, for example."
+  },
+  {
+    "startTime": 761.41,
+    "person": "Emily",
+    "text": " It's not like faceless – it's not faceless people."
+  },
+  {
+    "startTime": 765.29,
+    "person": "Emily",
+    "text": " And we do things like random coffees, and we have channels where people share."
+  },
+  {
+    "startTime": 769.69,
+    "person": "Emily",
+    "text": " I have a channel called Daily Outside Photo, which was started during the pandemic."
+  },
+  {
+    "startTime": 775.35,
+    "person": "Emily",
+    "text": " And the idea was to – it was during lockdown."
+  },
+  {
+    "startTime": 777.55,
+    "person": "Emily",
+    "text": " The idea was to get people to go outside, and they take a photo, and they share it on the channel."
+  },
+  {
+    "startTime": 782.67,
+    "person": "Emily",
+    "text": " And it just gets that kind of connection of like, oh, this is where I live."
+  },
+  {
+    "startTime": 786.17,
+    "person": "Emily",
+    "text": " This is where – like, this is what's going on around where I am."
+  },
+  {
+    "startTime": 790.31,
+    "person": "Emily",
+    "text": " And it creates those little moments where people just feel a little bit more connected to each other."
+  },
+  {
+    "startTime": 795.47,
+    "person": "Emily",
+    "text": " So then when we do meet, those – it's like that trust is already forming."
+  },
+  {
+    "startTime": 802.07,
+    "person": "Emily",
+    "text": " So it makes it much easier to have conversations."
+  },
+  {
+    "startTime": 804.87,
+    "person": "Karol",
+    "text": " You know, that's funny."
+  },
+  {
+    "startTime": 806.03,
+    "person": "Karol",
+    "text": " That's literally a page that I read today from your book."
+  },
+  {
+    "startTime": 814.17,
+    "person": "Karol",
+    "text": " Literally the coffee, the Slack, et cetera, that's literally what I read today while sitting at the swimming pool when my daughter was having classes."
+  },
+  {
+    "startTime": 825.21,
+    "person": "Karol",
+    "text": " Nice."
+  },
+  {
+    "startTime": 826.33,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 827.63,
+    "person": "Emily",
+    "text": " We do also meet once a year, which has only started."
+  },
+  {
+    "startTime": 831.59,
+    "person": "Emily",
+    "text": " We're about to meet year four of meeting."
+  },
+  {
+    "startTime": 835.21,
+    "person": "Emily",
+    "text": " Not everybody, but a bunch of us get together, which is great."
+  },
+  {
+    "startTime": 841.09,
+    "person": "Emily",
+    "text": " It just helps, again, helps kind of fuel those connections."
+  },
+  {
+    "startTime": 844.95,
+    "person": "Emily",
+    "text": " It means that people can have lunch together and things like that, which help community."
+  },
+  {
+    "startTime": 850.79,
+    "person": "Karol",
+    "text": " Is that, like, mostly people from U.K. or is that, like, people from all over the place?"
+  },
+  {
+    "startTime": 860.25,
+    "person": "Karol",
+    "text": " What's the community span, really?"
+  },
+  {
+    "startTime": 862.29,
+    "person": "Emily",
+    "text": " Yeah, it's mostly U.K. Mostly U.K., all right."
+  },
+  {
+    "startTime": 866.37,
+    "person": "Emily",
+    "text": " But there's some people from further afield as well."
+  },
+  {
+    "startTime": 871.29,
+    "person": "Emily",
+    "text": " It's also to do with – sometimes it's to do with time zones."
+  },
+  {
+    "startTime": 873.95,
+    "person": "Emily",
+    "text": " So this is another thing."
+  },
+  {
+    "startTime": 875.37,
+    "person": "Emily",
+    "text": " There's an element of accessibility, I guess, that I have always run meetups, even when I was running an in-person meetup over lunchtime."
+  },
+  {
+    "startTime": 886.63,
+    "person": "Emily",
+    "text": " So it will be 12.30 in the U.K. And I find that makes a big difference around who can actually come."
+  },
+  {
+    "startTime": 895.41,
+    "person": "Emily",
+    "text": " So if you're only running evening meetups, for example, it can often exclude people who have a lot of caretaking responsibilities, which in general excludes women more than it does men."
+  },
+  {
+    "startTime": 910.13,
+    "person": "Emily",
+    "text": " So you'll find if you only run evening meetups, it's easier for men to go."
+  },
+  {
+    "startTime": 916.23,
+    "person": "Emily",
+    "text": " So the lunchtime ones, I think, help with that."
+  },
+  {
+    "startTime": 919.57,
+    "person": "Emily",
+    "text": " But because it's lunchtime in the U.K., that obviously, I think, can affect who can come."
+  },
+  {
+    "startTime": 925.49,
+    "person": "Karol",
+    "text": " Yeah, we already stumbled into this problem, bridging the gap, because some of the people that want to be active members are literally spread across time zones."
+  },
+  {
+    "startTime": 935.97,
+    "person": "Karol",
+    "text": " So we, for example, have folks in Brazil that want to contribute, but they're way behind time-wise."
+  },
+  {
+    "startTime": 943.05,
+    "person": "Karol",
+    "text": " And we're reaching as far as India and Australia at times."
+  },
+  {
+    "startTime": 948.03,
+    "person": "Karol",
+    "text": " And that's also difficult, because if we're running loosely coupled in the evening, for them it's the middle of the night."
+  },
+  {
+    "startTime": 954.55,
+    "person": "Karol",
+    "text": " And that's difficult to participate in those live streams at times."
+  },
+  {
+    "startTime": 957.71,
+    "person": "Karol",
+    "text": " And same goes for webinars, trainings, workshops, all these aspects that are community-driven."
+  },
+  {
+    "startTime": 963.33,
+    "person": "Karol",
+    "text": " So we're thinking, OK, can we find some time to run it twice, once in the evening, once during the day, so that we can actually get those people from different time zones to attend."
+  },
+  {
+    "startTime": 975.57,
+    "person": "Karol",
+    "text": " Well, it's going to be still distributed, because the people from the time zones that cannot join in the evening will join mostly during the day, which is a lot of logistics."
+  },
+  {
+    "startTime": 986.57,
+    "person": "Karol",
+    "text": " But I find it worthwhile to try to figure out how to run it, but it's still a difficult aspect to manage."
+  },
+  {
+    "startTime": 994.89,
+    "person": "Karol",
+    "text": " If your community is contained within one time zone, that's a lot easier."
+  },
+  {
+    "startTime": 1000.89,
+    "person": "Karol",
+    "text": " Or if the difference is one hour in the time zone, like between UK and the Netherlands, there's one hour."
+  },
+  {
+    "startTime": 1008.09,
+    "person": "Karol",
+    "text": " That's manageable to schedule and have those people attend, for example, online."
+  },
+  {
+    "startTime": 1013.57,
+    "person": "Karol",
+    "text": " While if it's spanning across the globe, that's nightmarish logistics to deal with."
+  },
+  {
+    "startTime": 1019.71,
+    "person": "Karol",
+    "text": " So if we're looking at communities that are actually spanning globally, and there are companies like that, like SaaS companies that have offices, let's say Singapore, London, Netherlands, somewhere in Canada or something."
+  },
+  {
+    "startTime": 1035.85,
+    "person": "Karol",
+    "text": " And they need to cooperate, right?"
+  },
+  {
+    "startTime": 1038.85,
+    "person": "Karol",
+    "text": " So what would be, for example, to get people into a planner meeting, like the whole group, right?"
+  },
+  {
+    "startTime": 1046.53,
+    "person": "Karol",
+    "text": " What would be the rules to get that started, get that going?"
+  },
+  {
+    "startTime": 1054.47,
+    "person": "Emily",
+    "text": " And this is a challenge that one of my recent clients has had as well."
+  },
+  {
+    "startTime": 1059.73,
+    "person": "Emily",
+    "text": " And it's not just time zones, sometimes it's cultural as well."
+  },
+  {
+    "startTime": 1064.11,
+    "person": "Emily",
+    "text": " So I've had a client where they have offices in the UK and offices in India."
+  },
+  {
+    "startTime": 1070.97,
+    "person": "Emily",
+    "text": " And the culture of the different organisations at different places might be that some leaders in one location are much more supportive of people taking time out and taking part in communities in another place they might not be."
+  },
+  {
+    "startTime": 1088.01,
+    "person": "Emily",
+    "text": " And often, yeah, people will kind of go, well, it's easier to meet locally, so we meet locally."
+  },
+  {
+    "startTime": 1096.43,
+    "person": "Emily",
+    "text": " So sometimes it's like you've got to try harder to make it so that there are opportunities to meet."
+  },
+  {
+    "startTime": 1105.35,
+    "person": "Emily",
+    "text": " However, I think, and I talk about this in the book a bit, I'm always thinking about community size."
+  },
+  {
+    "startTime": 1113.79,
+    "person": "Emily",
+    "text": " And I think this is a real consideration as it feels to me like over the last 10 years, communities of practise, the concept has grown."
+  },
+  {
+    "startTime": 1125.27,
+    "person": "Emily",
+    "text": " So the organisations are trying to embed them because I think, hey, this is a good thing to do."
+  },
+  {
+    "startTime": 1130.35,
+    "person": "Emily",
+    "text": " There are good motives behind some of that and there are less good motives behind some of that as well."
+  },
+  {
+    "startTime": 1135.67,
+    "person": "Emily",
+    "text": " Like I've seen it's great when you're like, yeah, getting people together is great."
+  },
+  {
+    "startTime": 1140.67,
+    "person": "Emily",
+    "text": " It's going to help people work."
+  },
+  {
+    "startTime": 1142.33,
+    "person": "Emily",
+    "text": " It's going to help knowledge."
+  },
+  {
+    "startTime": 1143.35,
+    "person": "Emily",
+    "text": " It's going to help innovation."
+  },
+  {
+    "startTime": 1144.41,
+    "person": "Emily",
+    "text": " Great."
+  },
+  {
+    "startTime": 1145.23,
+    "person": "Emily",
+    "text": " And there are other organisations that definitely think, oh, if we get people together in communities of practise, somehow it's going to make more work happen."
+  },
+  {
+    "startTime": 1154.13,
+    "person": "Emily",
+    "text": " We get communities of practise, we get challenges, they do more work on top of their work, which is not a good approach."
+  },
+  {
+    "startTime": 1162.71,
+    "person": "Emily",
+    "text": " I believe that communities of practise will create things, but if your motives are to put them together to make them do stuff, that's not really going to happen."
+  },
+  {
+    "startTime": 1174.13,
+    "person": "Karol",
+    "text": " Right."
+  },
+  {
+    "startTime": 1174.95,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1175.47,
+    "person": "Karol",
+    "text": " So that kind of exploitive approach to the matter."
+  },
+  {
+    "startTime": 1180.17,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1180.57,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1181.03,
+    "person": "Karol",
+    "text": " I've seen that happen as well."
+  },
+  {
+    "startTime": 1182.83,
+    "person": "Karol",
+    "text": " People were expecting like magical productivity gains by putting people together."
+  },
+  {
+    "startTime": 1189.26,
+    "person": "Karol",
+    "text": " So by doing meetups, et cetera, and suddenly that they would bring new, for example, meetups that are spanning more than the company, that they will bring new employees in, that they will do improvements, that they would start making new products or whatever."
+  },
+  {
+    "startTime": 1207.05,
+    "person": "Karol",
+    "text": " And that usually backfires, at least from what I saw, that backfires as people losing trust in the organisation and losing interest in the community whatsoever and not participating, actually."
+  },
+  {
+    "startTime": 1223.77,
+    "person": "Karol",
+    "text": " So that's always a bad thing in that sense."
+  },
+  {
+    "startTime": 1228.57,
+    "person": "Karol",
+    "text": " And if you want to build relationships, that's not the way."
+  },
+  {
+    "startTime": 1231.19,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1232.41,
+    "person": "Emily",
+    "text": " And I believe communities that are mature communities will do a lot of those things."
+  },
+  {
+    "startTime": 1238.83,
+    "person": "Karol",
+    "text": " Yeah, for sure."
+  },
+  {
+    "startTime": 1241.07,
+    "person": "Emily",
+    "text": " But the focus really needs to be."
+  },
+  {
+    "startTime": 1243.85,
+    "person": "Emily",
+    "text": " So I often say to people, there are lots of benefits or there's five benefits I tend to talk about with communities of practise, which are number one of that is that it's a support network, like a trusted support network."
+  },
+  {
+    "startTime": 1260.19,
+    "person": "Emily",
+    "text": " And I think if you get nothing else from a community of practise, except that people feel connected to each other and supported by each other, that is successful, like that's fine."
+  },
+  {
+    "startTime": 1273.15,
+    "person": "Emily",
+    "text": " And I always think that for me, that's always a foundation of a community of practise, that people feel like they're connected to other people, which is really important in the workplace."
+  },
+  {
+    "startTime": 1283.03,
+    "person": "Emily",
+    "text": " There's lots of research about loneliness in the workplace and connection in the workplace and how when we're connected to people that we feel more motivated and happier."
+  },
+  {
+    "startTime": 1295.67,
+    "person": "Emily",
+    "text": " There is, who is it?"
+  },
+  {
+    "startTime": 1298.53,
+    "person": "Emily",
+    "text": " I'm right down here."
+  },
+  {
+    "startTime": 1299.85,
+    "person": "Emily",
+    "text": " Sean Aker wrote The Happiness Advantage, and that talks about investments in social connections, making people more resilient, basically, and able to deal with change, which is good for organisations because that makes organisations more resilient."
+  },
+  {
+    "startTime": 1317.11,
+    "person": "Emily",
+    "text": " And if people feel unconnected and unhappy, well, they're not going to be motivated to do good work and they might leave because they don't like the organisation."
+  },
+  {
+    "startTime": 1331.45,
+    "person": "Emily",
+    "text": " And there's also another research, which I've probably mentioned in the book, that Matthew Lieberman did around social pain."
+  },
+  {
+    "startTime": 1342.97,
+    "person": "Emily",
+    "text": " So they did some fMRI imaging around this, that when people feel like they're being rejected or not included, that kind of social pain, it lights up the same parts of the brain that physical pain does."
+  },
+  {
+    "startTime": 1359.35,
+    "person": "Emily",
+    "text": " So it's like it actually hurts us."
+  },
+  {
+    "startTime": 1363.71,
+    "person": "Emily",
+    "text": " If you look at, what's his book called?"
+  },
+  {
+    "startTime": 1368.81,
+    "person": "Emily",
+    "text": " I'm just going to have a quick look because it's gone out of my head."
+  },
+  {
+    "startTime": 1375.36,
+    "person": "Emily",
+    "text": " Social, it's called Social, there you go."
+  },
+  {
+    "startTime": 1378.6,
+    "person": "Karol",
+    "text": " Social, all right."
+  },
+  {
+    "startTime": 1381.76,
+    "person": "Emily",
+    "text": " It's called Social, Why Our Brains Are Wide To Connect."
+  },
+  {
+    "startTime": 1387.58,
+    "person": "Karol",
+    "text": " And the author?"
+  },
+  {
+    "startTime": 1389.54,
+    "person": "Emily",
+    "text": " Matthew Lieberman."
+  },
+  {
+    "startTime": 1391.54,
+    "person": "Karol",
+    "text": " Matthew Lieberman, OK."
+  },
+  {
+    "startTime": 1394.46,
+    "person": "Karol",
+    "text": " I'm asking because we often later note down all the specific books and share them otherwise, put them on the list for the library or so."
+  },
+  {
+    "startTime": 1409.56,
+    "person": "Karol",
+    "text": " And also Radek, who is always transcribing these, he always has a problem."
+  },
+  {
+    "startTime": 1414.38,
+    "person": "Karol",
+    "text": " What was that out of?"
+  },
+  {
+    "startTime": 1415.96,
+    "person": "Karol",
+    "text": " I can't really make it out."
+  },
+  {
+    "startTime": 1419.42,
+    "person": "Karol",
+    "text": " All right, Lieberman, OK."
+  },
+  {
+    "startTime": 1421.0,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1422.1,
+    "person": "Emily",
+    "text": " So I think that social connection at work is really important."
+  },
+  {
+    "startTime": 1426.86,
+    "person": "Emily",
+    "text": " And we know that if you've worked in an office, particularly if you're not having a good time, you tend to find people that you connect with and go for lunch and go for coffee and moan about, complain about your workplace."
+  },
+  {
+    "startTime": 1443.28,
+    "person": "Emily",
+    "text": " And it just helps you get through."
+  },
+  {
+    "startTime": 1444.66,
+    "person": "Karol",
+    "text": " I mean, I recognise the notion because personally, I'm in a field that is quite lonesome to the extent that integration architects are by far very rare in most organisations."
+  },
+  {
+    "startTime": 1462.72,
+    "person": "Karol",
+    "text": " We usually exist in extremely large organisations, which is what basically happens that basically there's one integration architect, maybe two of us."
+  },
+  {
+    "startTime": 1473.64,
+    "person": "Karol",
+    "text": " And then the rest of us is maybe an external team or two teams of integration developers that are just simply contracted help from an outside development vendor."
+  },
+  {
+    "startTime": 1485.54,
+    "person": "Karol",
+    "text": " And for that, the problem for my particular architecture niche is that integration architects are not exactly known because the field of architecture is a niche."
+  },
+  {
+    "startTime": 1500.92,
+    "person": "Karol",
+    "text": " So most architects don't really know."
+  },
+  {
+    "startTime": 1502.62,
+    "person": "Karol",
+    "text": " So my argument always is when I'm talking to management, it's like about 50% of architects that I talk to or work with have no idea what I do."
+  },
+  {
+    "startTime": 1512.12,
+    "person": "Karol",
+    "text": " Because they never were trained in the aspect of what I do."
+  },
+  {
+    "startTime": 1515.22,
+    "person": "Karol",
+    "text": " They have never heard about it."
+  },
+  {
+    "startTime": 1517.06,
+    "person": "Karol",
+    "text": " They associate integration architecture with building an API."
+  },
+  {
+    "startTime": 1521.68,
+    "person": "Karol",
+    "text": " That's the pinnacle of what they understand about integration architecture, which is the peak of the iceberg of what the field is."
+  },
+  {
+    "startTime": 1529.64,
+    "person": "Karol",
+    "text": " And that makes it a very lonely job from that perspective alone, because there's very few people that can actually relate to what we do professionally."
+  },
+  {
+    "startTime": 1538.12,
+    "person": "Karol",
+    "text": " And hence, this is also the motivation for bridging the gap to bring those people together so that they have somebody to relate to because at their companies, they probably will not have."
+  },
+  {
+    "startTime": 1548.76,
+    "person": "Karol",
+    "text": " Well, depending on the scale of the company, to give you an example, I did an RFP for Bank of Ireland some time ago."
+  },
+  {
+    "startTime": 1558.74,
+    "person": "Karol",
+    "text": " And they're immensely advanced in the field of integration to the extent that they have multiple integration architects."
+  },
+  {
+    "startTime": 1567.48,
+    "person": "Karol",
+    "text": " At that time, they had about 15 distinct dev teams working on integration, but their environment was humongous."
+  },
+  {
+    "startTime": 1574.36,
+    "person": "Karol",
+    "text": " So that's a lot of people that need to cover this."
+  },
+  {
+    "startTime": 1577.88,
+    "person": "Karol",
+    "text": " In there, those people actually have people to relate to."
+  },
+  {
+    "startTime": 1581.0,
+    "person": "Karol",
+    "text": " There's plenty of them."
+  },
+  {
+    "startTime": 1582.06,
+    "person": "Karol",
+    "text": " While in other organisations, well, two developers, one architect."
+  },
+  {
+    "startTime": 1587.86,
+    "person": "Karol",
+    "text": " That's it."
+  },
+  {
+    "startTime": 1588.54,
+    "person": "Karol",
+    "text": " That's pretty much it."
+  },
+  {
+    "startTime": 1589.96,
+    "person": "Karol",
+    "text": " And then all the political dependencies come to play, social dependencies come to play."
+  },
+  {
+    "startTime": 1595.4,
+    "person": "Karol",
+    "text": " Not everybody needs to like everybody."
+  },
+  {
+    "startTime": 1597.1,
+    "person": "Karol",
+    "text": " That's not feasible."
+  },
+  {
+    "startTime": 1598.66,
+    "person": "Karol",
+    "text": " And then that becomes a lonely job."
+  },
+  {
+    "startTime": 1601.48,
+    "person": "Karol",
+    "text": " Or, for example, what I encountered also some time ago, as an architect, I was told I'm not supposed to talk to the dev teams."
+  },
+  {
+    "startTime": 1608.96,
+    "person": "Karol",
+    "text": " Which I find personally crazy, ridiculous as a notion."
+  },
+  {
+    "startTime": 1614.0,
+    "person": "Karol",
+    "text": " But that was the organisational rule that if I'm an architect, I should not discuss architectural decisions with the devs."
+  },
+  {
+    "startTime": 1619.1,
+    "person": "Karol",
+    "text": " I should discuss them with other architects, where those architects have no idea what I'm talking about, because they have no expertise in my field."
+  },
+  {
+    "startTime": 1626.88,
+    "person": "Karol",
+    "text": " It's just, you know, these kinds of things, they disrupt relationships a lot."
+  },
+  {
+    "startTime": 1632.26,
+    "person": "Karol",
+    "text": " And then if I look at the public sector, in a lot of organisations in the public sector, the management style is often from mediaeval ages."
+  },
+  {
+    "startTime": 1641.96,
+    "person": "Karol",
+    "text": " And the tech stack and understanding of tech is, well, 10 to 20 years behind everybody else."
+  },
+  {
+    "startTime": 1648.12,
+    "person": "Karol",
+    "text": " And it makes it very difficult for people to actually thrive in these kind of environments."
+  },
+  {
+    "startTime": 1654.28,
+    "person": "Emily",
+    "text": " Yeah, and there's something about that, like, there's something, so I think I talk about this in the book about a sense of community."
+  },
+  {
+    "startTime": 1664.18,
+    "person": "Emily",
+    "text": " So there was some research done, I keep mentioning research, research done in the 80s by Macmillan and Chavez."
+  },
+  {
+    "startTime": 1671.28,
+    "person": "Emily",
+    "text": " And they talked about four elements that make up a sense of community."
+  },
+  {
+    "startTime": 1675.22,
+    "person": "Emily",
+    "text": " And I think these are really useful to apply to communities of practise or any community that you're running."
+  },
+  {
+    "startTime": 1681.34,
+    "person": "Emily",
+    "text": " And those four elements are membership."
+  },
+  {
+    "startTime": 1684.96,
+    "person": "Emily",
+    "text": " So clarity around who is involved."
+  },
+  {
+    "startTime": 1689.0,
+    "person": "Emily",
+    "text": " Influence, so that's influence over the community."
+  },
+  {
+    "startTime": 1693.88,
+    "person": "Emily",
+    "text": " The community having influence over members and members having influence over the community."
+  },
+  {
+    "startTime": 1697.46,
+    "person": "Emily",
+    "text": " So both ways."
+  },
+  {
+    "startTime": 1700.16,
+    "person": "Emily",
+    "text": " Fulfilment of needs."
+  },
+  {
+    "startTime": 1702.06,
+    "person": "Emily",
+    "text": " And this isn't, yeah, the community needs to meet some needs for people who want to take part."
+  },
+  {
+    "startTime": 1708.62,
+    "person": "Emily",
+    "text": " And those needs can be varied."
+  },
+  {
+    "startTime": 1710.54,
+    "person": "Emily",
+    "text": " And emotional connection is a really important part in sense of community."
+  },
+  {
+    "startTime": 1714.46,
+    "person": "Emily",
+    "text": " So these studies weren't, studies weren't about communities of practise."
+  },
+  {
+    "startTime": 1718.4,
+    "person": "Emily",
+    "text": " They were trying to understand what makes that kind of sense, that feeling that you have."
+  },
+  {
+    "startTime": 1723.74,
+    "person": "Emily",
+    "text": " And those are the four elements."
+  },
+  {
+    "startTime": 1724.88,
+    "person": "Karol",
+    "text": " Belonging, per se, right?"
+  },
+  {
+    "startTime": 1726.82,
+    "person": "Emily",
+    "text": " Yeah, exactly."
+  },
+  {
+    "startTime": 1727.86,
+    "person": "Emily",
+    "text": " And that emotional connection or shared history often brings people together."
+  },
+  {
+    "startTime": 1733.48,
+    "person": "Emily",
+    "text": " And you see really strong communities in places where people feel that they're fighting against something sometimes."
+  },
+  {
+    "startTime": 1741.28,
+    "person": "Emily",
+    "text": " So in the tech space, like, have you ever seen test communities?"
+  },
+  {
+    "startTime": 1744.52,
+    "person": "Emily",
+    "text": " Test communities always feel really strong."
+  },
+  {
+    "startTime": 1747.32,
+    "person": "Emily",
+    "text": " It's almost like testers feel like they're completely, the people at the end of the cycle that get everything dumped on them."
+  },
+  {
+    "startTime": 1757.86,
+    "person": "Emily",
+    "text": " They're very unhappy."
+  },
+  {
+    "startTime": 1758.64,
+    "person": "Emily",
+    "text": " So they congregate together and create these really strong, enthusiastic communities."
+  },
+  {
+    "startTime": 1764.32,
+    "person": "Karol",
+    "text": " I can relate."
+  },
+  {
+    "startTime": 1765.38,
+    "person": "Karol",
+    "text": " I worked with a lot of testers."
+  },
+  {
+    "startTime": 1766.84,
+    "person": "Karol",
+    "text": " They have that notion that they're the source of all problems in the organisation at times."
+  },
+  {
+    "startTime": 1772.46,
+    "person": "Karol",
+    "text": " Because they test things and they find problems."
+  },
+  {
+    "startTime": 1776.3,
+    "person": "Karol",
+    "text": " So they're not the problem solvers."
+  },
+  {
+    "startTime": 1780.04,
+    "person": "Karol",
+    "text": " They're the problem finders."
+  },
+  {
+    "startTime": 1781.32,
+    "person": "Karol",
+    "text": " And that gives them this kind of bad stigma where that's exactly their role."
+  },
+  {
+    "startTime": 1785.14,
+    "person": "Karol",
+    "text": " They're supposed to do that."
+  },
+  {
+    "startTime": 1787.86,
+    "person": "Karol",
+    "text": " They're protecting the organisation from failures in production."
+  },
+  {
+    "startTime": 1790.92,
+    "person": "Karol",
+    "text": " But for some reason, they're kind of viewed through that lens."
+  },
+  {
+    "startTime": 1794.52,
+    "person": "Karol",
+    "text": " Oh, they're solving problems together."
+  },
+  {
+    "startTime": 1797.3,
+    "person": "Emily",
+    "text": " Anyone that's at the end of the cycle that feels like they're holding things up."
+  },
+  {
+    "startTime": 1801.56,
+    "person": "Emily",
+    "text": " But you'll see that."
+  },
+  {
+    "startTime": 1803.16,
+    "person": "Emily",
+    "text": " So looking at that community and that shared history, that emotional connection, that we're kind of in it together."
+  },
+  {
+    "startTime": 1810.54,
+    "person": "Emily",
+    "text": " And sometimes if your community is faltering, it can be useful to find something that people care about and try and do something about it."
+  },
+  {
+    "startTime": 1821.2,
+    "person": "Emily",
+    "text": " So if you're in an organisation where everyone's like, oh, this process or this way we do stuff is just really awful."
+  },
+  {
+    "startTime": 1831.2,
+    "person": "Emily",
+    "text": " And it's really bugging us."
+  },
+  {
+    "startTime": 1832.94,
+    "person": "Emily",
+    "text": " Bringing people together around something like that can help kind of reinvigorate, re-energise."
+  },
+  {
+    "startTime": 1840.32,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1841.74,
+    "person": "Karol",
+    "text": " A common enemy, a common goal."
+  },
+  {
+    "startTime": 1846.38,
+    "person": "Karol",
+    "text": " Over centuries always brought people together."
+  },
+  {
+    "startTime": 1849.2,
+    "person": "Karol",
+    "text": " So this kind of is."
+  },
+  {
+    "startTime": 1850.84,
+    "person": "Karol",
+    "text": " But there is one problem I have with that because the common goal often very quickly turns to a common enemy."
+  },
+  {
+    "startTime": 1859.06,
+    "person": "Karol",
+    "text": " And that brings a lot of negativity into it."
+  },
+  {
+    "startTime": 1861.88,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1862.46,
+    "person": "Karol",
+    "text": " Which is then maybe works very well at first to bring people together."
+  },
+  {
+    "startTime": 1867.08,
+    "person": "Karol",
+    "text": " But in the end, it's rather destructive."
+  },
+  {
+    "startTime": 1870.12,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1870.78,
+    "person": "Karol",
+    "text": " So I see that as a humongous problem psychologically for later on, because it's good to start with, but then what next?"
+  },
+  {
+    "startTime": 1879.74,
+    "person": "Emily",
+    "text": " If you're turning that into action."
+  },
+  {
+    "startTime": 1882.12,
+    "person": "Emily",
+    "text": " So I've met communities of practise where they're like, oh, they just get together and complain about stuff."
+  },
+  {
+    "startTime": 1887.04,
+    "person": "Emily",
+    "text": " And that quickly, it doesn't last."
+  },
+  {
+    "startTime": 1890.78,
+    "person": "Emily",
+    "text": " Because you're like, oh God, I wouldn't do that."
+  },
+  {
+    "startTime": 1893.58,
+    "person": "Emily",
+    "text": " That's really negative."
+  },
+  {
+    "startTime": 1895.04,
+    "person": "Emily",
+    "text": " Every single time you come out of it feeling worse than when you went in."
+  },
+  {
+    "startTime": 1900.54,
+    "person": "Emily",
+    "text": " So I always think if there's something you want to find to work on together, but actually doing something with that, like turning that into action and changing something."
+  },
+  {
+    "startTime": 1911.84,
+    "person": "Emily",
+    "text": " Because, you know, we all feel good when we create something that makes things better."
+  },
+  {
+    "startTime": 1920.16,
+    "person": "Karol",
+    "text": " When we have agency over things, right?"
+  },
+  {
+    "startTime": 1923.58,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1924.06,
+    "person": "Emily",
+    "text": " Yeah, exactly."
+  },
+  {
+    "startTime": 1926.72,
+    "person": "Karol",
+    "text": " I think that sense of agency is something that a modern workplace at times still lacks."
+  },
+  {
+    "startTime": 1933.88,
+    "person": "Karol",
+    "text": " I mean, looking at the, let's say, corporate America model that is often portrayed in movies, etc."
+  },
+  {
+    "startTime": 1940.94,
+    "person": "Karol",
+    "text": " There was no sense of agency in people."
+  },
+  {
+    "startTime": 1943.56,
+    "person": "Karol",
+    "text": " They just had to be robots."
+  },
+  {
+    "startTime": 1945.08,
+    "person": "Karol",
+    "text": " And that is often something that we also see in organisations that they're just cogs in the, you know, grinding in the machine."
+  },
+  {
+    "startTime": 1954.06,
+    "person": "Karol",
+    "text": " But more and more, there are organisations that recognise that people really need agency and that they have to do things."
+  },
+  {
+    "startTime": 1963.28,
+    "person": "Karol",
+    "text": " So I'm always a little baffled by the notion of the consulting company that I work with."
+  },
+  {
+    "startTime": 1970.84,
+    "person": "Karol",
+    "text": " It's like you do things first, then ask for forgiveness rather than ask for permission and do later."
+  },
+  {
+    "startTime": 1978.08,
+    "person": "Karol",
+    "text": " So you have that agency."
+  },
+  {
+    "startTime": 1979.8,
+    "person": "Karol",
+    "text": " So we often do all sorts of things nobody ever agreed to just for the sake of trying, doing them."
+  },
+  {
+    "startTime": 1986.84,
+    "person": "Karol",
+    "text": " And we have the sense of agency."
+  },
+  {
+    "startTime": 1988.64,
+    "person": "Karol",
+    "text": " And through that, we also build a sense of belonging to topics."
+  },
+  {
+    "startTime": 1992.64,
+    "person": "Karol",
+    "text": " If we're getting somewhere with that, if this is picked up, being brought further, etc."
+  },
+  {
+    "startTime": 1998.62,
+    "person": "Karol",
+    "text": " That makes it that makes it a very nice emotional attachment to it."
+  },
+  {
+    "startTime": 2003.36,
+    "person": "Karol",
+    "text": " Right."
+  },
+  {
+    "startTime": 2005.84,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 2008.52,
+    "person": "Emily",
+    "text": " So I was going to say on communities of practise, and this is something that I I'm often talking about clients with."
+  },
+  {
+    "startTime": 2015.94,
+    "person": "Emily",
+    "text": " You can't like there is a real element with communities of practise that they are membership, they're member owned and they are informal."
+  },
+  {
+    "startTime": 2024.06,
+    "person": "Emily",
+    "text": " And so you can create the conditions for them, but you shouldn't be creating them for people."
+  },
+  {
+    "startTime": 2033.44,
+    "person": "Emily",
+    "text": " If you're creating them, you can create them with people and create that co-ownership so that people do feel invested in them and want to carry them on and do great things with them."
+  },
+  {
+    "startTime": 2046.88,
+    "person": "Karol",
+    "text": " I think the largest community like that that I ever saw is the async API community."
+  },
+  {
+    "startTime": 2052.84,
+    "person": "Karol",
+    "text": " They're very this is an open source."
+  },
+  {
+    "startTime": 2055.32,
+    "person": "Karol",
+    "text": " It's informal."
+  },
+  {
+    "startTime": 2056.0,
+    "person": "Karol",
+    "text": " And at the same time, they're they're really member owned and member driven to the extent that the original creator of async API."
+  },
+  {
+    "startTime": 2067.34,
+    "person": "Karol",
+    "text": " He stepped down from the community entirely and allowed the community to run itself by their own means without him being involved."
+  },
+  {
+    "startTime": 2075.7,
+    "person": "Karol",
+    "text": " Which I found at first I found that was surprising."
+  },
+  {
+    "startTime": 2078.4,
+    "person": "Karol",
+    "text": " But then I realised that it was like actually brilliant."
+  },
+  {
+    "startTime": 2080.82,
+    "person": "Karol",
+    "text": " That was actually great."
+  },
+  {
+    "startTime": 2082.18,
+    "person": "Karol",
+    "text": " And relieved him of a lot of stress because of that."
+  },
+  {
+    "startTime": 2085.46,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 2085.9,
+    "person": "Karol",
+    "text": " And the community persisted."
+  },
+  {
+    "startTime": 2087.26,
+    "person": "Karol",
+    "text": " So that's that's that's a sign of some sort of a maturity, I suppose."
+  },
+  {
+    "startTime": 2092.12,
+    "person": "Emily",
+    "text": " Yeah, definitely."
+  },
+  {
+    "startTime": 2093.26,
+    "person": "Emily",
+    "text": " A self-sustaining community."
+  },
+  {
+    "startTime": 2098.04,
+    "person": "Karol",
+    "text": " Okay."
+  },
+  {
+    "startTime": 2098.3,
+    "person": "Karol",
+    "text": " We talked about one of the benefits of support network, but you said five benefits."
+  },
+  {
+    "startTime": 2105.44,
+    "person": "Emily",
+    "text": " Five benefits."
+  },
+  {
+    "startTime": 2106.9,
+    "person": "Karol",
+    "text": " What are the other four?"
+  },
+  {
+    "startTime": 2109.54,
+    "person": "Emily",
+    "text": " I will tell you."
+  },
+  {
+    "startTime": 2110.94,
+    "person": "Emily",
+    "text": " So I obviously I've seen this from a lot of things."
+  },
+  {
+    "startTime": 2118.24,
+    "person": "Emily",
+    "text": " I've seen this with a lot of communities over the years."
+  },
+  {
+    "startTime": 2122.72,
+    "person": "Emily",
+    "text": " And I think people inherently know this stuff."
+  },
+  {
+    "startTime": 2127.62,
+    "person": "Emily",
+    "text": " It's always it's always good to to write it out."
+  },
+  {
+    "startTime": 2129.68,
+    "person": "Emily",
+    "text": " So the five benefits I talk about."
+  },
+  {
+    "startTime": 2131.04,
+    "person": "Emily",
+    "text": " So one is support network."
+  },
+  {
+    "startTime": 2132.24,
+    "person": "Emily",
+    "text": " And that gives us confidence to change."
+  },
+  {
+    "startTime": 2135.28,
+    "person": "Emily",
+    "text": " The second is that they bridge knowledge."
+  },
+  {
+    "startTime": 2138.66,
+    "person": "Emily",
+    "text": " So they join up knowledge."
+  },
+  {
+    "startTime": 2140.4,
+    "person": "Emily",
+    "text": " They join up ideas."
+  },
+  {
+    "startTime": 2143.22,
+    "person": "Emily",
+    "text": " And there's crucially in that bridging knowledge."
+  },
+  {
+    "startTime": 2147.34,
+    "person": "Emily",
+    "text": " I think it's useful to think about the difference between what's explicit knowledge and what's tacit knowledge."
+  },
+  {
+    "startTime": 2153.4,
+    "person": "Emily",
+    "text": " So explicit knowledge is the stuff that you can write down."
+  },
+  {
+    "startTime": 2156.42,
+    "person": "Emily",
+    "text": " It doesn't change very often."
+  },
+  {
+    "startTime": 2157.8,
+    "person": "Emily",
+    "text": " So, you know, it could be documentation."
+  },
+  {
+    "startTime": 2160.78,
+    "person": "Emily",
+    "text": " It could be stuff on a wiki."
+  },
+  {
+    "startTime": 2163.64,
+    "person": "Emily",
+    "text": " So around my eyes, everyone hates the wiki."
+  },
+  {
+    "startTime": 2166.7,
+    "person": "Emily",
+    "text": " It's the things it could be manuals."
+  },
+  {
+    "startTime": 2169.2,
+    "person": "Emily",
+    "text": " That kind of stuff."
+  },
+  {
+    "startTime": 2170.64,
+    "person": "Emily",
+    "text": " But there's this huge amount of knowledge that's shared through conversation, through problem solving, through things that you can't write down because they change or they're too they're not explainable in text maybe."
+  },
+  {
+    "startTime": 2187.66,
+    "person": "Emily",
+    "text": " And that happens through just people talking to each other and sharing."
+  },
+  {
+    "startTime": 2192.6,
+    "person": "Emily",
+    "text": " I think there's a huge just on that."
+  },
+  {
+    "startTime": 2195.14,
+    "person": "Emily",
+    "text": " There's a huge questions around when we think about AI because AI, OK, that you can you can capture implicit knowledge as explicit knowledge."
+  },
+  {
+    "startTime": 2207.44,
+    "person": "Emily",
+    "text": " But you can't capture that tacit knowledge."
+  },
+  {
+    "startTime": 2209.28,
+    "person": "Emily",
+    "text": " So when you are just asking AI for answers, for example, you're missing a whole bunch of nuance."
+  },
+  {
+    "startTime": 2216.18,
+    "person": "Emily",
+    "text": " And you're also missing out on the conversation that you have with people."
+  },
+  {
+    "startTime": 2219.78,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 2221.3,
+    "person": "Karol",
+    "text": " Especially that AI will never be aware of your context of your specific organisation and things how they're actually being run."
+  },
+  {
+    "startTime": 2228.66,
+    "person": "Karol",
+    "text": " Because you can feed AI your org structure."
+  },
+  {
+    "startTime": 2233.14,
+    "person": "Karol",
+    "text": " But that org structure is the org structure that is on paper."
+  },
+  {
+    "startTime": 2237.46,
+    "person": "Karol",
+    "text": " And most organisations have a different org structure in operations that actually is."
+  },
+  {
+    "startTime": 2243.96,
+    "person": "Karol",
+    "text": " Because, well, yeah, you have a C-level managers, line workers, etc."
+  },
+  {
+    "startTime": 2249.06,
+    "person": "Karol",
+    "text": " But there's actually somebody else making the decisions because of seniority or because of trust or whatever other means are there."
+  },
+  {
+    "startTime": 2257.12,
+    "person": "Karol",
+    "text": " Right."
+  },
+  {
+    "startTime": 2257.7,
+    "person": "Karol",
+    "text": " And this is something that is not capturable by that explicit knowledge to that extent."
+  },
+  {
+    "startTime": 2264.1,
+    "person": "Emily",
+    "text": " And there's also something that's when you're having conversations with people, that the conversation will change and it'll be useful to both people."
+  },
+  {
+    "startTime": 2274.28,
+    "person": "Emily",
+    "text": " I'll put the thing about asking AI over there."
+  },
+  {
+    "startTime": 2278.24,
+    "person": "Emily",
+    "text": " The third thing, so that's support people, bridge knowledge."
+  },
+  {
+    "startTime": 2281.34,
+    "person": "Emily",
+    "text": " The third thing is that they grow capability."
+  },
+  {
+    "startTime": 2283.04,
+    "person": "Emily",
+    "text": " So there's lots of learning that happens through social learning, through more formal learning, bringing people together so they can learn from each other."
+  },
+  {
+    "startTime": 2291.58,
+    "person": "Emily",
+    "text": " Which will grow their capability and the capability of everyone together."
+  },
+  {
+    "startTime": 2299.46,
+    "person": "Emily",
+    "text": " The fourth thing is that they scale approaches."
+  },
+  {
+    "startTime": 2302.26,
+    "person": "Emily",
+    "text": " So good practises will spread peer to peer and people will pick those things up."
+  },
+  {
+    "startTime": 2309.74,
+    "person": "Emily",
+    "text": " And so that it's kind of it's like decentralising."
+  },
+  {
+    "startTime": 2312.84,
+    "person": "Emily",
+    "text": " Instead of having a centre of excellence, your kind of excellence is flowing through the networks."
+  },
+  {
+    "startTime": 2319.5,
+    "person": "Emily",
+    "text": " And the fourth thing is that enables collaboration."
+  },
+  {
+    "startTime": 2323.26,
+    "person": "Emily",
+    "text": " And that's where I describe collaboration as people building on top of each other's ideas to create something that's greater than the sum of its parts."
+  },
+  {
+    "startTime": 2334.48,
+    "person": "Emily",
+    "text": " So that is the problem solving together."
+  },
+  {
+    "startTime": 2336.68,
+    "person": "Emily",
+    "text": " That's working on things, fixing things and creating something that's that's bigger than you could do on your own."
+  },
+  {
+    "startTime": 2343.64,
+    "person": "Emily",
+    "text": " But think importantly."
+  },
+  {
+    "startTime": 2346.34,
+    "person": "Emily",
+    "text": " So those are the five benefits I talk about for communities of practise."
+  },
+  {
+    "startTime": 2351.32,
+    "person": "Emily",
+    "text": " But when a community is early on, I won't say expect all of this stuff out there, because when it's early on, if you're just starting to meet, you're just starting to form."
+  },
+  {
+    "startTime": 2364.18,
+    "person": "Emily",
+    "text": " Really that focus on those support networks and just starting to share is where I put my focus."
+  },
+  {
+    "startTime": 2371.72,
+    "person": "Emily",
+    "text": " So right."
+  },
+  {
+    "startTime": 2373.22,
+    "person": "Emily",
+    "text": " There's a bunch of people you've never met each other before."
+  },
+  {
+    "startTime": 2375.4,
+    "person": "Emily",
+    "text": " Right."
+  },
+  {
+    "startTime": 2375.62,
+    "person": "Emily",
+    "text": " Collaborate."
+  },
+  {
+    "startTime": 2377.58,
+    "person": "Emily",
+    "text": " Innovate."
+  },
+  {
+    "startTime": 2378.92,
+    "person": "Emily",
+    "text": " It's not really going to happen."
+  },
+  {
+    "startTime": 2380.52,
+    "person": "Emily",
+    "text": " It's about building those building that trust before then so that you can get to that point where that happens."
+  },
+  {
+    "startTime": 2387.36,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 2387.74,
+    "person": "Karol",
+    "text": " And in the book, you mentioned various meeting formats that this can happen."
+  },
+  {
+    "startTime": 2391.58,
+    "person": "Karol",
+    "text": " So if we're just beginning a community, there's probably small work groups or basically one on one chats."
+  },
+  {
+    "startTime": 2402.14,
+    "person": "Karol",
+    "text": " These kind of things that would be the most common ones, not the every everyone together, because that will probably not be as effective in that sense."
+  },
+  {
+    "startTime": 2412.06,
+    "person": "Karol",
+    "text": " But those like buddy mentors try it's one on one chats and more spontaneous than organised in that sense."
+  },
+  {
+    "startTime": 2423.68,
+    "person": "Emily",
+    "text": " I think it all depends on the size of your community as well."
+  },
+  {
+    "startTime": 2429.3,
+    "person": "Emily",
+    "text": " So I think really early on, if you're meeting when you're meeting as a group, just sharing stories, just talking about what you're up to starts to bridge bridge those gaps, build that trust."
+  },
+  {
+    "startTime": 2443.46,
+    "person": "Emily",
+    "text": " And also often you'll get people together and maybe work in the same building and they are doing really similar things and they haven't actually they haven't actually talked about it before."
+  },
+  {
+    "startTime": 2456.14,
+    "person": "Emily",
+    "text": " So I once got four product managers together in a room very early days."
+  },
+  {
+    "startTime": 2461.58,
+    "person": "Emily",
+    "text": " We were just kind of exploring what a community practise might look like for them."
+  },
+  {
+    "startTime": 2465.76,
+    "person": "Emily",
+    "text": " Four people got in the room, shared what they were up to, and three of them were working with teams that were building address lookups in completely different ways."
+  },
+  {
+    "startTime": 2480.42,
+    "person": "Emily",
+    "text": " So you all work in the same building and you're all basically doing the same thing, but individually."
+  },
+  {
+    "startTime": 2489.74,
+    "person": "Karol",
+    "text": " So basically a duplicate effort, right?"
+  },
+  {
+    "startTime": 2493.92,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 2494.5,
+    "person": "Emily",
+    "text": " And then it will be different."
+  },
+  {
+    "startTime": 2499.56,
+    "person": "Karol",
+    "text": " So the three teams were trying to solve the same problem in completely different ways."
+  },
+  {
+    "startTime": 2506.92,
+    "person": "Emily",
+    "text": " Without learning from each other."
+  },
+  {
+    "startTime": 2512.0,
+    "person": "Karol",
+    "text": " That is a common thing."
+  },
+  {
+    "startTime": 2513.9,
+    "person": "Karol",
+    "text": " That's true."
+  },
+  {
+    "startTime": 2516.06,
+    "person": "Karol",
+    "text": " And I think the bigger the organisation, the more common this is that there are teams in isolation that actually try to solve the same problems in completely different approaches."
+  },
+  {
+    "startTime": 2525.36,
+    "person": "Karol",
+    "text": " And they have no idea that somebody already is solving this problem or already solved this problem."
+  },
+  {
+    "startTime": 2531.18,
+    "person": "Karol",
+    "text": " And they have no connection whatsoever."
+  },
+  {
+    "startTime": 2534.5,
+    "person": "Karol",
+    "text": " This is, by the way, the most often case of shadow IT in larger organisations, basically."
+  },
+  {
+    "startTime": 2543.02,
+    "person": "Emily",
+    "text": " And I saw this actually, that same organisation I was working with a bunch of different communities."
+  },
+  {
+    "startTime": 2550.08,
+    "person": "Emily",
+    "text": " I was working with an iOS developer community."
+  },
+  {
+    "startTime": 2554.56,
+    "person": "Emily",
+    "text": " And one of them said to me, they were just giving an example."
+  },
+  {
+    "startTime": 2560.52,
+    "person": "Emily",
+    "text": " We talked about why communities would be important to them."
+  },
+  {
+    "startTime": 2562.82,
+    "person": "Emily",
+    "text": " They were just giving me an example."
+  },
+  {
+    "startTime": 2564.22,
+    "person": "Emily",
+    "text": " And they talked about their team had spent a week trying to fix a resizing problem that they had on an iOS app."
+  },
+  {
+    "startTime": 2572.3,
+    "person": "Emily",
+    "text": " They ended up fixing it."
+  },
+  {
+    "startTime": 2573.78,
+    "person": "Emily",
+    "text": " But only when the community started did they realise that there had been another team in the same building that had previously had the same problem and they'd fixed it."
+  },
+  {
+    "startTime": 2582.96,
+    "person": "Emily",
+    "text": " So they had spent a week trying to fix a problem that someone else had fixed before."
+  },
+  {
+    "startTime": 2591.17,
+    "person": "Karol",
+    "text": " Sorry, I saw in the background that the TV was about to shut down."
+  },
+  {
+    "startTime": 2596.09,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 2596.59,
+    "person": "Karol",
+    "text": " And I see that also because in, for example, in consulting, you have many lines of business that deal with multiple types of clients."
+  },
+  {
+    "startTime": 2607.33,
+    "person": "Karol",
+    "text": " And they also have specialists like me, integration specialists."
+  },
+  {
+    "startTime": 2613.99,
+    "person": "Karol",
+    "text": " And often those lines of business, they don't have any connection to the other lines of business in terms of the same group of specialists."
+  },
+  {
+    "startTime": 2621.23,
+    "person": "Karol",
+    "text": " Which then becomes a problem because one group already solved certain problems."
+  },
+  {
+    "startTime": 2625.55,
+    "person": "Karol",
+    "text": " And the other one is like, they're reinventing the wheel."
+  },
+  {
+    "startTime": 2628.57,
+    "person": "Karol",
+    "text": " Or a certain thing is already an industry standard somewhere, where in another industry, it's still something new."
+  },
+  {
+    "startTime": 2636.55,
+    "person": "Karol",
+    "text": " And instead of taking the learnings from that other industry and trying to see if they can be contextualised and reapplied."
+  },
+  {
+    "startTime": 2643.15,
+    "person": "Karol",
+    "text": " Or maybe reapplied with some changes."
+  },
+  {
+    "startTime": 2646.65,
+    "person": "Karol",
+    "text": " That they're trying to figure it out on their own."
+  },
+  {
+    "startTime": 2649.89,
+    "person": "Karol",
+    "text": " And that is just a lot of time wasted in comparison."
+  },
+  {
+    "startTime": 2655.21,
+    "person": "Karol",
+    "text": " And that is sometimes horrendous results."
+  },
+  {
+    "startTime": 2660.83,
+    "person": "Karol",
+    "text": " And ideas that are already proven 20 years ago that they're the wrong ideas."
+  },
+  {
+    "startTime": 2665.19,
+    "person": "Karol",
+    "text": " But they start implementing that."
+  },
+  {
+    "startTime": 2667.07,
+    "person": "Karol",
+    "text": " And that is a cost on a lot of things."
+  },
+  {
+    "startTime": 2671.01,
+    "person": "Karol",
+    "text": " Reputation, just development costs, rework later, etc."
+  },
+  {
+    "startTime": 2676.59,
+    "person": "Karol",
+    "text": " The list of costs can span humongously."
+  },
+  {
+    "startTime": 2682.33,
+    "person": "Karol",
+    "text": " Depending on what they're doing, actually."
+  },
+  {
+    "startTime": 2684.49,
+    "person": "Karol",
+    "text": " So that sharing is a really great thing."
+  },
+  {
+    "startTime": 2690.23,
+    "person": "Karol",
+    "text": " But also just the aspect of learning from each other."
+  },
+  {
+    "startTime": 2693.19,
+    "person": "Karol",
+    "text": " And I remember when Filip was joining Bridging the Gap as the fifth member."
+  },
+  {
+    "startTime": 2700.03,
+    "person": "Karol",
+    "text": " Filip is slightly different than the other four of us."
+  },
+  {
+    "startTime": 2704.25,
+    "person": "Karol",
+    "text": " Because the four of us, we actually have expertise in integration architecture."
+  },
+  {
+    "startTime": 2708.25,
+    "person": "Karol",
+    "text": " While Filip had zero expertise in integration architecture at the moment of joining us."
+  },
+  {
+    "startTime": 2714.13,
+    "person": "Karol",
+    "text": " But he was an expert in domain-driven design."
+  },
+  {
+    "startTime": 2715.93,
+    "person": "Karol",
+    "text": " So at first, I spent with Filip in meetings three hours straight."
+  },
+  {
+    "startTime": 2724.13,
+    "person": "Karol",
+    "text": " Just talking about the clash of those two fields."
+  },
+  {
+    "startTime": 2727.43,
+    "person": "Karol",
+    "text": " And how they may or may not relate."
+  },
+  {
+    "startTime": 2729.99,
+    "person": "Karol",
+    "text": " We had so many arguments over just dictionary."
+  },
+  {
+    "startTime": 2734.13,
+    "person": "Karol",
+    "text": " Because we understood certain terms completely differently."
+  },
+  {
+    "startTime": 2738.35,
+    "person": "Karol",
+    "text": " But the result of this, these conversations."
+  },
+  {
+    "startTime": 2741.79,
+    "person": "Karol",
+    "text": " And Filip joining and having chats with other members of Bridging the Gap."
+  },
+  {
+    "startTime": 2745.79,
+    "person": "Karol",
+    "text": " Was that now he has a very good working understanding of integration architecture."
+  },
+  {
+    "startTime": 2752.25,
+    "person": "Karol",
+    "text": " And the rest of us actually gain a better understanding of domain-driven design because of it."
+  },
+  {
+    "startTime": 2757.47,
+    "person": "Karol",
+    "text": " And we started applying domain-driven design in integration architecture."
+  },
+  {
+    "startTime": 2761.09,
+    "person": "Karol",
+    "text": " Because it turns out there is a large overlap."
+  },
+  {
+    "startTime": 2763.29,
+    "person": "Karol",
+    "text": " That we can actually use domain-driven design to better design integrations between systems."
+  },
+  {
+    "startTime": 2768.75,
+    "person": "Karol",
+    "text": " And to that extent, also people."
+  },
+  {
+    "startTime": 2770.35,
+    "person": "Karol",
+    "text": " And there are practises from domain-driven design that actually let us be better integration specialists."
+  },
+  {
+    "startTime": 2778.55,
+    "person": "Karol",
+    "text": " Because we take notice of language."
+  },
+  {
+    "startTime": 2781.91,
+    "person": "Karol",
+    "text": " The notion of ubiquitous language in domain-driven design is a very important thing."
+  },
+  {
+    "startTime": 2786.11,
+    "person": "Karol",
+    "text": " And integration is even more important than system design."
+  },
+  {
+    "startTime": 2789.65,
+    "person": "Karol",
+    "text": " So suddenly, we start to see our field in a completely different light because of this."
+  },
+  {
+    "startTime": 2795.75,
+    "person": "Karol",
+    "text": " And that learning was amazing."
+  },
+  {
+    "startTime": 2798.55,
+    "person": "Karol",
+    "text": " And led to so many spontaneous aspects like new workshop ideas."
+  },
+  {
+    "startTime": 2803.53,
+    "person": "Karol",
+    "text": " A training curriculum, et cetera."
+  },
+  {
+    "startTime": 2805.89,
+    "person": "Karol",
+    "text": " And that just sprung organically."
+  },
+  {
+    "startTime": 2808.85,
+    "person": "Karol",
+    "text": " Oh, we actually have something that is worthwhile to develop into a two-day course."
+  },
+  {
+    "startTime": 2813.31,
+    "person": "Karol",
+    "text": " Okay, let's do that."
+  },
+  {
+    "startTime": 2814.57,
+    "person": "Karol",
+    "text": " We took what we had and upgraded that with input from Filip."
+  },
+  {
+    "startTime": 2818.01,
+    "person": "Karol",
+    "text": " And it's like two-day course."
+  },
+  {
+    "startTime": 2819.65,
+    "person": "Karol",
+    "text": " There we go."
+  },
+  {
+    "startTime": 2820.57,
+    "person": "Karol",
+    "text": " And now we have ideas how to make it into a three-day course."
+  },
+  {
+    "startTime": 2822.97,
+    "person": "Karol",
+    "text": " Or how to make other workshops because of that."
+  },
+  {
+    "startTime": 2824.85,
+    "person": "Karol",
+    "text": " Because new people are coming in."
+  },
+  {
+    "startTime": 2826.71,
+    "person": "Karol",
+    "text": " They're adding to the collective knowledge."
+  },
+  {
+    "startTime": 2829.27,
+    "person": "Karol",
+    "text": " And they're like, oh, we never looked at it from this perspective."
+  },
+  {
+    "startTime": 2831.67,
+    "person": "Karol",
+    "text": " You're right."
+  },
+  {
+    "startTime": 2831.99,
+    "person": "Karol",
+    "text": " This is still applicable for our field."
+  },
+  {
+    "startTime": 2835.51,
+    "person": "Karol",
+    "text": " But because of the scale that we're used to, we never looked at it at this scale."
+  },
+  {
+    "startTime": 2840.17,
+    "person": "Karol",
+    "text": " It's like, ah, that makes sense."
+  },
+  {
+    "startTime": 2843.61,
+    "person": "Karol",
+    "text": " So it's interesting to clash these things all the time."
+  },
+  {
+    "startTime": 2846.81,
+    "person": "Karol",
+    "text": " And the more people we touch, the more interesting the field becomes, basically."
+  },
+  {
+    "startTime": 2853.39,
+    "person": "Karol",
+    "text": " We thought we knew everything."
+  },
+  {
+    "startTime": 2854.57,
+    "person": "Karol",
+    "text": " No, we don't."
+  },
+  {
+    "startTime": 2855.31,
+    "person": "Karol",
+    "text": " It's a humbling experience by that."
+  },
+  {
+    "startTime": 2858.07,
+    "person": "Karol",
+    "text": " Because we realised that we really, while we have a depth of knowledge, in our knowledge base and articles and training materials and workshop materials, it's still not precisely the entirety of it."
+  },
+  {
+    "startTime": 2873.63,
+    "person": "Karol",
+    "text": " And probably because of the variety of approaches and variety of organisations that are there, never will be the majority of it."
+  },
+  {
+    "startTime": 2882.89,
+    "person": "Karol",
+    "text": " It will be ever-growing in that sense."
+  },
+  {
+    "startTime": 2884.83,
+    "person": "Karol",
+    "text": " And now with all the sometimes not meritorious aspects of AI and integrating AI into systems, et cetera, there's a whole new bunch of knowledge to be explored and actually built from scratch because it's not there yet."
+  },
+  {
+    "startTime": 2901.71,
+    "person": "Karol",
+    "text": " And this is where that community aspect is, I think, is the very beneficial aspect that we actually clash those ideas, gather them, and bring them together."
+  },
+  {
+    "startTime": 2915.85,
+    "person": "Karol",
+    "text": " But that's somewhere to still explore."
+  },
+  {
+    "startTime": 2921.25,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 2921.69,
+    "person": "Emily",
+    "text": " And what I've seen, sometimes it's just about creating space."
+  },
+  {
+    "startTime": 2928.11,
+    "person": "Emily",
+    "text": " So we're in a period of time, I think, right now."
+  },
+  {
+    "startTime": 2934.67,
+    "person": "Emily",
+    "text": " And I did this."
+  },
+  {
+    "startTime": 2935.71,
+    "person": "Emily",
+    "text": " I look back over the last 10 years of work when I was doing a talk recently and I was thinking about what's changed in the last 10 years from the first book to the second book."
+  },
+  {
+    "startTime": 2944.63,
+    "person": "Emily",
+    "text": " And it feels like 10 years ago, we were talking about psychological safety and four-day work weeks."
+  },
+  {
+    "startTime": 2950.67,
+    "person": "Emily",
+    "text": " And 10 years later, we've been through a pandemic, mass layoffs."
+  },
+  {
+    "startTime": 2956.09,
+    "person": "Emily",
+    "text": " We're kind of in this period of anxiety right now."
+  },
+  {
+    "startTime": 2959.53,
+    "person": "Emily",
+    "text": " There's like, you know, it's hard to find work."
+  },
+  {
+    "startTime": 2963.03,
+    "person": "Emily",
+    "text": " People are, like, stressed."
+  },
+  {
+    "startTime": 2965.43,
+    "person": "Emily",
+    "text": " And that just makes work really busy, like, busier than it's ever been for a lot of people."
+  },
+  {
+    "startTime": 2971.37,
+    "person": "Emily",
+    "text": " There's, like, fewer people, less budget, doing the same work, and that's really stressful."
+  },
+  {
+    "startTime": 2979.53,
+    "person": "Emily",
+    "text": " And so it's even harder, I think, for people to find space to think."
+  },
+  {
+    "startTime": 2985.33,
+    "person": "Emily",
+    "text": " Rather than, if you just, if you go into work and you're just, like, sit down at your desk and you're constant from the moment you sit down to, like, the moment you clock off, there isn't, like, when do you do that processing thinking time?"
+  },
+  {
+    "startTime": 3000.37,
+    "person": "Emily",
+    "text": " There's no time for creativity."
+  },
+  {
+    "startTime": 3003.19,
+    "person": "Emily",
+    "text": " And, like, protecting that time so that people can get together and talk about things that aren't necessarily the problem that they've got right now or just learn some new things, I think helps create that space for ideas to happen and, like, innovation to happen, really."
+  },
+  {
+    "startTime": 3023.49,
+    "person": "Karol",
+    "text": " Looking at, and I'll just open on LinkedIn, there's Dr. Laura Weiss, and she studies cognitive load or cognitive overload."
+  },
+  {
+    "startTime": 3035.61,
+    "person": "Karol",
+    "text": " And I remember a post from her, I believe that was at least a year back."
+  },
+  {
+    "startTime": 3041.81,
+    "person": "Karol",
+    "text": " So the studies on the use of AI already, some early studies already came in, and the promises that AI will make our work easier were absolutely false promises in that respect."
+  },
+  {
+    "startTime": 3057.31,
+    "person": "Karol",
+    "text": " So what normal day looked like was, like, we were doing 80% of the easy stuff plus chatting with people, having that coffee, digesting."
+  },
+  {
+    "startTime": 3069.51,
+    "person": "Karol",
+    "text": " And 20% of the workday was the actual hard stuff that we had to do."
+  },
+  {
+    "startTime": 3075.09,
+    "person": "Karol",
+    "text": " And the promise was that AI will take the hard part and make it easier."
+  },
+  {
+    "startTime": 3079.99,
+    "person": "Karol",
+    "text": " The reality of things is that AI took the easy parts and automated them very, very easily."
+  },
+  {
+    "startTime": 3087.37,
+    "person": "Karol",
+    "text": " And we were left with the hard part."
+  },
+  {
+    "startTime": 3090.01,
+    "person": "Karol",
+    "text": " But we didn't adjust our work time at all."
+  },
+  {
+    "startTime": 3092.95,
+    "person": "Karol",
+    "text": " So now we're left at an eight-hour workday, where most of the workday is filled with the hard stuff, not the easy stuff that we had."
+  },
+  {
+    "startTime": 3102.43,
+    "person": "Karol",
+    "text": " So suddenly the 20% is now the 80% of the workday."
+  },
+  {
+    "startTime": 3107.71,
+    "person": "Karol",
+    "text": " So people not only do not have time to be creative, they do not have tasks and time for their brains to decompress from the actual hard tasks and digest what they were doing."
+  },
+  {
+    "startTime": 3122.89,
+    "person": "Karol",
+    "text": " So the early studies already show that people slowly turn into zombies,"
+  },
+  {
+    "startTime": 3130.35,
+    "person": "Karol",
+    "text": " like burned-out zombies, but at a pace that is a lot slower than stress-related burnout,"
+  },
+  {
+    "startTime": 3137.21,
+    "person": "Karol",
+    "text": " but already noticeable that this is the thing, that people do not decompress,"
+  },
+  {
+    "startTime": 3141.45,
+    "person": "Karol",
+    "text": " do not digest properly the information they're doing,"
+  },
+  {
+    "startTime": 3144.43,
+    "person": "Karol",
+    "text": " and they're constantly in cognitive overload"
+  },
+  {
+    "startTime": 3149.45,
+    "person": "Karol",
+    "text": " because of the amount of information they're processing and at the complexity that they're processing it."
+  },
+  {
+    "startTime": 3155.59,
+    "person": "Karol",
+    "text": " Which becomes a completely new problem in the workspace, because that was not something we had anywhere before AI."
+  },
+  {
+    "startTime": 3165.19,
+    "person": "Karol",
+    "text": " And I think potentially that having communities of practise as a method of decompression will make those communities of practise even more valuable because of that."
+  },
+  {
+    "startTime": 3179.33,
+    "person": "Karol",
+    "text": " Will they?"
+  },
+  {
+    "startTime": 3181.15,
+    "person": "Karol",
+    "text": " Well, depends on their organisation supporting it, probably."
+  },
+  {
+    "startTime": 3185.05,
+    "person": "Karol",
+    "text": " But there's a chance."
+  },
+  {
+    "startTime": 3186.97,
+    "person": "Emily",
+    "text": " There's a tendency."
+  },
+  {
+    "startTime": 3188.65,
+    "person": "Emily",
+    "text": " And like I was saying earlier, if instead of talking to a colleague, you ask some kind of generative AI tool for an answer to a question, which I know might in some places just replace asking Stack Overflow, but if you're asking something that isn't another human being, it's like that just becomes the norm and you just start doing that and you lose some connection."
+  },
+  {
+    "startTime": 3220.11,
+    "person": "Emily",
+    "text": " And there is a woman, Laurie DeSantos, I think her name is, and she has some courses."
+  },
+  {
+    "startTime": 3228.65,
+    "person": "Emily",
+    "text": " She's a university professor."
+  },
+  {
+    "startTime": 3233.31,
+    "person": "Emily",
+    "text": " She has some courses around happiness."
+  },
+  {
+    "startTime": 3235.01,
+    "person": "Emily",
+    "text": " And there is a thing about human connection and talking to people and actually making you happier."
+  },
+  {
+    "startTime": 3241.89,
+    "person": "Emily",
+    "text": " Like it helps."
+  },
+  {
+    "startTime": 3243.67,
+    "person": "Emily",
+    "text": " It does something in your brain that just those connections are really important."
+  },
+  {
+    "startTime": 3248.87,
+    "person": "Emily",
+    "text": " And I think that then I think there's a relation then to kind of cognitive overload and burnout is that you're not getting those snaps of social interaction that kind of make us feel more like a human or feel more relaxed or feel happier."
+  },
+  {
+    "startTime": 3269.17,
+    "person": "Emily",
+    "text": " So it's funny, I find it like thinking about this recently as there's so much like I read a lot of blog posts and it's just everything."
+  },
+  {
+    "startTime": 3278.91,
+    "person": "Emily",
+    "text": " So everything is talking about AI."
+  },
+  {
+    "startTime": 3280.23,
+    "person": "Emily",
+    "text": " Obviously, everyone is just very like, what does it mean?"
+  },
+  {
+    "startTime": 3283.05,
+    "person": "Emily",
+    "text": " Is it good?"
+  },
+  {
+    "startTime": 3283.73,
+    "person": "Emily",
+    "text": " Is it bad?"
+  },
+  {
+    "startTime": 3284.25,
+    "person": "Emily",
+    "text": " What does it mean for developers?"
+  },
+  {
+    "startTime": 3285.55,
+    "person": "Emily",
+    "text": " What does it mean for everybody else?"
+  },
+  {
+    "startTime": 3288.01,
+    "person": "Emily",
+    "text": " And that's just kind of a constant, constant, constant theme."
+  },
+  {
+    "startTime": 3291.63,
+    "person": "Emily",
+    "text": " And then I think about communities of practise and it's like it really is about people, human connection, which feels quite unusual in amongst everything else that's going on right now, particularly in the blogosphere."
+  },
+  {
+    "startTime": 3307.03,
+    "person": "Karol",
+    "text": " Very true."
+  },
+  {
+    "startTime": 3308.43,
+    "person": "Karol",
+    "text": " I think I just realised now that I think that instinctively I went against the grain and I figured I'm going to be as social as possible instead of relying on AI."
+  },
+  {
+    "startTime": 3324.83,
+    "person": "Karol",
+    "text": " So the origin of this live stream itself is that I actually started chatting up people that I found that they have something relevant to say."
+  },
+  {
+    "startTime": 3336.97,
+    "person": "Karol",
+    "text": " And I was like, would you be open to do an architectural sparring session and just talk about architecture and exchange thoughts?"
+  },
+  {
+    "startTime": 3343.85,
+    "person": "Karol",
+    "text": " So instead of running everything through AI, by the way, in my specific field, AI returns garbage answers."
+  },
+  {
+    "startTime": 3352.21,
+    "person": "Karol",
+    "text": " Most of it is hallucination because it didn't have any sources to read for that."
+  },
+  {
+    "startTime": 3359.05,
+    "person": "Karol",
+    "text": " And from that perspective, I've started going into, oh, this is having that conversation and sparring those ideas is a lot more valuable than asking any tool for answers."
+  },
+  {
+    "startTime": 3371.89,
+    "person": "Karol",
+    "text": " And that kind of in my brain was, oh, this is a way better way of solving any problems that I have architecturally speaking or sourcing ideas or figuring out the world around me than relying on tools."
+  },
+  {
+    "startTime": 3389.83,
+    "person": "Karol",
+    "text": " And I already see through my LinkedIn feed or conversations that people are actually prognosing that there will be a large surge in human only events like that to go into meetups more, a lot more to go into actually physical spaces just to get away from all that AI thing."
+  },
+  {
+    "startTime": 3416.51,
+    "person": "Karol",
+    "text": " Because, okay, running, working in IT, we're surrounded by the topic."
+  },
+  {
+    "startTime": 3421.57,
+    "person": "Karol",
+    "text": " But actually, if you go outside of IT, most of the world really doesn't care."
+  },
+  {
+    "startTime": 3427.45,
+    "person": "Karol",
+    "text": " People working in the service industry, they don't care."
+  },
+  {
+    "startTime": 3431.73,
+    "person": "Karol",
+    "text": " Yeah, they just simply, well, it's not relevant."
+  },
+  {
+    "startTime": 3434.49,
+    "person": "Karol",
+    "text": " Looking at social media, we create this illusion of FOMO, etc."
+  },
+  {
+    "startTime": 3441.49,
+    "person": "Karol",
+    "text": " And people go like, oh, everybody's so far advanced in AI."
+  },
+  {
+    "startTime": 3445.25,
+    "person": "Karol",
+    "text": " Yeah, less than 1% of people on LinkedIn are actively posting."
+  },
+  {
+    "startTime": 3449.69,
+    "person": "Karol",
+    "text": " And this is the people that create that FOMO illusion."
+  },
+  {
+    "startTime": 3453.13,
+    "person": "Karol",
+    "text": " The rest of the industry is just trying to get by."
+  },
+  {
+    "startTime": 3457.93,
+    "person": "Karol",
+    "text": " And from the perspective of psychology and the lack of community, it may seem to people like, oh, we're actually falling behind."
+  },
+  {
+    "startTime": 3468.07,
+    "person": "Karol",
+    "text": " But the moment we get together and discuss it, it seems like, oh, the norm is that we're not behind."
+  },
+  {
+    "startTime": 3472.63,
+    "person": "Karol",
+    "text": " It's just that edge that is moving away from us."
+  },
+  {
+    "startTime": 3474.63,
+    "person": "Karol",
+    "text": " But the rest of people are not really going that direction yet."
+  },
+  {
+    "startTime": 3478.57,
+    "person": "Karol",
+    "text": " Or they're just observing what happens and what breaks before they jump into investing in these things, time and money."
+  },
+  {
+    "startTime": 3486.79,
+    "person": "Karol",
+    "text": " Because it doesn't really make sense to them at the moment because it's still too volatile."
+  },
+  {
+    "startTime": 3493.25,
+    "person": "Karol",
+    "text": " And having that community talk about this, what does it mean for our field, whatever that field is?"
+  },
+  {
+    "startTime": 3501.07,
+    "person": "Karol",
+    "text": " That brings a lot of sanity in my perception."
+  },
+  {
+    "startTime": 3506.33,
+    "person": "Karol",
+    "text": " Because otherwise, we're just stuck in an insane loop of being bombarded by information from social media, LinkedIn, whatever."
+  },
+  {
+    "startTime": 3515.69,
+    "person": "Karol",
+    "text": " And that's just simply a very narrow perspective of reality."
+  },
+  {
+    "startTime": 3520.55,
+    "person": "Karol",
+    "text": " And having that community broadens that because now we have people from all sorts of departments, all sorts of walks of life, whatever they're doing."
+  },
+  {
+    "startTime": 3530.49,
+    "person": "Karol",
+    "text": " That bring their perspectives like, yeah, they're trying to force us into AI, but nobody's really picking it up."
+  },
+  {
+    "startTime": 3536.19,
+    "person": "Karol",
+    "text": " Maybe in a year or two, maybe we'll start doing things."
+  },
+  {
+    "startTime": 3539.99,
+    "person": "Karol",
+    "text": " Otherwise, it didn't really bring any benefits that people saw like, oh, it covers the 80%."
+  },
+  {
+    "startTime": 3544.47,
+    "person": "Karol",
+    "text": " But the last 20% is still very much manual labour that a human has to do."
+  },
+  {
+    "startTime": 3549.35,
+    "person": "Karol",
+    "text": " So it doesn't really help that much."
+  },
+  {
+    "startTime": 3551.53,
+    "person": "Karol",
+    "text": " These kind of perspectives are extremely valuable."
+  },
+  {
+    "startTime": 3554.67,
+    "person": "Karol",
+    "text": " And you will not see them on LinkedIn that often, at least."
+  },
+  {
+    "startTime": 3559.13,
+    "person": "Emily",
+    "text": " Yeah, and I think that's the kind of that support, that confidence."
+  },
+  {
+    "startTime": 3565.37,
+    "person": "Emily",
+    "text": " Like if you are the only person doing a role on your team, which I was back when I was a delivery manager, then it's you don't."
+  },
+  {
+    "startTime": 3577.17,
+    "person": "Emily",
+    "text": " Sometimes you need you need someone else that understands what you're doing and your challenges that will that you can then have those conversations, which then kind of helps you relax a bit and go, OK, that's what I should be thinking about."
+  },
+  {
+    "startTime": 3592.25,
+    "person": "Emily",
+    "text": " That's what I could be doing."
+  },
+  {
+    "startTime": 3593.35,
+    "person": "Emily",
+    "text": " And other people aren't worried about that."
+  },
+  {
+    "startTime": 3595.57,
+    "person": "Emily",
+    "text": " And that's where that that's why I think that that support network is so fundamental."
+  },
+  {
+    "startTime": 3600.65,
+    "person": "Emily",
+    "text": " But I also think that's kind of that, you know, connecting with other people is how is often how work gets done in organisations."
+  },
+  {
+    "startTime": 3609.85,
+    "person": "Emily",
+    "text": " So you talked about the organisational chart."
+  },
+  {
+    "startTime": 3612.27,
+    "person": "Emily",
+    "text": " There'll be a there'll be a social organisational hidden social organisation."
+  },
+  {
+    "startTime": 3618.05,
+    "person": "Emily",
+    "text": " There's people that have social capital that could be any kind of level part of the organisation that's different from what you might be able to write down."
+  },
+  {
+    "startTime": 3629.13,
+    "person": "Emily",
+    "text": " So those kind of creating the opportunities for people to talk to each other just just kind of, yeah, helps us all helps us all do work."
+  },
+  {
+    "startTime": 3638.75,
+    "person": "Emily",
+    "text": " And I was once I was thinking about this earlier."
+  },
+  {
+    "startTime": 3641.91,
+    "person": "Emily",
+    "text": " I was I was talking I was working with an organisation."
+  },
+  {
+    "startTime": 3644.33,
+    "person": "Emily",
+    "text": " I was talking to someone about the potential of setting up a project project management community of practise and talking to this person about what that might what that might look like."
+  },
+  {
+    "startTime": 3654.61,
+    "person": "Emily",
+    "text": " What community of practise is."
+  },
+  {
+    "startTime": 3657.85,
+    "person": "Emily",
+    "text": " And I was talking about, you know, just getting people together so that they can talk to each other so they can work better together."
+  },
+  {
+    "startTime": 3665.73,
+    "person": "Emily",
+    "text": " You know, just being able to pick up the phone to somebody because you've met them is much easier than cold calling someone you've never met before."
+  },
+  {
+    "startTime": 3673.07,
+    "person": "Emily",
+    "text": " And he said to me, he said, oh, we used to have he said we used to have this thing where there'd be like a work bus."
+  },
+  {
+    "startTime": 3680.23,
+    "person": "Emily",
+    "text": " So everyone would go and get on the work bus and it would take them to the office."
+  },
+  {
+    "startTime": 3686.07,
+    "person": "Emily",
+    "text": " And he said it was brilliant because everyone would talk to each other and you'd make connections."
+  },
+  {
+    "startTime": 3691.77,
+    "person": "Emily",
+    "text": " And then when you had to work with people, it's much easier."
+  },
+  {
+    "startTime": 3694.57,
+    "person": "Emily",
+    "text": " And they took the they took the work bus away, probably because they let us know it's not worth paying for the work bus anymore."
+  },
+  {
+    "startTime": 3701.07,
+    "person": "Emily",
+    "text": " Which just is completely taken away this environment where people can connect with each other."
+  },
+  {
+    "startTime": 3710.93,
+    "person": "Emily",
+    "text": " But then sometimes it's like, oh, it's more efficient to get rid of this thing."
+  },
+  {
+    "startTime": 3714.67,
+    "person": "Emily",
+    "text": " But you've taken away this these social connections that will make work way more efficient than than the cost of a work bus."
+  },
+  {
+    "startTime": 3725.79,
+    "person": "Karol",
+    "text": " That's that's the the often the unseen cost management looks at numbers."
+  },
+  {
+    "startTime": 3732.01,
+    "person": "Karol",
+    "text": " And some things are not exactly quantifiable in euros, pounds or whatever other currency."
+  },
+  {
+    "startTime": 3738.73,
+    "person": "Karol",
+    "text": " And that means that if they just look at numbers, they often the decision may may actually destroy more than they want it."
+  },
+  {
+    "startTime": 3747.63,
+    "person": "Karol",
+    "text": " It's just a work bus."
+  },
+  {
+    "startTime": 3748.85,
+    "person": "Karol",
+    "text": " It's just it's just a means of travel."
+  },
+  {
+    "startTime": 3750.33,
+    "person": "Karol",
+    "text": " But what is the social world role that it serves?"
+  },
+  {
+    "startTime": 3754.77,
+    "person": "Karol",
+    "text": " What is the productivity gain from having that work bus?"
+  },
+  {
+    "startTime": 3759.03,
+    "person": "Karol",
+    "text": " Because there is obviously now there isn't a productivity gain because if people start to know each other and have relationships forming on the bus and they can relate to that over their work, that shortens the time needed to solve a problem."
+  },
+  {
+    "startTime": 3775.49,
+    "person": "Karol",
+    "text": " Oh, I know a guy."
+  },
+  {
+    "startTime": 3776.71,
+    "person": "Karol",
+    "text": " This guy is dealing with that."
+  },
+  {
+    "startTime": 3778.15,
+    "person": "Karol",
+    "text": " Let's let's ask him."
+  },
+  {
+    "startTime": 3779.17,
+    "person": "Karol",
+    "text": " He'll know."
+  },
+  {
+    "startTime": 3780.23,
+    "person": "Karol",
+    "text": " Instead of looking at the orca, who the hell might know how to solve this?"
+  },
+  {
+    "startTime": 3783.99,
+    "person": "Karol",
+    "text": " Like who is going to be responsible for this?"
+  },
+  {
+    "startTime": 3786.81,
+    "person": "Karol",
+    "text": " I have no idea."
+  },
+  {
+    "startTime": 3787.89,
+    "person": "Karol",
+    "text": " But now I can ask somebody and be like, oh, yeah, this and this guy would know exactly what you're talking about."
+  },
+  {
+    "startTime": 3793.43,
+    "person": "Karol",
+    "text": " Let's go ask him."
+  },
+  {
+    "startTime": 3795.15,
+    "person": "Karol",
+    "text": " Boom, done."
+  },
+  {
+    "startTime": 3796.05,
+    "person": "Karol",
+    "text": " It takes like 10 minutes."
+  },
+  {
+    "startTime": 3797.79,
+    "person": "Karol",
+    "text": " While you're searching through the intranet of your company, organisation, whatever, trying to figure out who the hell would be responsible for that."
+  },
+  {
+    "startTime": 3806.59,
+    "person": "Karol",
+    "text": " And you ask your manager and that person has their manager."
+  },
+  {
+    "startTime": 3811.81,
+    "person": "Karol",
+    "text": " And that turns into an endeavour that takes three days when when finally somebody gets back to you with an answer."
+  },
+  {
+    "startTime": 3818.81,
+    "person": "Karol",
+    "text": " This person is responsible for that."
+  },
+  {
+    "startTime": 3820.93,
+    "person": "Karol",
+    "text": " It's like, OK, that's that's that's a that's a productivity loss of three days of trying to figure out who the hell would be doing that."
+  },
+  {
+    "startTime": 3830.89,
+    "person": "Karol",
+    "text": " So, yeah, that's why that's why I absolutely."
+  },
+  {
+    "startTime": 3833.29,
+    "person": "Karol",
+    "text": " I mean, I've been in several consulting companies where they say they they very put the put emphasis on networking."
+  },
+  {
+    "startTime": 3844.97,
+    "person": "Karol",
+    "text": " And a lot of them was it was just a statement with nothing behind that."
+  },
+  {
+    "startTime": 3849.77,
+    "person": "Karol",
+    "text": " I'm happy to say that currently where I'm working, that's actually a true statement that they actually emphasis put emphasis on that."
+  },
+  {
+    "startTime": 3856.89,
+    "person": "Karol",
+    "text": " And it's actually supported."
+  },
+  {
+    "startTime": 3858.53,
+    "person": "Karol",
+    "text": " So the mindset of employees is like, oh, you know what?"
+  },
+  {
+    "startTime": 3862.21,
+    "person": "Karol",
+    "text": " I need to introduce you to this and this."
+  },
+  {
+    "startTime": 3865.13,
+    "person": "Karol",
+    "text": " Because you might hit it off."
+  },
+  {
+    "startTime": 3866.41,
+    "person": "Karol",
+    "text": " And I met so many wonderful people that I wouldn't normally meet by doing projects because they do something completely different."
+  },
+  {
+    "startTime": 3874.73,
+    "person": "Karol",
+    "text": " But because of that networking aspect and then later leading to communities of practise, because we also have many."
+  },
+  {
+    "startTime": 3884.31,
+    "person": "Karol",
+    "text": " It actually enabled me to have great conversations, find people who are relevant, who have knowledge and who can also direct me if I have a problem to whatever else."
+  },
+  {
+    "startTime": 3895.65,
+    "person": "Karol",
+    "text": " And that builds not only my own social network, but builds a ground for other people helping other people like new joiners coming in."
+  },
+  {
+    "startTime": 3907.25,
+    "person": "Karol",
+    "text": " So it's not only the body system that you get one person assigned to you, but you actually get from the start of being in a company, you get a whole social network of people that do various things."
+  },
+  {
+    "startTime": 3918.21,
+    "person": "Karol",
+    "text": " You have no idea whether those things would be relevant to your job, but at least you know that already."
+  },
+  {
+    "startTime": 3922.93,
+    "person": "Karol",
+    "text": " So if this becomes relevant."
+  },
+  {
+    "startTime": 3924.79,
+    "person": "Karol",
+    "text": " Oh, I know a guy."
+  },
+  {
+    "startTime": 3926.37,
+    "person": "Karol",
+    "text": " Let's go talk to that guy."
+  },
+  {
+    "startTime": 3927.93,
+    "person": "Karol",
+    "text": " Right."
+  },
+  {
+    "startTime": 3928.03,
+    "person": "Karol",
+    "text": " And this is partially in communities of practise, but this is also something that just happens outside as well."
+  },
+  {
+    "startTime": 3937.81,
+    "person": "Karol",
+    "text": " So the members of communities of practise like, oh, I need to introduce you to this and this."
+  },
+  {
+    "startTime": 3942.59,
+    "person": "Karol",
+    "text": " And that becomes networking way outside of that community, which is in that sense brilliant."
+  },
+  {
+    "startTime": 3949.19,
+    "person": "Karol",
+    "text": " But that I find this that this is a very rare thing all over."
+  },
+  {
+    "startTime": 3954.25,
+    "person": "Emily",
+    "text": " I think there's a talk about serendipity, maybe in the book, but in general."
+  },
+  {
+    "startTime": 3962.05,
+    "person": "Emily",
+    "text": " And I think this is the this is that's kind of like when we were in the office, it's easier to bump into people around the coffee machine, standing outside a meeting room, waiting for a meeting to start and those kind of things."
+  },
+  {
+    "startTime": 3975.61,
+    "person": "Emily",
+    "text": " And creating a space for serendipity to happen, I think, is much harder when we are remote or hybrid."
+  },
+  {
+    "startTime": 3983.23,
+    "person": "Emily",
+    "text": " And I think what happens with a lot of organisations is they might when they're hybrid is that they they do spend a lot more time with their own team."
+  },
+  {
+    "startTime": 3990.15,
+    "person": "Emily",
+    "text": " And they don't they don't necessarily have the chance to bump into other people or the whole team will go into the office."
+  },
+  {
+    "startTime": 3996.49,
+    "person": "Emily",
+    "text": " But the other teams won't be in at the same time or various different different things."
+  },
+  {
+    "startTime": 4001.24,
+    "person": "Emily",
+    "text": " There's a term I borrowed from a blog post by John Gula, I think, called assisted serendipity."
+  },
+  {
+    "startTime": 4012.09,
+    "person": "Emily",
+    "text": " So it's like and that's what it's about."
+  },
+  {
+    "startTime": 4013.95,
+    "person": "Emily",
+    "text": " Like what chief serendipity officer like creating the opportunity for serendipity to happen."
+  },
+  {
+    "startTime": 4021.47,
+    "person": "Emily",
+    "text": " So those chances where people might come across things that they wouldn't come across otherwise, because there isn't necessarily the space in the day for that to happen."
+  },
+  {
+    "startTime": 4032.59,
+    "person": "Emily",
+    "text": " And that's where I think a lot of that a lot of that magic happens."
+  },
+  {
+    "startTime": 4039.47,
+    "person": "Karol",
+    "text": " Hmm."
+  },
+  {
+    "startTime": 4040.05,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 4041.11,
+    "person": "Karol",
+    "text": " Now that I think about it, I think in terms of serendipity that consulting companies always had a problem with serendipity."
+  },
+  {
+    "startTime": 4052.65,
+    "person": "Karol",
+    "text": " Because the moment they send off their employees to work as consultants at a specific client, they go to that office, not to the actual to their actual employer office."
+  },
+  {
+    "startTime": 4063.87,
+    "person": "Karol",
+    "text": " Which means they literally lose connection with other colleagues working in the same consulting company."
+  },
+  {
+    "startTime": 4069.99,
+    "person": "Karol",
+    "text": " So I think if a consulting company is mature enough, they already recognise that the serendipity problem, which means that they're bringing a lot of effort into having that and having space for that serendipity by doing events, by doing all sorts of workshops, communities of practise."
+  },
+  {
+    "startTime": 4087.85,
+    "person": "Karol",
+    "text": " More than organisations that are, well, self-contained and focus on their whatever is their product."
+  },
+  {
+    "startTime": 4096.45,
+    "person": "Karol",
+    "text": " And now that I think about it, how you explain serendipity and the space for it, it's like, oh, this is actually interesting that this actually is something that is happening."
+  },
+  {
+    "startTime": 4106.81,
+    "person": "Karol",
+    "text": " I saw it happening more often with consulting companies than any other company I ever worked with."
+  },
+  {
+    "startTime": 4113.19,
+    "person": "Karol",
+    "text": " That these events are there because in organisations that are focused on a specific product, task, service, most of the events are around holidays, like specific holidays, like Christmas, etc."
+  },
+  {
+    "startTime": 4132.53,
+    "person": "Karol",
+    "text": " Or around specific work events, like, I don't know, sprint ceremonies or a more planner meeting of all departments, etc."
+  },
+  {
+    "startTime": 4146.45,
+    "person": "Karol",
+    "text": " Which doesn't really spark the will to chat with one another that much because it's like a mandated meeting."
+  },
+  {
+    "startTime": 4155.29,
+    "person": "Karol",
+    "text": " It's extremely boring."
+  },
+  {
+    "startTime": 4156.75,
+    "person": "Karol",
+    "text": " We're mandated to sit through it."
+  },
+  {
+    "startTime": 4158.89,
+    "person": "Karol",
+    "text": " It's like, oh, this again."
+  },
+  {
+    "startTime": 4161.71,
+    "person": "Karol",
+    "text": " And people are already discouraged by joining it."
+  },
+  {
+    "startTime": 4164.33,
+    "person": "Karol",
+    "text": " And then that doesn't really spark spontaneous networking and communication."
+  },
+  {
+    "startTime": 4171.15,
+    "person": "Karol",
+    "text": " That's more like, I want to run away from it as far as possible, as fast as possible."
+  },
+  {
+    "startTime": 4177.41,
+    "person": "Karol",
+    "text": " While having those voluntary events and different groups organising those events that are completely open makes it a lot more interesting."
+  },
+  {
+    "startTime": 4187.03,
+    "person": "Karol",
+    "text": " And creates that space for that assisted serendipity."
+  },
+  {
+    "startTime": 4192.31,
+    "person": "Karol",
+    "text": " And I see you wrote a blog post about it in 2020, actually."
+  },
+  {
+    "startTime": 4196.91,
+    "person": "Karol",
+    "text": " Just Google search that and it's like, oh, there it is."
+  },
+  {
+    "startTime": 4199.83,
+    "person": "Karol",
+    "text": " First result."
+  },
+  {
+    "startTime": 4201.25,
+    "person": "Karol",
+    "text": " Well, no, sorry, not first result, but second result, Emily Webber blog."
+  },
+  {
+    "startTime": 4205.79,
+    "person": "Karol",
+    "text": " There we go."
+  },
+  {
+    "startTime": 4210.05,
+    "person": "Karol",
+    "text": " That is, again, a notion that I never considered."
+  },
+  {
+    "startTime": 4213.91,
+    "person": "Karol",
+    "text": " And I probably wouldn't stumble upon that in the long run without talking to you at all, for that matter."
+  },
+  {
+    "startTime": 4223.05,
+    "person": "Karol",
+    "text": " Okay."
+  },
+  {
+    "startTime": 4223.73,
+    "person": "Karol",
+    "text": " Benefits wise."
+  },
+  {
+    "startTime": 4225.25,
+    "person": "Karol",
+    "text": " We cover support network extensively."
+  },
+  {
+    "startTime": 4230.57,
+    "person": "Karol",
+    "text": " Bridging knowledge extensively."
+  },
+  {
+    "startTime": 4232.73,
+    "person": "Karol",
+    "text": " Capabilities growth."
+  },
+  {
+    "startTime": 4234.75,
+    "person": "Karol",
+    "text": " Yeah, okay."
+  },
+  {
+    "startTime": 4236.85,
+    "person": "Karol",
+    "text": " Probably the three benefits, the three last benefits of capabilities, scaling approaches and enabling collaboration."
+  },
+  {
+    "startTime": 4243.87,
+    "person": "Karol",
+    "text": " I think they're very much intertwined, aren't they?"
+  },
+  {
+    "startTime": 4247.45,
+    "person": "Emily",
+    "text": " Yeah, yeah."
+  },
+  {
+    "startTime": 4250.67,
+    "person": "Emily",
+    "text": " I mean, I think they're all intertwined."
+  },
+  {
+    "startTime": 4254.91,
+    "person": "Emily",
+    "text": " Well, yes, it's fair."
+  },
+  {
+    "startTime": 4258.27,
+    "person": "Karol",
+    "text": " But those like more specifically."
+  },
+  {
+    "startTime": 4261.01,
+    "person": "Emily",
+    "text": " Yeah, I see."
+  },
+  {
+    "startTime": 4262.43,
+    "person": "Emily",
+    "text": " I think the learning thing happens really naturally."
+  },
+  {
+    "startTime": 4265.29,
+    "person": "Emily",
+    "text": " And I would see."
+  },
+  {
+    "startTime": 4266.69,
+    "person": "Emily",
+    "text": " So I have a maturity model and I do community reviews as well."
+  },
+  {
+    "startTime": 4271.95,
+    "person": "Emily",
+    "text": " I think with when communities are communities of practise are quite early on."
+  },
+  {
+    "startTime": 4279.25,
+    "person": "Emily",
+    "text": " They will usually report that the support network, bridging knowledge and learning is something that they do quite, quite quickly."
+  },
+  {
+    "startTime": 4286.47,
+    "person": "Emily",
+    "text": " So even if it's, you know, somebody sharing what they're up to, discussing problems, you know, talking, talking about how they solved something."
+  },
+  {
+    "startTime": 4295.77,
+    "person": "Emily",
+    "text": " That's a really quick way for people to learn."
+  },
+  {
+    "startTime": 4299.57,
+    "person": "Emily",
+    "text": " Yes, a really quick way for people to learn."
+  },
+  {
+    "startTime": 4301.19,
+    "person": "Emily",
+    "text": " There are other things that you can do to make that a bit more structured or semi structured."
+  },
+  {
+    "startTime": 4306.45,
+    "person": "Emily",
+    "text": " And I would always recommend that as a community starts meeting, a community of practise starts meeting, that they start to vary the types of things that they do when they meet."
+  },
+  {
+    "startTime": 4318.53,
+    "person": "Emily",
+    "text": " This is actually interesting."
+  },
+  {
+    "startTime": 4320.19,
+    "person": "Emily",
+    "text": " I was with a client the other day and they hadn't thought about this, actually."
+  },
+  {
+    "startTime": 4326.25,
+    "person": "Emily",
+    "text": " It's like when you meet, you do different things and you focus on different types of things."
+  },
+  {
+    "startTime": 4333.89,
+    "person": "Emily",
+    "text": " So you might focus on learning at some point, you might focus on problem solving on another session and you might focus on learning a kind of internal looking learning."
+  },
+  {
+    "startTime": 4344.61,
+    "person": "Emily",
+    "text": " So like learning from each other in your context."
+  },
+  {
+    "startTime": 4348.11,
+    "person": "Emily",
+    "text": " And you also might focus on learning looking outwards."
+  },
+  {
+    "startTime": 4351.83,
+    "person": "Emily",
+    "text": " So somebody's written a really interesting blog post about something that you think is valuable or, you know, there's a conference talk about something that might be interesting."
+  },
+  {
+    "startTime": 4360.69,
+    "person": "Emily",
+    "text": " And it becomes a bit more like learning more in the round than specifically in your context."
+  },
+  {
+    "startTime": 4368.53,
+    "person": "Emily",
+    "text": " And the other thing that I think is really valuable to do is this concept of deliberate practise, which I think is a great thing to do in a community of practise where you'll take something that you want to learn more about and do some kind of exercise or try it out."
+  },
+  {
+    "startTime": 4387.31,
+    "person": "Emily",
+    "text": " So somebody said to me, a developer, a software engineer once said to me, he said, it's not fair."
+  },
+  {
+    "startTime": 4392.59,
+    "person": "Emily",
+    "text": " He said footballers, they spend most of their time training and then they have they don't have match day all the time."
+  },
+  {
+    "startTime": 4401.23,
+    "person": "Emily",
+    "text": " But as developers, we have match day every day."
+  },
+  {
+    "startTime": 4403.83,
+    "person": "Emily",
+    "text": " So everything you're doing is live."
+  },
+  {
+    "startTime": 4406.19,
+    "person": "Emily",
+    "text": " It's pressure, it's pressure, it's pressure."
+  },
+  {
+    "startTime": 4408.95,
+    "person": "Emily",
+    "text": " And taking that time out to go, how do we improve our skills?"
+  },
+  {
+    "startTime": 4412.39,
+    "person": "Emily",
+    "text": " So then when it comes to match day, we're ready for it."
+  },
+  {
+    "startTime": 4416.59,
+    "person": "Emily",
+    "text": " And, you know, you can do that with like incident tests and things, but there might be other things that you can do."
+  },
+  {
+    "startTime": 4422.21,
+    "person": "Emily",
+    "text": " So I once worked with a front end community and they would take, you know, things like coding carters and they would do little, they were trying to make animals move with CSS, which, you know, they work for a government department."
+  },
+  {
+    "startTime": 4434.39,
+    "person": "Emily",
+    "text": " That's not what they do today."
+  },
+  {
+    "startTime": 4437.67,
+    "person": "Emily",
+    "text": " But it meant that they were, you know, focused on learning skills that would then might become useful later in their day to day."
+  },
+  {
+    "startTime": 4447.53,
+    "person": "Emily",
+    "text": " So they made that like a little kind of test competition thing."
+  },
+  {
+    "startTime": 4451.71,
+    "person": "Emily",
+    "text": " And I've worked with people that do a lot of facilitation."
+  },
+  {
+    "startTime": 4456.97,
+    "person": "Emily",
+    "text": " It's practising your facilitation skills on a group of people that are going to give you feedback."
+  },
+  {
+    "startTime": 4463.23,
+    "person": "Emily",
+    "text": " And you can try stuff out together and learn together rather than just taking those skills and inflicting them on your clients without having any practise around them."
+  },
+  {
+    "startTime": 4475.47,
+    "person": "Emily",
+    "text": " So those kind of, there's lots of different types of learning that you can do."
+  },
+  {
+    "startTime": 4480.49,
+    "person": "Emily",
+    "text": " And some of those are like hackathons as well."
+  },
+  {
+    "startTime": 4482.43,
+    "person": "Emily",
+    "text": " It's really useful."
+  },
+  {
+    "startTime": 4484.89,
+    "person": "Karol",
+    "text": " I absolutely love these kind of deliberate practise sessions."
+  },
+  {
+    "startTime": 4490.33,
+    "person": "Karol",
+    "text": " So one of the smaller communities I attend to, which is a Java member interest group at my company, there was a completely separate session of a deliberate practise for presenting and for building decks so that somebody could prepare a presentation, they were preparing a presentation for a client or so."
+  },
+  {
+    "startTime": 4511.51,
+    "person": "Karol",
+    "text": " And they could come there to run their presentation as a dry run."
+  },
+  {
+    "startTime": 4518.01,
+    "person": "Karol",
+    "text": " And we would comment on it, what could be improved and how and what would make it better, a better, more understandable session."
+  },
+  {
+    "startTime": 4527.95,
+    "person": "Karol",
+    "text": " Absolutely great value from that."
+  },
+  {
+    "startTime": 4530.65,
+    "person": "Karol",
+    "text": " And then I also see how that the lack of deliberate practise goes absolutely wrong because then there is a phrase for that we use in software engineering called resume driven development."
+  },
+  {
+    "startTime": 4542.39,
+    "person": "Karol",
+    "text": " So yeah, it is a thing."
+  },
+  {
+    "startTime": 4545.03,
+    "person": "Karol",
+    "text": " It's a resume driven because somebody wants to work with a specific tech stack or a specific approach."
+  },
+  {
+    "startTime": 4550.89,
+    "person": "Karol",
+    "text": " So instead of looking whether it's viable for whatever they're doing right now, they just force it."
+  },
+  {
+    "startTime": 4559.53,
+    "person": "Karol",
+    "text": " So for example, they need to do an event driven approach and because they want to learn Kafka, they go with Kafka."
+  },
+  {
+    "startTime": 4571.15,
+    "person": "Karol",
+    "text": " And that wouldn't be probably the first or the best choice for what they were doing, but they went with it because they wanted to learn that specific tool."
+  },
+  {
+    "startTime": 4578.69,
+    "person": "Karol",
+    "text": " So they want to put it on their resume that they have experience with this specific tool, which becomes a resume driven development, which is a humongous and horrendous damage to the software that they're building."
+  },
+  {
+    "startTime": 4592.07,
+    "person": "Karol",
+    "text": " Because it may, for example, overcomplicate the software."
+  },
+  {
+    "startTime": 4597.33,
+    "person": "Karol",
+    "text": " It may be unoperable, not maintainable, not extensible, whatever that may be."
+  },
+  {
+    "startTime": 4603.67,
+    "person": "Karol",
+    "text": " Because they use the wrong things and build the wrong things."
+  },
+  {
+    "startTime": 4607.37,
+    "person": "Karol",
+    "text": " Well, to be fair, the things are working, but they will break in the long run because this approach will not be, let's say, scalable or whatever else."
+  },
+  {
+    "startTime": 4618.23,
+    "person": "Karol",
+    "text": " And this is exactly that lack of deliberate practise, because if they had that deliberate practise where they could play around with these things beforehand, they would know that this is not the right way to go."
+  },
+  {
+    "startTime": 4628.23,
+    "person": "Karol",
+    "text": " But because they wanted to learn it, they forced it into a project."
+  },
+  {
+    "startTime": 4633.57,
+    "person": "Karol",
+    "text": " And now we have problems because of that."
+  },
+  {
+    "startTime": 4637.01,
+    "person": "Karol",
+    "text": " And I see that happening all over the place."
+  },
+  {
+    "startTime": 4639.23,
+    "person": "Karol",
+    "text": " It's not a one time thing."
+  },
+  {
+    "startTime": 4641.27,
+    "person": "Karol",
+    "text": " It's an actual thing that is happening in all the organisations, I would argue."
+  },
+  {
+    "startTime": 4646.95,
+    "person": "Karol",
+    "text": " And it costs the organisations a lot of money to do so."
+  },
+  {
+    "startTime": 4652.97,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 4653.57,
+    "person": "Emily",
+    "text": " And you think about that on the kind of, well, maybe extreme, I don't know."
+  },
+  {
+    "startTime": 4659.79,
+    "person": "Emily",
+    "text": " If you are not practising what happens when you have a cyber attack, then you're not going to be able to deal with the cyber attack when it comes."
+  },
+  {
+    "startTime": 4671.68,
+    "person": "Emily",
+    "text": " That's another thing."
+  },
+  {
+    "startTime": 4673.66,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 4674.24,
+    "person": "Emily",
+    "text": " There's a story about that guy, Sully, who landed the aeroplane on the Hudson River."
+  },
+  {
+    "startTime": 4684.38,
+    "person": "Emily",
+    "text": " Oh."
+  },
+  {
+    "startTime": 4686.16,
+    "person": "Emily",
+    "text": " There's that film with Tom Hanks in it."
+  },
+  {
+    "startTime": 4688.68,
+    "person": "Emily",
+    "text": " I think the reason he was able to do that, so instead of crash the plane and kill loads of people, was because he had kind of practised it before."
+  },
+  {
+    "startTime": 4700.46,
+    "person": "Emily",
+    "text": " Oh."
+  },
+  {
+    "startTime": 4701.02,
+    "person": "Emily",
+    "text": " What happens in this situation."
+  },
+  {
+    "startTime": 4702.8,
+    "person": "Emily",
+    "text": " So that stuff kind of is in your head so that you can draw on it at the point where, you know, plane's going to crash."
+  },
+  {
+    "startTime": 4714.32,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 4715.98,
+    "person": "Emily",
+    "text": " And I think the same, and like similarly, we're talking about the other benefits as well."
+  },
+  {
+    "startTime": 4720.46,
+    "person": "Emily",
+    "text": " So it's like scaling approaches."
+  },
+  {
+    "startTime": 4722.1,
+    "person": "Emily",
+    "text": " I think there's two aspects to scaling approaches."
+  },
+  {
+    "startTime": 4724.52,
+    "person": "Emily",
+    "text": " Sometimes, and I kind of bundle this in slightly as well, is that if you've got a problem, and you're in an organisation and you're trying to do something about it, it can be really hard to do as a single person doing that."
+  },
+  {
+    "startTime": 4739.22,
+    "person": "Emily",
+    "text": " But when you have a group of people that are backing you up and sharing that issue, it kind of creates a louder voice so you're able to make changes that you wouldn't be able to otherwise."
+  },
+  {
+    "startTime": 4756.46,
+    "person": "Karol",
+    "text": " And also, in that sense, scaling approaches, if you then go into a community and show your approach and you can get feedback that your approach actually will suffer some problems in the longer run."
+  },
+  {
+    "startTime": 4770.36,
+    "person": "Karol",
+    "text": " So that you also learn not to scale that approach because this approach is not feasible for what you're trying to solve, which is also a great way to scale approaches because then the community will probably tell you what approach will scale properly."
+  },
+  {
+    "startTime": 4785.48,
+    "person": "Karol",
+    "text": " This is always the case, at least if I look from my perspective of the architecture field I'm doing, there are multiple approaches to do integration."
+  },
+  {
+    "startTime": 4798.78,
+    "person": "Karol",
+    "text": " All of these approaches require not only the technical expertise, but also a social technical expertise from architects."
+  },
+  {
+    "startTime": 4808.3,
+    "person": "Karol",
+    "text": " Because while you have software architects that design systems, they're contained within that system, that boundary with their dev team or two or whatever."
+  },
+  {
+    "startTime": 4818.62,
+    "person": "Karol",
+    "text": " But at the same time, if I'm an integration architect, it's not only about allowing the flow of data, it's also bringing people to the table to discuss that."
+  },
+  {
+    "startTime": 4827.94,
+    "person": "Karol",
+    "text": " And this is something that you can learn and practise through a community as well, in that sense, just how to do that, because there are already people who figured it out, or have a natural ability to do so."
+  },
+  {
+    "startTime": 4843.94,
+    "person": "Karol",
+    "text": " Me being autistic, I had to figure it out on my own how to do that, because my social skills are non existent."
+  },
+  {
+    "startTime": 4851.02,
+    "person": "Karol",
+    "text": " So I had to build algorithms to do that, so I had to learn it from other people."
+  },
+  {
+    "startTime": 4858.64,
+    "person": "Karol",
+    "text": " There was no way around it for me to naturally just dive into that."
+  },
+  {
+    "startTime": 4862.62,
+    "person": "Karol",
+    "text": " No, I had to go into, here I need to tone things down, here I need to be more firm about things, here I need to try to be the negotiator, mediator, etc."
+  },
+  {
+    "startTime": 4872.56,
+    "person": "Karol",
+    "text": " These are things that you do not learn in that explicit knowledge."
+  },
+  {
+    "startTime": 4880.98,
+    "person": "Karol",
+    "text": " These are things that you will have in that tribal knowledge."
+  },
+  {
+    "startTime": 4885.14,
+    "person": "Karol",
+    "text": " The tribal knowledge that says, oh, I worked with this guy before, watch out for this, this and that, when you're discussing things with that, because he's not very fond of this or that."
+  },
+  {
+    "startTime": 4894.46,
+    "person": "Karol",
+    "text": " This will not be in a wiki or a doc."
+  },
+  {
+    "startTime": 4898.0,
+    "person": "Karol",
+    "text": " This is something that somebody learned a long time ago, that the guy has a pet peeve, and you need to watch out not to mention it, because otherwise you'll not be able to work with the guy, because he'll be very, very against you, because you, for example, like what he does likes, etc."
+  },
+  {
+    "startTime": 4914.5,
+    "person": "Karol",
+    "text": " And these are, I think, these additional things that is the implicit knowledge, tribal knowledge that comes from communities, especially if this is a community of practise in one cohesive organisation, because if it's beyond an organisation, then it's a little bit of a different story."
+  },
+  {
+    "startTime": 4931.66,
+    "person": "Karol",
+    "text": " Speaking about beyond an organisation, because, well, in the book, you mentioned specifically that the communities of practise are within one organisation, so often should be supported by that organisation and recognised by that organisation."
+  },
+  {
+    "startTime": 4949.24,
+    "person": "Karol",
+    "text": " It's not that these are limited to only to employees, but also to contractors, externals, etc., which is fantastic."
+  },
+  {
+    "startTime": 4958.44,
+    "person": "Karol",
+    "text": " But can we take what you wrote in the book about building successful communities of practise, and is it feasible to translate that into really building any community, and to what extent?"
+  },
+  {
+    "startTime": 4974.3,
+    "person": "Emily",
+    "text": " Yeah, I think there are elements that are."
+  },
+  {
+    "startTime": 4976.96,
+    "person": "Emily",
+    "text": " So the book, I mainly focus it, as you say, on within organisations, or I've also worked with organisations that have kind of multiple, a conglomerate of organisations, maybe."
+  },
+  {
+    "startTime": 4991.02,
+    "person": "Emily",
+    "text": " So similarly, and so a lot of my focus is on, yeah, that, that, what are the organisational, some of the kind of, I guess, some of the changes in this book that weren't in the last book are some of the organisational conditions around that as well."
+  },
+  {
+    "startTime": 5003.06,
+    "person": "Emily",
+    "text": " But I think there's challenges around organisational conditions for any kind of learning, too."
+  },
+  {
+    "startTime": 5010.62,
+    "person": "Emily",
+    "text": " But the things that I think are particularly useful in the book that apply to anything, so things like sense of community, there are elements around how does a community of practise develop and what are some of the things that you should be focused on."
+  },
+  {
+    "startTime": 5024.52,
+    "person": "Emily",
+    "text": " So I myself run a community of practise that is not organised, or community, sorry, it's not a community."
+  },
+  {
+    "startTime": 5031.06,
+    "person": "Emily",
+    "text": " That's a community of something, I'm not sure."
+  },
+  {
+    "startTime": 5032.96,
+    "person": "Emily",
+    "text": " A community of people that connect around, kind of broadly around people and teams and stuff."
+  },
+  {
+    "startTime": 5040.76,
+    "person": "Emily",
+    "text": " That is called Agile in the ether, and some of me regrets the name, but it's been going for a long time now."
+  },
+  {
+    "startTime": 5048.02,
+    "person": "Emily",
+    "text": " And so there's, I think there's, so the answer is yes, there's a lot of stuff that is applicable across both, across many different types, including, we touched on earlier about kind of trust and how people connect, I think."
+  },
+  {
+    "startTime": 5065.0,
+    "person": "Emily",
+    "text": " So in this book, I talk about community size and relate it to what I often think about when I think about size of teams, communities, organisations is Dunbar's number."
+  },
+  {
+    "startTime": 5082.08,
+    "person": "Emily",
+    "text": " So Robin Dunbar was a social anthropologist, I think that's what he called himself, and he did a lot of studies around human group sizing, and the, it's kind of the fractal nature of human social groups and how many friends we can have, or stay connected to, based on the size of our prefrontal cortex."
+  },
+  {
+    "startTime": 5105.38,
+    "person": "Emily",
+    "text": " He was originally studying apes, and then he moved to studying humans."
+  },
+  {
+    "startTime": 5111.74,
+    "person": "Karol",
+    "text": " Relevant, nonetheless."
+  },
+  {
+    "startTime": 5113.74,
+    "person": "Emily",
+    "text": " Apes have smaller group sizes."
+  },
+  {
+    "startTime": 5116.78,
+    "person": "Emily",
+    "text": " And there's a lot of patterns seen over history around kind of social group sizing, which I think is important in this context, and he actually, he wrote, or he contributed to a book called The Social Brain that was been out recently, which is mostly written by, I've just, let me bring up her name, because I don't want to not say it, and I've just dropped out my head."
+  },
+  {
+    "startTime": 5145.22,
+    "person": "Emily",
+    "text": " Tracy Camilleri and Samantha Rockey, which is about the psychology of successful groups, and they also talk about this group sizing."
+  },
+  {
+    "startTime": 5155.02,
+    "person": "Emily",
+    "text": " So I was thinking about it like this, is you can't build trust with thousand people."
+  },
+  {
+    "startTime": 5160.36,
+    "person": "Emily",
+    "text": " That's, it doesn't, it is impossible in our heads to connect to that many people."
+  },
+  {
+    "startTime": 5166.92,
+    "person": "Emily",
+    "text": " So it's often worth, in any group, community practise, creating smaller groups that are more manageable."
+  },
+  {
+    "startTime": 5174.46,
+    "person": "Emily",
+    "text": " And there are some elements that the larger the group you have, different stuff happens, and there's different types of levels of camaraderie, and you could have a big networked group, but you will end up having smaller pockets within it so people can build trust."
+  },
+  {
+    "startTime": 5191.16,
+    "person": "Emily",
+    "text": " And I think that becomes, in any community, I think that becomes really important, is how do you create the conditions for people to connect to each other so that they can feel connected to the bigger group?"
+  },
+  {
+    "startTime": 5202.06,
+    "person": "Emily",
+    "text": " So that's why I talk about, if you have a really large community, whatever, are you creating opportunities for either smaller working groups or just smaller groups so people can build to connect with people and build confidence that they can then bring back to the larger group?"
+  },
+  {
+    "startTime": 5224.62,
+    "person": "Emily",
+    "text": " So, like, I think all of those things become relevant in any group, whether it's a community of practise, community of whatever, or something else."
+  },
+  {
+    "startTime": 5236.63,
+    "person": "Karol",
+    "text": " So I'm literally 10 pages before you mentioned Dunbar's number, Dunbar's graph, which basically is one and a half is intimate relationships, five is close friends, 15 best friends, 50 good friends, 150 friends, 500 acquaintances, and then 1,500 is known names."
+  },
+  {
+    "startTime": 5261.64,
+    "person": "Karol",
+    "text": " So, yeah, everybody has a limit, and it's extremely funny in that sense, if I put this in the perspective of, let's say, Dutch society of a small town, and I live in a small town in the Netherlands, Dutch people in smaller towns have their social circles really full, really early on, because in those towns, people live from generation to generation."
+  },
+  {
+    "startTime": 5287.76,
+    "person": "Karol",
+    "text": " So their parents knew each other, their grandparents knew each other, since kindergarten, they have known of each other."
+  },
+  {
+    "startTime": 5294.46,
+    "person": "Karol",
+    "text": " So their social circles are extremely full, usually."
+  },
+  {
+    "startTime": 5299.4,
+    "person": "Karol",
+    "text": " And this are also sociological studies over expats in the Netherlands, that expats have really troubles making friends with Dutch people."
+  },
+  {
+    "startTime": 5309.16,
+    "person": "Karol",
+    "text": " Because of that, exactly these numbers, basically, they already have those numbers and those groups filled in."
+  },
+  {
+    "startTime": 5317.7,
+    "person": "Karol",
+    "text": " So you land in maybe the group known names or acquaintances, but not further down the line."
+  },
+  {
+    "startTime": 5323.84,
+    "person": "Karol",
+    "text": " And this is a psychological, social, technical, no, not social, technical, social problem, basically."
+  },
+  {
+    "startTime": 5333.84,
+    "person": "Karol",
+    "text": " And I really took that advice in terms of meeting formats from the book, it's like, oh, okay, we have the whole group, and that's perfect."
+  },
+  {
+    "startTime": 5344.32,
+    "person": "Karol",
+    "text": " But this is then going to be not exactly building trust among people."
+  },
+  {
+    "startTime": 5349.16,
+    "person": "Karol",
+    "text": " And this will be like, people will have a lot of distance to it."
+  },
+  {
+    "startTime": 5351.92,
+    "person": "Karol",
+    "text": " So let's like, fragment this into like specific topics, and run smaller groups on specific topics."
+  },
+  {
+    "startTime": 5360.36,
+    "person": "Karol",
+    "text": " So like working groups, which then creates a lot more interaction, a lot more trust."
+  },
+  {
+    "startTime": 5366.88,
+    "person": "Karol",
+    "text": " And I see already this in practise of bridging the gap, that this actually started working to the benefit that people that were somewhat passive, that we are actually getting them engaged through that."
+  },
+  {
+    "startTime": 5381.22,
+    "person": "Karol",
+    "text": " And there's actually ongoing relationship building through conversation, through sparring, through learning from one another, and clashing the ideas."
+  },
+  {
+    "startTime": 5392.04,
+    "person": "Karol",
+    "text": " And it's absolutely wonderful to see."
+  },
+  {
+    "startTime": 5395.68,
+    "person": "Karol",
+    "text": " So if you ever wondered, is this book making an impact?"
+  },
+  {
+    "startTime": 5398.9,
+    "person": "Karol",
+    "text": " Yes, yes, it is."
+  },
+  {
+    "startTime": 5401.64,
+    "person": "Karol",
+    "text": " So thank you for that, because it's beautiful."
+  },
+  {
+    "startTime": 5404.94,
+    "person": "Emily",
+    "text": " I hear, and I heard this the other day, I was talking to someone, one of my clients, one of the communities of practise, and they, the way that they run their community practise is they have events and they're online."
+  },
+  {
+    "startTime": 5419.14,
+    "person": "Emily",
+    "text": " And they have hundreds of people come to it, and it's very broadcast."
+  },
+  {
+    "startTime": 5423.7,
+    "person": "Emily",
+    "text": " And to me, that's like, that's a useful thing."
+  },
+  {
+    "startTime": 5427.04,
+    "person": "Emily",
+    "text": " I don't think that's quite the collaboration, it doesn't have the collaboration aspect that I would like to see from a community of practise."
+  },
+  {
+    "startTime": 5434.92,
+    "person": "Emily",
+    "text": " But I was thinking about this, if you're online with a big group of people, usually there's one person talking, and there's everyone else listening."
+  },
+  {
+    "startTime": 5443.08,
+    "person": "Emily",
+    "text": " And if you don't feel comfortable in a big group, or, which many of us don't, if we don't know people, it's really, you know, it's really hard to speak up and say something in that group."
+  },
+  {
+    "startTime": 5458.62,
+    "person": "Emily",
+    "text": " So yeah, those connections really help with that."
+  },
+  {
+    "startTime": 5463.3,
+    "person": "Karol",
+    "text": " Yeah, it's a humongous problem being groups for people who are introverted, or ADHDers or autistics."
+  },
+  {
+    "startTime": 5480.28,
+    "person": "Karol",
+    "text": " It's not always comfortable."
+  },
+  {
+    "startTime": 5481.96,
+    "person": "Karol",
+    "text": " Some are very comfortable with that, because if you get an extroverted ADHDer, oh, they're going to be fantastic in a group."
+  },
+  {
+    "startTime": 5488.86,
+    "person": "Karol",
+    "text": " But for a large number of people, this is just simply intimidating."
+  },
+  {
+    "startTime": 5496.32,
+    "person": "Karol",
+    "text": " That's what it is."
+  },
+  {
+    "startTime": 5497.54,
+    "person": "Karol",
+    "text": " Being in a group, if you don't know people in that group, it's intimidating."
+  },
+  {
+    "startTime": 5500.64,
+    "person": "Karol",
+    "text": " If I look at it from the perspective of me moving to the Netherlands from Poland, it was really intimidating to go outside and go join events in my town, because I didn't know people."
+  },
+  {
+    "startTime": 5515.04,
+    "person": "Karol",
+    "text": " After four years of living in the Netherlands and building those relationships with the local community and having friends, knowing other parents, for example, through school, etc."
+  },
+  {
+    "startTime": 5527.1,
+    "person": "Karol",
+    "text": " Now going outside of my home is actually extremely pleasant, because we just wave hi, every five minutes we meet somebody who we know, and it's brilliant."
+  },
+  {
+    "startTime": 5537.12,
+    "person": "Karol",
+    "text": " It makes one happy, but to get to that state, either you need opportunity or you need conscious effort, or best of both."
+  },
+  {
+    "startTime": 5551.26,
+    "person": "Karol",
+    "text": " For me, that's constant effort, most of the time in terms of my local township, but there are opportunities."
+  },
+  {
+    "startTime": 5561.12,
+    "person": "Karol",
+    "text": " If you grab those opportunities, that's great, but somebody needs to create space for those opportunities to happen."
+  },
+  {
+    "startTime": 5569.42,
+    "person": "Karol",
+    "text": " Organically, they don't come as often, mostly by working on specific projects, working in specific teams, yes, but that's limiting to this project or this team."
+  },
+  {
+    "startTime": 5581.34,
+    "person": "Karol",
+    "text": " To have a broader network and to have the sense of belonging, it requires, I think, a lot more, and this is where those communities of practise really come into play to build those opportunities."
+  },
+  {
+    "startTime": 5595.74,
+    "person": "Karol",
+    "text": " We want to have webinars at Bridging the Gap, sure, and I'm very aware that the webinar will be of benefit to the members and to the general public if we air it like this conversation, but it's not building the community, it's just benefiting the community."
+  },
+  {
+    "startTime": 5618.54,
+    "person": "Karol",
+    "text": " We're planning the first meeting for the whole community somewhere in January, and it will be happening in that digital 2D workspace that people can walk around."
+  },
+  {
+    "startTime": 5634.36,
+    "person": "Karol",
+    "text": " It will have an agenda that you come in, doors are open earlier, come in and have a conversation, explicitly invite for that, and there will be a guest speaker, but this will not be live streamed to the broad internet."
+  },
+  {
+    "startTime": 5646.86,
+    "person": "Karol",
+    "text": " This will be in that particular digital space, so only people who come there will be able to experience that, but then they will still be able to talk to that speaker afterwards, because he'll be roaming as a digital avatar, hopefully."
+  },
+  {
+    "startTime": 5660.26,
+    "person": "Karol",
+    "text": " I'm still going to have to do so, but that means that people can actually roam into there and have conversations, go outside of the lecture if the lecture is boring and have a conversation inside of it, and this is that creating of, at least in the digital world, those opportunities."
+  },
+  {
+    "startTime": 5677.18,
+    "person": "Karol",
+    "text": " While, yeah, well, just running webinars is not going to build a community in that sense, right?"
+  },
+  {
+    "startTime": 5685.76,
+    "person": "Emily",
+    "text": " Yeah, actually, so I moved four years ago, I moved to another town."
+  },
+  {
+    "startTime": 5692.66,
+    "person": "Emily",
+    "text": " I moved from the south of England to the north of England, and I don't have children, so I don't also have that, like, there is a meeting parent thing that happens, which I don't have."
+  },
+  {
+    "startTime": 5711.12,
+    "person": "Emily",
+    "text": " And also, I work from home, and I work for myself, so I don't have, like, an organisation to meet people, so I was a bit like, how am I going to meet people?"
+  },
+  {
+    "startTime": 5719.84,
+    "person": "Emily",
+    "text": " I'm a middle-aged woman, I don't, I'm not going out to bars, I'm not like, how do you meet people when you're in that situation?"
+  },
+  {
+    "startTime": 5729.28,
+    "person": "Emily",
+    "text": " But what, so what I did is I started a meet-up, and I just made friends that way."
+  },
+  {
+    "startTime": 5738.48,
+    "person": "Emily",
+    "text": " So it was a physical meet-up, met people, I live near Liverpool now, so, and I'm not actually running a meet-up anymore, but I do, I do have some friends, I have friends that I made from doing that."
+  },
+  {
+    "startTime": 5751.74,
+    "person": "Emily",
+    "text": " So now I have a bit more of a, kind of, just a bit more of a social network because of it."
+  },
+  {
+    "startTime": 5759.72,
+    "person": "Emily",
+    "text": " But there was something, something I've been talking about recently with clients, and again, it fits into that size thing for me."
+  },
+  {
+    "startTime": 5767.74,
+    "person": "Emily",
+    "text": " So I've been talking about three interaction modes for communities of practise, which are broadcast, transactional and collaborative."
+  },
+  {
+    "startTime": 5779.76,
+    "person": "Emily",
+    "text": " And broadcast is, you know, someone talks, people listen, that's your webinars."
+  },
+  {
+    "startTime": 5787.12,
+    "person": "Emily",
+    "text": " Transactional is where you're exchanging information, it could be discussion-based."
+  },
+  {
+    "startTime": 5793.36,
+    "person": "Emily",
+    "text": " So your discussion-based type things, and collaborative is actually when you're, like, problem-solving together and creating something that's bigger than the sum of its parts."
+  },
+  {
+    "startTime": 5802.32,
+    "person": "Emily",
+    "text": " And I think a community of practise is all three of those things."
+  },
+  {
+    "startTime": 5805.9,
+    "person": "Emily",
+    "text": " What I've been talking about with clients recently, thinking about size."
+  },
+  {
+    "startTime": 5811.82,
+    "person": "Emily",
+    "text": " So the other thing about Dhanbar's number and those social groups, I think, is another aspect of that Dhanbar's graph and those numbers is that the smaller the group, so your kind of intimates, the people that you live with, that you see every day, and the frequency of meeting changes depending on what group it is."
+  },
+  {
+    "startTime": 5834.04,
+    "person": "Emily",
+    "text": " So that smaller group of five, you will be in touch with more frequently than that group of 50, that group of 150, you're in touch with a lot less frequently."
+  },
+  {
+    "startTime": 5846.46,
+    "person": "Emily",
+    "text": " And I think that is true with the groupings in organisations as well."
+  },
+  {
+    "startTime": 5850.5,
+    "person": "Emily",
+    "text": " So if you have a large group, it might be more broadcast and it might meet less frequently than if you have, you know, a smaller, quite focused working group that is very collaborative and trying to achieve something."
+  },
+  {
+    "startTime": 5864.18,
+    "person": "Emily",
+    "text": " And then communities of practise will sit somewhere in the middle of that and it will have all of those aspects to it."
+  },
+  {
+    "startTime": 5872.54,
+    "person": "Emily",
+    "text": " Yeah, and keeping that in mind that you're not always just broadcast mode, because that doesn't give you the other bits that you need as well."
+  },
+  {
+    "startTime": 5883.78,
+    "person": "Karol",
+    "text": " Yeah, that makes sense."
+  },
+  {
+    "startTime": 5885.96,
+    "person": "Karol",
+    "text": " I think one of the things that kept bridging the gap going over the last three and a half years is that we agreed to meet every week."
+  },
+  {
+    "startTime": 5896.36,
+    "person": "Karol",
+    "text": " And it's like, in a small group, at first, it was the two of us, then it was the three of us, four of us, five of us."
+  },
+  {
+    "startTime": 5902.24,
+    "person": "Karol",
+    "text": " And we're literally meeting every week."
+  },
+  {
+    "startTime": 5906.5,
+    "person": "Karol",
+    "text": " Not always the whole group."
+  },
+  {
+    "startTime": 5909.26,
+    "person": "Karol",
+    "text": " Sometimes there's just two of us, depending on our, well, responsibilities as parents, partners, etc."
+  },
+  {
+    "startTime": 5918.38,
+    "person": "Karol",
+    "text": " But this was the thing that kept us going, because we met very, very often."
+  },
+  {
+    "startTime": 5926.02,
+    "person": "Karol",
+    "text": " And yeah, the intimacy of those meetings, those meetings have various forms."
+  },
+  {
+    "startTime": 5932.3,
+    "person": "Karol",
+    "text": " Sometimes we work on things collaboratively, otherwise it's that transactional aspect, we just exchange things."
+  },
+  {
+    "startTime": 5938.52,
+    "person": "Karol",
+    "text": " Sometimes it's just like really transactionally a status meeting of what we're doing, what's going on."
+  },
+  {
+    "startTime": 5944.18,
+    "person": "Karol",
+    "text": " And sometimes, I'm joking, this is a group therapy session at times."
+  },
+  {
+    "startTime": 5949.5,
+    "person": "Karol",
+    "text": " We just vent our frustrations and talk about the problems we're facing that are absolutely frustrating the hell out of us."
+  },
+  {
+    "startTime": 5958.76,
+    "person": "Karol",
+    "text": " And this is the benefit."
+  },
+  {
+    "startTime": 5960.4,
+    "person": "Karol",
+    "text": " And we're still progressing because of that, because we're adding to, oh, maybe we can solve it this way, maybe we can actually find a way around certain aspects, etc."
+  },
+  {
+    "startTime": 5968.62,
+    "person": "Karol",
+    "text": " But if that was a group of 150 people meeting every week, that wouldn't be sustainable at all."
+  },
+  {
+    "startTime": 5976.7,
+    "person": "Karol",
+    "text": " That would be probably horrendous to run."
+  },
+  {
+    "startTime": 5981.28,
+    "person": "Karol",
+    "text": " And it would be very different."
+  },
+  {
+    "startTime": 5983.92,
+    "person": "Karol",
+    "text": " Very different, yeah."
+  },
+  {
+    "startTime": 5985.64,
+    "person": "Karol",
+    "text": " And would be probably a lot of people would just sit there not saying a single word over the course of the entire session, which I would find that this would be horrendous for a lot of people and they would probably stop attending very quickly."
+  },
+  {
+    "startTime": 6001.14,
+    "person": "Karol",
+    "text": " And this would be just sad in that regard."
+  },
+  {
+    "startTime": 6005.98,
+    "person": "Karol",
+    "text": " And that's why having the space to have ad hoc conversations outside of the bigger group, I find it crucial."
+  },
+  {
+    "startTime": 6014.78,
+    "person": "Karol",
+    "text": " And this is what really got me thinking about having that 2D space online, because I read it in your book."
+  },
+  {
+    "startTime": 6024.08,
+    "person": "Karol",
+    "text": " And I was like, oh, yeah, that's freaking obvious."
+  },
+  {
+    "startTime": 6026.34,
+    "person": "Karol",
+    "text": " I didn't think about that."
+  },
+  {
+    "startTime": 6027.56,
+    "person": "Karol",
+    "text": " Now that I read it, that's like, yeah, that makes all the sense to do so."
+  },
+  {
+    "startTime": 6033.16,
+    "person": "Karol",
+    "text": " And I was like, okay, we're going to grow."
+  },
+  {
+    "startTime": 6035.82,
+    "person": "Karol",
+    "text": " Now we need to have tools to grow further the community, which means we need to have places for people to express themselves and have conversations and ad hoc conversations."
+  },
+  {
+    "startTime": 6047.16,
+    "person": "Karol",
+    "text": " And for a large number of groups that I joined over the years, they didn't have that understanding."
+  },
+  {
+    "startTime": 6055.58,
+    "person": "Karol",
+    "text": " And there were communities that completely fell apart because there was a humongous disconnect through that."
+  },
+  {
+    "startTime": 6061.92,
+    "person": "Karol",
+    "text": " So disconnect because that the lack of intimacy between members and the frequency was off in that sense, based on the size of the group."
+  },
+  {
+    "startTime": 6072.72,
+    "person": "Karol",
+    "text": " So this remark, just putting this as a visible aspect of group dynamics and communities is brilliant because it just shows, oh, you need to think about that in that context."
+  },
+  {
+    "startTime": 6089.14,
+    "person": "Karol",
+    "text": " And that's probably a lot of people, really smart people, but they're not experts in communities or psychology would probably completely omit when trying to build a community."
+  },
+  {
+    "startTime": 6102.16,
+    "person": "Emily",
+    "text": " Yeah, I think as well that people have different motivations for taking part in communities."
+  },
+  {
+    "startTime": 6112.7,
+    "person": "Emily",
+    "text": " And it could be like some people do are really motivated by bringing people together."
+  },
+  {
+    "startTime": 6118.52,
+    "person": "Emily",
+    "text": " Some people are motivated by teaching other people."
+  },
+  {
+    "startTime": 6120.68,
+    "person": "Emily",
+    "text": " Some people want to learn things."
+  },
+  {
+    "startTime": 6122.06,
+    "person": "Emily",
+    "text": " Sometimes if someone is new to a role or a practise or an organisation, they're just trying to sense make and work out what's going on."
+  },
+  {
+    "startTime": 6132.62,
+    "person": "Emily",
+    "text": " And motivations might change, but there are different reasons for people taking part."
+  },
+  {
+    "startTime": 6138.38,
+    "person": "Karol",
+    "text": " Like building a social network in your case of the meetup."
+  },
+  {
+    "startTime": 6141.84,
+    "person": "Emily",
+    "text": " Yeah, exactly."
+  },
+  {
+    "startTime": 6143.28,
+    "person": "Karol",
+    "text": " In a workspace, that would be probably a very, very abstract motivation, but a motivation that can happen nonetheless."
+  },
+  {
+    "startTime": 6155.52,
+    "person": "Karol",
+    "text": " You're right, this will change."
+  },
+  {
+    "startTime": 6158.32,
+    "person": "Emily",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 6159.08,
+    "person": "Emily",
+    "text": " And it's useful to, I guess it's useful to kind of allow, to understand that and allow people to connect in different ways because of it."
+  },
+  {
+    "startTime": 6169.82,
+    "person": "Karol",
+    "text": " All right."
+  },
+  {
+    "startTime": 6173.43,
+    "person": "Karol",
+    "text": " I want to touch upon one more topic, which is like going away from all the discussion that we had so far."
+  },
+  {
+    "startTime": 6181.15,
+    "person": "Karol",
+    "text": " So obviously you have a website for communities of practise related to your professional work, passive."
+  },
+  {
+    "startTime": 6191.69,
+    "person": "Karol",
+    "text": " And specifically on the website, other than training, consultancy, the book, et cetera, and articles, you have tools."
+  },
+  {
+    "startTime": 6201.85,
+    "person": "Karol",
+    "text": " And if somebody listening to or watching the recording of this live stream would want to work more consciously or explicitly on their community."
+  },
+  {
+    "startTime": 6216.37,
+    "person": "Karol",
+    "text": " My dog is going crazy for some reason."
+  },
+  {
+    "startTime": 6220.18,
+    "person": "Karol",
+    "text": " There we go."
+  },
+  {
+    "startTime": 6224.68,
+    "person": "Karol",
+    "text": " Depending on the size of the community that they're trying to work with, what would you say that they should do with the tools that you have?"
+  },
+  {
+    "startTime": 6234.52,
+    "person": "Karol",
+    "text": " Because there are quite a few of them."
+  },
+  {
+    "startTime": 6236.64,
+    "person": "Karol",
+    "text": " I'm just going to pop them on screen for people."
+  },
+  {
+    "startTime": 6241.16,
+    "person": "Karol",
+    "text": " There we go."
+  },
+  {
+    "startTime": 6241.96,
+    "person": "Karol",
+    "text": " There we go."
+  },
+  {
+    "startTime": 6242.72,
+    "person": "Karol",
+    "text": " There's quite a few of them in the tools section."
+  },
+  {
+    "startTime": 6244.88,
+    "person": "Karol",
+    "text": " We have the community of practise canvas."
+  },
+  {
+    "startTime": 6248.98,
+    "person": "Karol",
+    "text": " We have the maturity model, effectiveness review, and organisational conditions for communities of practise maturity model, which is a long title."
+  },
+  {
+    "startTime": 6260.22,
+    "person": "Karol",
+    "text": " And probably for the aspect of running in a larger organisation where you already have an established community and you want to, I'm guessing, make it self-sustaining."
+  },
+  {
+    "startTime": 6273.74,
+    "person": "Karol",
+    "text": " So if somebody watching here, other than, of course, reading the book, because I think there's a very nice framework and blueprint for how to begin consciously working on a community of practise."
+  },
+  {
+    "startTime": 6286.62,
+    "person": "Karol",
+    "text": " But we have those tools."
+  },
+  {
+    "startTime": 6288.64,
+    "person": "Karol",
+    "text": " What can we do with those tools and when to use them, when it's relevant?"
+  },
+  {
+    "startTime": 6292.9,
+    "person": "Emily",
+    "text": " So the book actually follows."
+  },
+  {
+    "startTime": 6299.7,
+    "person": "Emily",
+    "text": " The book actually follows the maturity model and the canvas, actually."
+  },
+  {
+    "startTime": 6303.02,
+    "person": "Emily",
+    "text": " So the canvas is a really useful way of."
+  },
+  {
+    "startTime": 6307.66,
+    "person": "Emily",
+    "text": " Let me go back slightly to the maturity model talks about a number of phases of a community of practise, which I think are worthwhile knowing."
+  },
+  {
+    "startTime": 6318.7,
+    "person": "Emily",
+    "text": " I think in some ways they relate to any community, but the content in that maturity model is specific to an organisation, although not specific to any particular organisations."
+  },
+  {
+    "startTime": 6332.62,
+    "person": "Emily",
+    "text": " So some of the content depends on your own context."
+  },
+  {
+    "startTime": 6335.94,
+    "person": "Emily",
+    "text": " But the phases that I talk about there are potential, forming, maturing and self-sustaining."
+  },
+  {
+    "startTime": 6343.88,
+    "person": "Emily",
+    "text": " And potential means that there is a potential for a community of practise to happen."
+  },
+  {
+    "startTime": 6349.1,
+    "person": "Emily",
+    "text": " Maybe there are people that have the same role, thinking about starting something, have some enthusiasm around it."
+  },
+  {
+    "startTime": 6355.42,
+    "person": "Emily",
+    "text": " Forming is where people start to get together."
+  },
+  {
+    "startTime": 6360.86,
+    "person": "Emily",
+    "text": " Maturing is where, you know, the types of things that the community does and the relationships mature and self-sustaining is where it just runs itself."
+  },
+  {
+    "startTime": 6369.64,
+    "person": "Emily",
+    "text": " And it's just part and parcel of every day, which isn't always that easy to get to because things change as organisations change, as people join the community."
+  },
+  {
+    "startTime": 6381.96,
+    "person": "Emily",
+    "text": " They might move in various directions."
+  },
+  {
+    "startTime": 6385.0,
+    "person": "Emily",
+    "text": " So what I would say is at the beginning, if it's potential and you're a person or there's a couple of you that want to get something started, just having an idea of what the community is about and starting to get people together is kind of what you need to worry about."
+  },
+  {
+    "startTime": 6399.58,
+    "person": "Emily",
+    "text": " As you're going through forming, I think a great thing to do, as mentioned earlier, is get people together and just start talking about what you're sharing stories, talking about what you're up to, some of the things that you're pleased with, some challenges that you've had, those kind of things."
+  },
+  {
+    "startTime": 6413.18,
+    "person": "Emily",
+    "text": " And I think around that time when you are starting to get together and you and you've met maybe a few times, it's a good place to look at the community practise canvas."
+  },
+  {
+    "startTime": 6423.94,
+    "person": "Emily",
+    "text": " So the canvas talks about a number of things."
+  },
+  {
+    "startTime": 6427.56,
+    "person": "Emily",
+    "text": " It talks about members."
+  },
+  {
+    "startTime": 6428.94,
+    "person": "Emily",
+    "text": " So who should be a member of your community?"
+  },
+  {
+    "startTime": 6433.42,
+    "person": "Emily",
+    "text": " I'm not, particularly if you're an organisation, I don't think the answer is open it up to everyone."
+  },
+  {
+    "startTime": 6438.8,
+    "person": "Emily",
+    "text": " I think it's useful to have some criteria around it so it can create more psychological safety if you know who is a member and why they're a member."
+  },
+  {
+    "startTime": 6450.04,
+    "person": "Emily",
+    "text": " So some criteria around that is useful."
+  },
+  {
+    "startTime": 6452.56,
+    "person": "Emily",
+    "text": " It talks about name on there, which you think name your community would be easy, but I've been in workshops where that bit takes absolutely ages."
+  },
+  {
+    "startTime": 6464.96,
+    "person": "Karol",
+    "text": " We say that in IT, we say that naming is the hardest part of architecture."
+  },
+  {
+    "startTime": 6473.76,
+    "person": "Emily",
+    "text": " And you want it to be clear."
+  },
+  {
+    "startTime": 6475.56,
+    "person": "Emily",
+    "text": " So with the community, you want to be clear so people can discover it."
+  },
+  {
+    "startTime": 6478.28,
+    "person": "Emily",
+    "text": " So if you name it, I've seen organisations where it's like the blue bird team or whatever, and everyone's like, what the hell does that team do?"
+  },
+  {
+    "startTime": 6485.02,
+    "person": "Emily",
+    "text": " No idea."
+  },
+  {
+    "startTime": 6486.62,
+    "person": "Emily",
+    "text": " The canvas also has principles on it."
+  },
+  {
+    "startTime": 6488.72,
+    "person": "Emily",
+    "text": " So how will you show up for each other?"
+  },
+  {
+    "startTime": 6492.02,
+    "person": "Emily",
+    "text": " What are the types of things that will guide your behaviour in the community?"
+  },
+  {
+    "startTime": 6496.34,
+    "person": "Emily",
+    "text": " It also has purpose in there."
+  },
+  {
+    "startTime": 6498.7,
+    "person": "Emily",
+    "text": " So why does the community exist?"
+  },
+  {
+    "startTime": 6502.82,
+    "person": "Emily",
+    "text": " Goals, what are the types of things that the community wants to achieve?"
+  },
+  {
+    "startTime": 6507.9,
+    "person": "Emily",
+    "text": " Leaders, so the core members who's running the community and what they're going to do and cadence as well."
+  },
+  {
+    "startTime": 6513.32,
+    "person": "Emily",
+    "text": " So those like that canvas is useful when you're fairly near the beginning to help kind of co-create and create some that kind of co-ownership around what is the community about and what is it there for?"
+  },
+  {
+    "startTime": 6526.12,
+    "person": "Emily",
+    "text": " And it also helps you create a descriptor so that other people can see what you're about so that they can then make a decision whether they should join or not."
+  },
+  {
+    "startTime": 6536.9,
+    "person": "Emily",
+    "text": " So do they meet?"
+  },
+  {
+    "startTime": 6537.98,
+    "person": "Emily",
+    "text": " Are they the right people?"
+  },
+  {
+    "startTime": 6539.82,
+    "person": "Emily",
+    "text": " Is it for them?"
+  },
+  {
+    "startTime": 6540.76,
+    "person": "Emily",
+    "text": " Do they agree with the purpose?"
+  },
+  {
+    "startTime": 6541.82,
+    "person": "Emily",
+    "text": " That kind of thing."
+  },
+  {
+    "startTime": 6543.2,
+    "person": "Emily",
+    "text": " The maturity model is more useful as you're a little bit more established and you can see these are the types of things we're achieving."
+  },
+  {
+    "startTime": 6554.52,
+    "person": "Emily",
+    "text": " Always be careful with the maturity model that you're not grading your community because it's not about number scoring, but it can be useful to help have conversations about what is working and what isn't working."
+  },
+  {
+    "startTime": 6569.46,
+    "person": "Emily",
+    "text": " And then as a community is up and is getting going again, the Community of Practise Effectiveness Review looks at those five benefits and says, how are we doing against these things?"
+  },
+  {
+    "startTime": 6580.6,
+    "person": "Emily",
+    "text": " And again, if you're early, then I would expect not tonnes of collaboration happening and that spreading of ideas maybe happens a bit later."
+  },
+  {
+    "startTime": 6592.24,
+    "person": "Emily",
+    "text": " So just seeing where that's at can help with that."
+  },
+  {
+    "startTime": 6596.5,
+    "person": "Emily",
+    "text": " And then say organisational conditions are if you have multiple communities practise within an organisation, is the organisation set up for them to be successful?"
+  },
+  {
+    "startTime": 6608.74,
+    "person": "Emily",
+    "text": " Rather than just looking at the individual communities, which could be really useful if you are something like an enabling team or central team that is helping support communities practise or leaders that want to see why they're not working."
+  },
+  {
+    "startTime": 6625.74,
+    "person": "Karol",
+    "text": " Because basically organisations can be run in a way that could be actually not enabling the communities of practise, but actually making it a lot harder for those to form and sustain themselves, right?"
+  },
+  {
+    "startTime": 6641.9,
+    "person": "Karol",
+    "text": " So that's important to look at from an organisational perspective, if that is the case."
+  },
+  {
+    "startTime": 6648.78,
+    "person": "Karol",
+    "text": " That's valuable."
+  },
+  {
+    "startTime": 6650.3,
+    "person": "Karol",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 6652.92,
+    "person": "Karol",
+    "text": " And from the perspective of those stages, so we have those four stages, which is potential forming, maturing and self-sustaining."
+  },
+  {
+    "startTime": 6660.98,
+    "person": "Karol",
+    "text": " So if I'm contextualising to this to my work, then probably the community of bridging the gap, which would be the one for integration engineers, integration architects is at the moment that stage of forming rather than anything."
+  },
+  {
+    "startTime": 6677.34,
+    "person": "Karol",
+    "text": " Definitely not a mature community yet, although we have a core team of five members that this is at least to some extent mature and well established."
+  },
+  {
+    "startTime": 6688.8,
+    "person": "Karol",
+    "text": " But the community itself, if we open it up broader to integration specialists around the world, that's definitely at the forming stage than anything else."
+  },
+  {
+    "startTime": 6698.44,
+    "person": "Karol",
+    "text": " If I'm looking at communities of work, it's interesting to see that this probably is maturing, self-sustaining, but I'm wondering to what extent and which is, because it's interesting because those communities are still very disconnected at times."
+  },
+  {
+    "startTime": 6725.44,
+    "person": "Karol",
+    "text": " It's still very siloed."
+  },
+  {
+    "startTime": 6727.4,
+    "person": "Karol",
+    "text": " Well, mostly due to the size of the organisation itself, because the whole thing is a global network of companies."
+  },
+  {
+    "startTime": 6734.88,
+    "person": "Karol",
+    "text": " So obviously siloing is something that will happen whether somebody wants it or not."
+  },
+  {
+    "startTime": 6741.9,
+    "person": "Karol",
+    "text": " But this perspective is very interesting to just look at and bring into a conversation with at least local community leaders to see if this rings any bells."
+  },
+  {
+    "startTime": 6757.18,
+    "person": "Karol",
+    "text": " Maybe something should be changed, can be changed, whatever that may be in that sense."
+  },
+  {
+    "startTime": 6764.12,
+    "person": "Karol",
+    "text": " That's already interesting."
+  },
+  {
+    "startTime": 6770.28,
+    "person": "Karol",
+    "text": " So if somebody would be using the Canvas, would you basically advise like, OK, we have a community of practise or community, let's just bring it into Miro or Mural and have a broad conversation with all members?"
+  },
+  {
+    "startTime": 6786.58,
+    "person": "Karol",
+    "text": " That would be the way to go with it?"
+  },
+  {
+    "startTime": 6789.38,
+    "person": "Emily",
+    "text": " I would, usually when I'm doing the Canvas workshop with people, it's with a core or active team."
+  },
+  {
+    "startTime": 6800.86,
+    "person": "Emily",
+    "text": " So it's people that feel like they have some ownership over it."
+  },
+  {
+    "startTime": 6806.84,
+    "person": "Emily",
+    "text": " So when we talk about community leaders, I often call them core members rather than leaders, although they are leaders."
+  },
+  {
+    "startTime": 6815.38,
+    "person": "Emily",
+    "text": " The reason for not saying leaders is that organisations automatically assume that more senior people should be in that circle, which I don't think is true."
+  },
+  {
+    "startTime": 6824.4,
+    "person": "Emily",
+    "text": " I think that circle should have people that enjoy and are good at bringing people together wherever they are."
+  },
+  {
+    "startTime": 6833.54,
+    "person": "Emily",
+    "text": " So I would bring that group together and maybe some people that are active in the community as well to create that co-ownership because you'll have people that are less active and they'll just kind of participate rather than direct or drive the community."
+  },
+  {
+    "startTime": 6853.18,
+    "person": "Karol",
+    "text": " Yeah, because being a leader does not necessarily mean that you need to be senior."
+  },
+  {
+    "startTime": 6860.2,
+    "person": "Karol",
+    "text": " You need to have people that want to follow you because you have a specific why that people like, oh, this is the idea I want to follow."
+  },
+  {
+    "startTime": 6869.86,
+    "person": "Karol",
+    "text": " And from my perspective, that sense of being a leader has nothing to do with seniority in that aspect."
+  },
+  {
+    "startTime": 6876.64,
+    "person": "Karol",
+    "text": " Somebody has a drive, an idea and is able to express and infect other people with the enthusiasm to do things."
+  },
+  {
+    "startTime": 6887.16,
+    "person": "Karol",
+    "text": " That makes already a good material for a leader."
+  },
+  {
+    "startTime": 6891.62,
+    "person": "Karol",
+    "text": " It doesn't involve seniority at all."
+  },
+  {
+    "startTime": 6893.6,
+    "person": "Karol",
+    "text": " Of course, seniority helps to some extent, but also at the same time, it can be a disabler for being a leader because you're, I don't know, disillusioned or you're already been through so much things that you'd like, yeah, this is not going to work."
+  },
+  {
+    "startTime": 6913.82,
+    "person": "Karol",
+    "text": " Let's not try it."
+  },
+  {
+    "startTime": 6914.74,
+    "person": "Karol",
+    "text": " Then comes somebody that has the enthusiasm and goes like, this will work."
+  },
+  {
+    "startTime": 6919.8,
+    "person": "Karol",
+    "text": " And it suddenly works for some magical reason, right?"
+  },
+  {
+    "startTime": 6923.32,
+    "person": "Emily",
+    "text": " But also if your organisation is hierarchical, having leaders lead the communities can actually make them less safe and mean that people are less willing to be open if my boss is sitting next to them the whole time."
+  },
+  {
+    "startTime": 6944.62,
+    "person": "Emily",
+    "text": " By the way, the download here of the canvas has a mural and mirror version in here."
+  },
+  {
+    "startTime": 6953.98,
+    "person": "Karol",
+    "text": " Yeah, which we'll be using soon, hopefully."
+  },
+  {
+    "startTime": 6959.46,
+    "person": "Karol",
+    "text": " That's the plan for the next month to dive into that canvas as well, because we've been using all sorts of canvases for various purposes, like business modelling."
+  },
+  {
+    "startTime": 6972.34,
+    "person": "Karol",
+    "text": " There are those canvases there and other things."
+  },
+  {
+    "startTime": 6976.08,
+    "person": "Karol",
+    "text": " So this is yet another canvas to use, which is a very nice tool whatsoever, because canvases, they allow you to visualise things and put them in perspective."
+  },
+  {
+    "startTime": 6987.48,
+    "person": "Karol",
+    "text": " So having a template already helps probably, because if people would have to figure it out on their own, that's not exactly the easiest way."
+  },
+  {
+    "startTime": 6994.96,
+    "person": "Karol",
+    "text": " So thank you for the groundwork, because that makes it easier for people to actually think about things, because there are already tooltips and hints as to what to think about."
+  },
+  {
+    "startTime": 7005.7,
+    "person": "Karol",
+    "text": " And if you have to figure it out on your own, it makes it more difficult, really, to do so."
+  },
+  {
+    "startTime": 7012.2,
+    "person": "Karol",
+    "text": " And that takes time and effort to get to those things, and self-reflection, which is not available to everybody at all time, to see whether these things worked or not and why."
+  },
+  {
+    "startTime": 7025.24,
+    "person": "Karol",
+    "text": " And this is a difficult aspect."
+  },
+  {
+    "startTime": 7027.36,
+    "person": "Karol",
+    "text": " So having frameworks really, really allows people to move a little bit faster in the right direction, rather than doing guesswork."
+  },
+  {
+    "startTime": 7037.38,
+    "person": "Karol",
+    "text": " So that will definitely help probably a number of people, I'm guessing."
+  },
+  {
+    "startTime": 7042.22,
+    "person": "Karol",
+    "text": " I will see."
+  },
+  {
+    "startTime": 7043.88,
+    "person": "Karol",
+    "text": " Either way, folks, I do recommend reading the book."
+  },
+  {
+    "startTime": 7047.92,
+    "person": "Karol",
+    "text": " This is the second edition that I'm holding."
+  },
+  {
+    "startTime": 7051.72,
+    "person": "Karol",
+    "text": " I'm advertising this, not Emily, the author."
+  },
+  {
+    "startTime": 7055.16,
+    "person": "Karol",
+    "text": " It's beautiful."
+  },
+  {
+    "startTime": 7057.96,
+    "person": "Karol",
+    "text": " Oh, yeah."
+  },
+  {
+    "startTime": 7058.76,
+    "person": "Karol",
+    "text": " I mean, I absolutely love the colours of the book and all the graphics inside."
+  },
+  {
+    "startTime": 7064.9,
+    "person": "Karol",
+    "text": " You have them very cohesive with the colouring of the website and all that."
+  },
+  {
+    "startTime": 7069.06,
+    "person": "Karol",
+    "text": " It's very pleasant to look at, because I open the website, and it's like, oh, the same everything, the colour, the vibe, et cetera."
+  },
+  {
+    "startTime": 7077.52,
+    "person": "Karol",
+    "text": " Yeah, it's very pleasant to read through."
+  },
+  {
+    "startTime": 7080.44,
+    "person": "Karol",
+    "text": " Diagrams are very clear and readable, so my autistic brain doesn't scream at them automatically, because there's often the times."
+  },
+  {
+    "startTime": 7091.26,
+    "person": "Karol",
+    "text": " We have a joke within Bridging the Gap, especially between me and Philip."
+  },
+  {
+    "startTime": 7094.76,
+    "person": "Karol",
+    "text": " We know a very lovely architect from the U.K., Jackie Reed, and Jackie wrote the book on communication patterns, which is a book on communicating software architecture."
+  },
+  {
+    "startTime": 7106.56,
+    "person": "Karol",
+    "text": " So we often joke, would we be Jackie Reed?"
+  },
+  {
+    "startTime": 7111.7,
+    "person": "Karol",
+    "text": " So as in, would Jackie scold us for this particular diagram, as in, we put too many abstraction layers into it?"
+  },
+  {
+    "startTime": 7118.6,
+    "person": "Karol",
+    "text": " You should always have one abstraction layer."
+  },
+  {
+    "startTime": 7121.08,
+    "person": "Karol",
+    "text": " So it's like, for a book and for reading this, I love it that the diagrams are actually expressing one abstraction layer, so they're easy to read and very informative from that perspective."
+  },
+  {
+    "startTime": 7133.0,
+    "person": "Karol",
+    "text": " So that makes it a lot, for my brain, it's a lot easier to digest."
+  },
+  {
+    "startTime": 7139.3,
+    "person": "Karol",
+    "text": " I'm still not good with traditional books that are just body of text."
+  },
+  {
+    "startTime": 7142.72,
+    "person": "Karol",
+    "text": " So that's why, you know when I bought the book, because I tagged you in a post."
+  },
+  {
+    "startTime": 7148.0,
+    "person": "Karol",
+    "text": " Well, yes, I did."
+  },
+  {
+    "startTime": 7151.56,
+    "person": "Karol",
+    "text": " And I still haven't gotten through it."
+  },
+  {
+    "startTime": 7154.06,
+    "person": "Karol",
+    "text": " It's 200 pages, and my brain is very bad at reading books."
+  },
+  {
+    "startTime": 7158.48,
+    "person": "Karol",
+    "text": " So it takes me a while to digest, because I read like five pages and I digest for the next two days."
+  },
+  {
+    "startTime": 7164.12,
+    "person": "Karol",
+    "text": " And then I read the next five pages and digest for the next two days."
+  },
+  {
+    "startTime": 7168.12,
+    "person": "Karol",
+    "text": " But from the perspective of usability, I would argue that for a lot of people, this will be a great blueprint to compare what they were doing and what they were missing in their practises over communities of practise or communities whatsoever."
+  },
+  {
+    "startTime": 7184.62,
+    "person": "Karol",
+    "text": " Because I think this book is translatable to a broader picture of communities."
+  },
+  {
+    "startTime": 7190.94,
+    "person": "Karol",
+    "text": " So, well, if you drop things like the organisation you're in, yeah, well, that aspect is irrelevant for building a community like a local community, perhaps."
+  },
+  {
+    "startTime": 7200.48,
+    "person": "Karol",
+    "text": " But maybe if you contextualise your organisation that you're in into your, let's say, township, for example, that is like a little bit of an analogue that can happen."
+  },
+  {
+    "startTime": 7210.34,
+    "person": "Karol",
+    "text": " So I strongly believe and I do recommend people read this book if you're building a community."
+  },
+  {
+    "startTime": 7216.46,
+    "person": "Karol",
+    "text": " This is definitely a worthwhile effort."
+  },
+  {
+    "startTime": 7222.52,
+    "person": "Karol",
+    "text": " That said, we reached two hours."
+  },
+  {
+    "startTime": 7225.12,
+    "person": "Karol",
+    "text": " I don't know about your brain, but my brain on a Saturday is getting slowly tired after a whole week of effort."
+  },
+  {
+    "startTime": 7235.0,
+    "person": "Karol",
+    "text": " So I think we reached a point where we exhausted the topic for the moment."
+  },
+  {
+    "startTime": 7240.62,
+    "person": "Karol",
+    "text": " It would be wonderful to have you back out on a different stream with a next topic somewhere."
+  },
+  {
+    "startTime": 7246.64,
+    "person": "Karol",
+    "text": " We'll talk about that because I think there's a lot more to talk about in terms of communities of practise, certain practises, certain formats of meetings, etc."
+  },
+  {
+    "startTime": 7254.68,
+    "person": "Karol",
+    "text": " Or just maybe just a session on running through the community of practise canvas, by example, just to show how to use these tools."
+  },
+  {
+    "startTime": 7264.3,
+    "person": "Karol",
+    "text": " Because that might be extremely relevant to people to discuss and to show them, hey, you can actually do that yourself."
+  },
+  {
+    "startTime": 7272.9,
+    "person": "Karol",
+    "text": " But showing how is different than just giving instructions in that sense."
+  },
+  {
+    "startTime": 7277.8,
+    "person": "Karol",
+    "text": " But before we go offline, a few announcements."
+  },
+  {
+    "startTime": 7283.94,
+    "person": "Karol",
+    "text": " So a session that is happening next week's Wednesday."
+  },
+  {
+    "startTime": 7288.36,
+    "person": "Karol",
+    "text": " We're going to be talking about a completely different topic this time."
+  },
+  {
+    "startTime": 7291.9,
+    "person": "Karol",
+    "text": " We're going to have Asbjorn Uhlsberg, who named himself in the speakers' forum, a code janitor."
+  },
+  {
+    "startTime": 7299.22,
+    "person": "Karol",
+    "text": " He'll be talking about domain-driven web APIs."
+  },
+  {
+    "startTime": 7302.82,
+    "person": "Karol",
+    "text": " And that's going to be a very interesting conversation because we're going to be talking a lot of controversial stuff from the perspective of many developers."
+  },
+  {
+    "startTime": 7312.34,
+    "person": "Karol",
+    "text": " And of course, if you manage to stay with us till this moment in the live stream or watching the recording, here are some QR codes to the left."
+  },
+  {
+    "startTime": 7321.32,
+    "person": "Karol",
+    "text": " Upcoming events."
+  },
+  {
+    "startTime": 7322.42,
+    "person": "Karol",
+    "text": " This is our Bridging the Gap calendar."
+  },
+  {
+    "startTime": 7324.6,
+    "person": "Karol",
+    "text": " You'll find there all the loosely coupled live streams."
+  },
+  {
+    "startTime": 7327.22,
+    "person": "Karol",
+    "text": " You'll find there any workshops or webinars we're doing."
+  },
+  {
+    "startTime": 7330.52,
+    "person": "Karol",
+    "text": " And we're going to have plenty of those in 2027."
+  },
+  {
+    "startTime": 7334.12,
+    "person": "Karol",
+    "text": " In the middle, the QR code for our community."
+  },
+  {
+    "startTime": 7337.62,
+    "person": "Karol",
+    "text": " So you can pop in and say hi, and let's start building stuff together over integration architecture and integration engineering practises."
+  },
+  {
+    "startTime": 7347.38,
+    "person": "Karol",
+    "text": " And lastly, on the right, a QR code to the YouTube channel."
+  },
+  {
+    "startTime": 7350.96,
+    "person": "Karol",
+    "text": " If you're watching us on LinkedIn, pop by, subscribe."
+  },
+  {
+    "startTime": 7354.4,
+    "person": "Karol",
+    "text": " You'll be informed of all the live stuff that we're doing live streaming."
+  },
+  {
+    "startTime": 7360.14,
+    "person": "Karol",
+    "text": " That said, end of advertisements."
+  },
+  {
+    "startTime": 7363.6,
+    "person": "Karol",
+    "text": " Emily, thank you so much for the opportunity to speak with you."
+  },
+  {
+    "startTime": 7369.0,
+    "person": "Karol",
+    "text": " By the way, this is the first time we're actually speaking in person."
+  },
+  {
+    "startTime": 7372.0,
+    "person": "Karol",
+    "text": " Well, over a video call."
+  },
+  {
+    "startTime": 7373.46,
+    "person": "Karol",
+    "text": " We haven't spoken over any medium other than chat."
+  },
+  {
+    "startTime": 7377.32,
+    "person": "Karol",
+    "text": " So it's absolutely wonderful to meet you."
+  },
+  {
+    "startTime": 7382.28,
+    "person": "Karol",
+    "text": " And really, seriously, thank you for the book, for writing this."
+  },
+  {
+    "startTime": 7385.82,
+    "person": "Karol",
+    "text": " This is an amazing piece of knowledge that I didn't even know that I needed."
+  },
+  {
+    "startTime": 7390.16,
+    "person": "Karol",
+    "text": " And thank you for people from, what was that, from Team Topologies, I believe."
+  },
+  {
+    "startTime": 7396.44,
+    "person": "Karol",
+    "text": " That was Manuel that posted that original post about the book that made me buy it."
+  },
+  {
+    "startTime": 7402.04,
+    "person": "Karol",
+    "text": " Either way, thank you for writing it."
+  },
+  {
+    "startTime": 7405.44,
+    "person": "Karol",
+    "text": " It's absolutely something that I didn't know that I needed."
+  },
+  {
+    "startTime": 7408.42,
+    "person": "Karol",
+    "text": " And I now know that I need to use it a lot to further my work."
+  },
+  {
+    "startTime": 7413.56,
+    "person": "Karol",
+    "text": " And hopefully see you soon with another topic, and we'll discuss that later offline."
+  },
+  {
+    "startTime": 7420.7,
+    "person": "Karol",
+    "text": " And thank you, anybody else who's still with us watching."
+  },
+  {
+    "startTime": 7423.54,
+    "person": "Karol",
+    "text": " Because there are people still watching."
+  },
+  {
+    "startTime": 7426.52,
+    "person": "Karol",
+    "text": " So, all right."
+  },
+  {
+    "startTime": 7428.52,
+    "person": "Karol",
+    "text": " Goodbye, everybody."
+  }
+]

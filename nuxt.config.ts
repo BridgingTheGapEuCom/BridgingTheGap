@@ -110,6 +110,7 @@ export default defineNuxtConfig({
           'https://www.youtube-nocookie.com',
           'https://www.google.com'
         ],
+        'manifest-src': ["'self'"],
         'base-uri': ["'none'"],
         'form-action': ["'self'"],
         'frame-ancestors': ["'self'"],
