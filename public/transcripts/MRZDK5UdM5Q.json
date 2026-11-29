@@ -1,0 +1,1397 @@
+[
+  {
+    "startTime": 1.03,
+    "person": "Alessandra",
+    "text": " Hi, this is Small Talks by Avanscoperta."
+  },
+  {
+    "startTime": 4.55,
+    "person": "Alessandra",
+    "text": " I am Alessandra and today we'll explore this topic, strategic integration design with DDD, with two great guests and one exceptional moderator."
+  },
+  {
+    "startTime": 14.77,
+    "person": "Alessandra",
+    "text": " So let me welcome Philipp Kostyra, Karol Skrzymowski and Alberto Brandolini."
+  },
+  {
+    "startTime": 21.87,
+    "person": "Alessandra",
+    "text": " Hi, so thanks for joining us and before we get started, just quick information, this is a live stream so people who are watching this video, this stream, can interact with us and share questions and comments in the chat on YouTube and LinkedIn."
+  },
+  {
+    "startTime": 40.57,
+    "person": "Alessandra",
+    "text": " So now we are ready to start."
+  },
+  {
+    "startTime": 42.91,
+    "person": "Alessandra",
+    "text": " I'll pass it to Alberto, enjoy."
+  },
+  {
+    "startTime": 46.25,
+    "person": "Alberto",
+    "text": " Good evening everybody, good day if you are in a different hemisphere and thank you for joining."
+  },
+  {
+    "startTime": 51.77,
+    "person": "Alberto",
+    "text": " I have the pleasure of, well, interviewing, talking with Karol and Philip."
+  },
+  {
+    "startTime": 56.91,
+    "person": "Alberto",
+    "text": " I met them, well, a few years ago, I don't know how many, just two years ago and a little bit more with Philip, six, seven, okay, so you're counting."
+  },
+  {
+    "startTime": 70.35,
+    "person": "Alberto",
+    "text": " And yes, and well, I would like to, it was all about domain-driven design, but I would like to start, like, how did you decide to do something together?"
+  },
+  {
+    "startTime": 86.23,
+    "person": "Alberto",
+    "text": " How did you start to work on this new set of initiatives?"
+  },
+  {
+    "startTime": 94.55,
+    "person": "Philipp",
+    "text": " Shall I start with our story, Karol?"
+  },
+  {
+    "startTime": 96.89,
+    "person": "Alberto",
+    "text": " Go ahead."
+  },
+  {
+    "startTime": 98.85,
+    "person": "Philipp",
+    "text": " In the year 2024, I visited DDD Europe and then suddenly a beardy guy started talking to me in Polish."
+  },
+  {
+    "startTime": 112.77,
+    "person": "Philipp",
+    "text": " As you might see, I have a Polish name, but I'm German, so I don't speak Polish."
+  },
+  {
+    "startTime": 117.97,
+    "person": "Philipp",
+    "text": " And I directly contacted, sorry, yeah, I have a Polish name, but I'm not Polish, let's switch to English."
+  },
+  {
+    "startTime": 124.61,
+    "person": "Philipp",
+    "text": " And then we started discussing, got to know each other, and then suddenly we had the idea, there must be something."
+  },
+  {
+    "startTime": 134.05,
+    "person": "Philipp",
+    "text": " If you take a look at domain-driven design and the borders of a system, where you integrate systems, there must be something."
+  },
+  {
+    "startTime": 144.61,
+    "person": "Philipp",
+    "text": " And there we started exploring, and then we had, I think, one or two Google Meets, we had a Slack channel where we started exchanging, and then we had the curious idea to have a workshop at DDD Europe about strategic integration design, and also had some good experiences here, and suddenly things started kicking off, right, Karol?"
+  },
+  {
+    "startTime": 176.17,
+    "person": "Karol",
+    "text": " That's pretty much something that I wanted, and I was basically chasing you for you to explain to me domain-driven design, because I'm not exactly a domain-driven practitioner, I'm an integration architect by, well, executed profession, so I'm not really designing domain systems, so to speak."
+  },
+  {
+    "startTime": 198.37,
+    "person": "Karol",
+    "text": " I'm always designing interoperability, so I never got the chance to build a system, so that means I never got the chance to actually utilise domain-driven design for that purpose, but I was like having a hunch since my early architecture days that there is something on the matter for which I bought the Eric Evans book back in the day."
+  },
+  {
+    "startTime": 219.85,
+    "person": "Karol",
+    "text": " By the way, fun fact, in the Polish edition, it's not the blue book, it's a black-red book, the original Eric Evans book."
+  },
+  {
+    "startTime": 228.73,
+    "person": "Karol",
+    "text": " I bought it, read it, forgot about it, and then I figured,"
+  },
+  {
+    "startTime": 233.61,
+    "person": "Karol",
+    "text": " oh, I'm going to go to Amsterdam to domain-driven design Europe in 24, and I met this guy,"
+  },
+  {
+    "startTime": 239.25,
+    "person": "Karol",
+    "text": " and started bugging him after the conference, hey, let's chat about DD, let's chat about"
+  },
+  {
+    "startTime": 245.13,
+    "person": "Karol",
+    "text": " integration, and we started exchanging knowledge, Philip started learning about integration"
+  },
+  {
+    "startTime": 249.21,
+    "person": "Karol",
+    "text": " architecture from me, I started learning about domain-driven design, and then we started sparring"
+  },
+  {
+    "startTime": 254.25,
+    "person": "Karol",
+    "text": " on various aspects and the things that we were actually missing in domain-driven design that"
+  },
+  {
+    "startTime": 259.45,
+    "person": "Karol",
+    "text": " would describe integration, or the other way around, what else we can add to integration"
+  },
+  {
+    "startTime": 266.67,
+    "person": "Karol",
+    "text": " architecture from domain-driven design, and it turns out there is a large synergy and cohesion"
+  },
+  {
+    "startTime": 271.67,
+    "person": "Karol",
+    "text": " over these two, from an architectural discipline and then design discipline, they actually come"
+  },
+  {
+    "startTime": 276.67,
+    "person": "Karol",
+    "text": " together very nicely."
+  },
+  {
+    "startTime": 279.33,
+    "person": "Alberto",
+    "text": " So, that's actually pretty interesting, because in a way, I was trying to"
+  },
+  {
+    "startTime": 285.61,
+    "person": "Alberto",
+    "text": " realise that one cannot live without the other, I mean, you cannot do really domain-driven design"
+  },
+  {
+    "startTime": 292.85,
+    "person": "Alberto",
+    "text": " without solid architecture for nation and a strategy for the boundaries, but then I was"
+  },
+  {
+    "startTime": 299.23,
+    "person": "Alberto",
+    "text": " thinking, oh, you can have this also without domain-driven design, you're just missing"
+  },
+  {
+    "startTime": 305.01,
+    "person": "Alberto",
+    "text": " the value of the segregation, so you have the machinery and the infrastructure in place"
+  },
+  {
+    "startTime": 311.85,
+    "person": "Alberto",
+    "text": " with the criteria of robustness, but maybe feeling that, okay, something is not"
+  },
+  {
+    "startTime": 319.09,
+    "person": "Alberto",
+    "text": " completely okay in here."
+  },
+  {
+    "startTime": 324.07,
+    "person": "Alberto",
+    "text": " So, I have a small question first and a longer one."
+  },
+  {
+    "startTime": 327.93,
+    "person": "Alberto",
+    "text": " A small question is about why the name, why the strategic integration design?"
+  },
+  {
+    "startTime": 333.07,
+    "person": "Alberto",
+    "text": " I mean, there's quite a few pointers in this, but why did you choose this name for this area?"
+  },
+  {
+    "startTime": 344.25,
+    "person": "Karol",
+    "text": " The fact of the matter is that usually people, developers, software engineers, architects, they focus on a system level."
+  },
+  {
+    "startTime": 352.55,
+    "person": "Karol",
+    "text": " Integration architecture is an ecosystem matter, it's always broader, so if you look at architecture as a spectrum of decisions between design and architecture, where on the side of architecture you have significant costs, significant time and effort, and decisions that are long-lasting, then basically that's on the side of strategic thinking, long-term thinking."
+  },
+  {
+    "startTime": 376.99,
+    "person": "Karol",
+    "text": " So, integration architecture at large scale, that's always going to be strategic rather than tactical."
+  },
+  {
+    "startTime": 383.39,
+    "person": "Philipp",
+    "text": " Exactly, because you need to view it from the end-to-end process, from the end-to-end business behaviour, and since my career started more or less in the ZOA times, where the ARIS modelling in the SAP world was in, where you had the event process chain, and there we have always taken a look at the end-to-end process."
+  },
+  {
+    "startTime": 412.99,
+    "person": "Philipp",
+    "text": " And so, when I got to know then in 2018, 2020, EventStorming, it made click for me where I said,"
+  },
+  {
+    "startTime": 420.55,
+    "person": "Philipp",
+    "text": " model the end-to-end process, understand the whole story first, before you can decide where"
+  },
+  {
+    "startTime": 426.21,
+    "person": "Philipp",
+    "text": " lives what in which system, and then you need to integrate the systems, because sometimes"
+  },
+  {
+    "startTime": 430.93,
+    "person": "Philipp",
+    "text": " you have your customer portal is custom built, but your CRM system is from one vendor, your"
+  },
+  {
+    "startTime": 438.09,
+    "person": "Philipp",
+    "text": " invoicing is from another vendor, your document management is something open source you have,"
+  },
+  {
+    "startTime": 443.95,
+    "person": "Philipp",
+    "text": " and then in the middle you have an ESP, a broker, or even worse, everything is connected point-to-point,"
+  },
+  {
+    "startTime": 450.17,
+    "person": "Philipp",
+    "text": " and then the mess starts, and no one knows where stuff is happening, and then you fix"
+  },
+  {
+    "startTime": 456.01,
+    "person": "Philipp",
+    "text": " quickly things in the integration points, or even worse, in the integration platform,"
+  },
+  {
+    "startTime": 461.63,
+    "person": "Philipp",
+    "text": " and exactly to remedy these issues, we want to help colleagues to not run into these"
+  },
+  {
+    "startTime": 470.41,
+    "person": "Philipp",
+    "text": " traps and bury themselves in technical debt."
+  },
+  {
+    "startTime": 477.81,
+    "person": "Karol",
+    "text": " And to the matter of fact, the biggest problem is that"
+  },
+  {
+    "startTime": 482.49,
+    "person": "Karol",
+    "text": " people tend to look at the integration efforts as one-off per project, where it doesn't have to be"
+  },
+  {
+    "startTime": 489.43,
+    "person": "Karol",
+    "text": " this way, it can be fit for purpose with all sorts of additional qualities like reusability,"
+  },
+  {
+    "startTime": 494.61,
+    "person": "Karol",
+    "text": " composability, which is again something we also want to teach, that if we're looking at"
+  },
+  {
+    "startTime": 499.35,
+    "person": "Karol",
+    "text": " integration efforts, they're not one-off, that this is a living thing that can be still extended"
+  },
+  {
+    "startTime": 505.01,
+    "person": "Karol",
+    "text": " and developed further, adding value to it, rather than just build it and forget about it."
+  },
+  {
+    "startTime": 511.71,
+    "person": "Philipp",
+    "text": " And to add to this, what's important for me is we connect meaning if we integrate, so that means"
+  },
+  {
+    "startTime": 518.09,
+    "person": "Philipp",
+    "text": " we have one system on the other side, and the other system, and somewhere they need to share"
+  },
+  {
+    "startTime": 522.81,
+    "person": "Philipp",
+    "text": " semantics, they need to understand each other, and their ubiquitous language is so powerful that you"
+  },
+  {
+    "startTime": 529.35,
+    "person": "Philipp",
+    "text": " make sure that the two integrating parties understand each other, and that you find the"
+  },
+  {
+    "startTime": 535.03,
+    "person": "Philipp",
+    "text": " common denominators so that you can fit, make the APIs fit, because if you understand each"
+  },
+  {
+    "startTime": 541.05,
+    "person": "Philipp",
+    "text": " other's concept, you understand where you need to map the data model, where you need to map the"
+  },
+  {
+    "startTime": 546.87,
+    "person": "Philipp",
+    "text": " behaviour, so that because sometimes you have a well-structured address object, and sometimes you"
+  },
+  {
+    "startTime": 553.13,
+    "person": "Philipp",
+    "text": " have just address field one, two, three, four, five, and then it's hard to decide, okay, where do I map"
+  },
+  {
+    "startTime": 561.59,
+    "person": "Philipp",
+    "text": " the street?"
+  },
+  {
+    "startTime": 562.43,
+    "person": "Philipp",
+    "text": " What is the number?"
+  },
+  {
+    "startTime": 564.29,
+    "person": "Philipp",
+    "text": " What is the zip code?"
+  },
+  {
+    "startTime": 565.91,
+    "person": "Philipp",
+    "text": " And all of these things are not really easy mappable, and therefore, you need to understand the meaning, and we have there, I think, also nice blockery, say, hey, we do not just connect systems, we connect meaning."
+  },
+  {
+    "startTime": 580.0,
+    "person": "Alberto",
+    "text": " You actually tickled,"
+  },
+  {
+    "startTime": 581.86,
+    "person": "Alberto",
+    "text": " well, thank you for this one, you tickled some memories from the past, like"
+  },
+  {
+    "startTime": 588.9,
+    "person": "Alberto",
+    "text": " when I was playing with context maps, well, when I was assisting Eric"
+  },
+  {
+    "startTime": 598.16,
+    "person": "Alberto",
+    "text": " in some training, like very, very long ago, so one of the things that was"
+  },
+  {
+    "startTime": 605.74,
+    "person": "Alberto",
+    "text": " clicking with me was, well, when you're looking in a context map, you're actually"
+  },
+  {
+    "startTime": 611.22,
+    "person": "Alberto",
+    "text": " taking a look at the white space between the different bounded contexts, and I was"
+  },
+  {
+    "startTime": 617.86,
+    "person": "Alberto",
+    "text": " defining this white space like a nomenclature, like you fix your problem inside your bubble,"
+  },
+  {
+    "startTime": 625.06,
+    "person": "Alberto",
+    "text": " but if you start looking at the space between the bubbles, this is where the long-lasting"
+  },
+  {
+    "startTime": 631.12,
+    "person": "Alberto",
+    "text": " problems are, because in many places, it was also a lack of responsibility or accountability,"
+  },
+  {
+    "startTime": 638.54,
+    "person": "Alberto",
+    "text": " or who actually owns this one?"
+  },
+  {
+    "startTime": 641.48,
+    "person": "Alberto",
+    "text": " Oh, we connected, but, and then who needs to maintain it?"
+  },
+  {
+    "startTime": 646.86,
+    "person": "Alberto",
+    "text": " And so that's exactly a map into, well, potentially minefield, and I guess you were part of this territory, and just."
+  },
+  {
+    "startTime": 655.96,
+    "person": "Philipp",
+    "text": " Yeah, we charted this territory, we start charting this territory,"
+  },
+  {
+    "startTime": 659.96,
+    "person": "Philipp",
+    "text": " and I, at ComoCamp this year, I had a discussion with a colleague and said, yeah, we are charting"
+  },
+  {
+    "startTime": 665.96,
+    "person": "Philipp",
+    "text": " the territory between bounded contexts, and the statement was, there is nothing, I said,"
+  },
+  {
+    "startTime": 674.78,
+    "person": "Philipp",
+    "text": " there is a lot, you have the relations, you have the messaging, or the communication patterns,"
+  },
+  {
+    "startTime": 681.94,
+    "person": "Philipp",
+    "text": " you have the responsibility, you have the ownership, you have the, so it's a lot of"
+  },
+  {
+    "startTime": 688.16,
+    "person": "Philipp",
+    "text": " topics that you need to consider, and looking at Vlad Kononov, with coupling and distance,"
+  },
+  {
+    "startTime": 695.96,
+    "person": "Philipp",
+    "text": " the tighter you're coupled, and the longer the distance, the bigger the problems."
+  },
+  {
+    "startTime": 700.52,
+    "person": "Philipp",
+    "text": " So, but Karol, that's your forte with coupling, and."
+  },
+  {
+    "startTime": 706.3,
+    "person": "Karol",
+    "text": " Yeah, I had my share of conversations with Vlad on the topic of coupling, and especially on the system distance, and that's a goldmine of conversations, especially that, for some reason, the world is set on the word decoupled, and if two systems communicate, there is no such thing as decoupled, it doesn't exist."
+  },
+  {
+    "startTime": 727.98,
+    "person": "Karol",
+    "text": " If you put a message broker in between two systems, they're not decoupled, they're still very much coupled, you just increase the distance between them."
+  },
+  {
+    "startTime": 735.36,
+    "person": "Karol",
+    "text": " At least, this is what Vlad would say, answering that, but there is much more to it on the space between bounded contexts."
+  },
+  {
+    "startTime": 742.98,
+    "person": "Karol",
+    "text": " One thing that Eric Evans never defined, but mentioned briefly, is an interchange context, and this is exactly what we're defining."
+  },
+  {
+    "startTime": 751.72,
+    "person": "Karol",
+    "text": " It's not part of the course per se, maybe we'll add a module five in some time,"
+  },
+  {
+    "startTime": 758.14,
+    "person": "Karol",
+    "text": " but we are right now in the middle of rearranging the vocabulary of context mapping"
+  },
+  {
+    "startTime": 764.12,
+    "person": "Karol",
+    "text": " to match for ecosystem level, and I actually had a conversation with Eric Evans last Friday,"
+  },
+  {
+    "startTime": 771.78,
+    "person": "Karol",
+    "text": " and we're continuing the conversation this Friday, where Eric is validating the new vocabulary for"
+  },
+  {
+    "startTime": 777.52,
+    "person": "Karol",
+    "text": " context mapping, which includes interchange context, and several types of set interchange context."
+  },
+  {
+    "startTime": 784.58,
+    "person": "Karol",
+    "text": " So, there's much more between those bound contexts than people may think, and it's an unknown territory."
+  },
+  {
+    "startTime": 792.22,
+    "person": "Karol",
+    "text": " It's a niche aspect of architecture called integration architecture, and I'm not even joking when I say that half of the architects that I speak to, they don't even know who an integration architect is, and what does that person do for a living?"
+  },
+  {
+    "startTime": 808.06,
+    "person": "Karol",
+    "text": " So, it's a problematic area that is underdeveloped, underrepresented, so to speak."
+  },
+  {
+    "startTime": 815.94,
+    "person": "Alberto",
+    "text": " Well, this is part of the role, like if you do your job, nobody notices you, but if you make a mess, they suddenly discover the guy that decides that."
+  },
+  {
+    "startTime": 827.74,
+    "person": "Alberto",
+    "text": " So, you're in one of these jobs, and okay, no, no, it totally makes sense, and in a way, you will have the patterns to make a reusable solution, but the technical part is only one side."
+  },
+  {
+    "startTime": 844.1,
+    "person": "Alberto",
+    "text": " There's a lot of, okay, who needs to own the translation?"
+  },
+  {
+    "startTime": 848.0,
+    "person": "Alberto",
+    "text": " Who needs to know about the other side?"
+  },
+  {
+    "startTime": 850.04,
+    "person": "Alberto",
+    "text": " And this is what the upstream, downstream relationship comes to mind as a driver, but also the thing that is interesting in this area is you have to make decisions before knowing the real story."
+  },
+  {
+    "startTime": 866.6,
+    "person": "Alberto",
+    "text": " So,"
+  },
+  {
+    "startTime": 866.96,
+    "person": "Alberto",
+    "text": " you make an integration with another side, and at this moment, you have only the knowledge of there"
+  },
+  {
+    "startTime": 873.2,
+    "person": "Alberto",
+    "text": " is another team that needs to speak with us, and suddenly, this conversation becomes interesting,"
+  },
+  {
+    "startTime": 879.72,
+    "person": "Alberto",
+    "text": " and what you designed for your group of friends now becomes, okay, well, we can just propagate"
+  },
+  {
+    "startTime": 887.02,
+    "person": "Alberto",
+    "text": " this to every other team in the company and also to the outside, and then you need to be there"
+  },
+  {
+    "startTime": 894.06,
+    "person": "Alberto",
+    "text": " saying, like, wait a minute."
+  },
+  {
+    "startTime": 896.32,
+    "person": "Philipp",
+    "text": " Exactly, wait a minute, not so fast, because this is what we also teach in the course."
+  },
+  {
+    "startTime": 901.04,
+    "person": "Philipp",
+    "text": " Before you can decide on what kind of integration you choose, you need to understand the end-to-end story."
+  },
+  {
+    "startTime": 908.04,
+    "person": "Philipp",
+    "text": " You need to understand where you sit in the business process."
+  },
+  {
+    "startTime": 910.74,
+    "person": "Philipp",
+    "text": " You need to understand your context, and one of the fallacies we have also researched is that"
+  },
+  {
+    "startTime": 917.56,
+    "person": "Philipp",
+    "text": " there are some kind of centralised integration teams knowing nothing about the business process,"
+  },
+  {
+    "startTime": 924.78,
+    "person": "Philipp",
+    "text": " and then just say, hey, blum, system A to system B and system B to system C, and it will work,"
+  },
+  {
+    "startTime": 931.9,
+    "person": "Philipp",
+    "text": " and exactly this is where we want to go in and say you have to understand the business process,"
+  },
+  {
+    "startTime": 937.72,
+    "person": "Philipp",
+    "text": " you have to understand the business model as well, because if you have a low-margin,"
+  },
+  {
+    "startTime": 944.54,
+    "person": "Philipp",
+    "text": " high-frequency business, and you decide for whatever for the integration between two high"
+  },
+  {
+    "startTime": 950.44,
+    "person": "Philipp",
+    "text": " volume systems for a slow ETL batch, it might not work."
+  },
+  {
+    "startTime": 955.06,
+    "person": "Philipp",
+    "text": " You might have a high-frequency messaging in between, and all these things you need to consider to take the right architectural decision."
+  },
+  {
+    "startTime": 961.84,
+    "person": "Philipp",
+    "text": " We also have, well, that is more or less Carol's invention, a qualitative analysis"
+  },
+  {
+    "startTime": 969.76,
+    "person": "Philipp",
+    "text": " of the scenario, and then we take a look at the end-to-end process to understand where are the"
+  },
+  {
+    "startTime": 976.24,
+    "person": "Philipp",
+    "text": " integration points with event-storming and domain message flow, and then we have a better"
+  },
+  {
+    "startTime": 983.1,
+    "person": "Philipp",
+    "text": " understanding where are the integration scenarios and what are the requirements,"
+  },
+  {
+    "startTime": 987.82,
+    "person": "Philipp",
+    "text": " the technical requirements, the business requirements per integration scenario."
+  },
+  {
+    "startTime": 992.56,
+    "person": "Philipp",
+    "text": " Otherwise, you are just blindly integrating and cross your fingers that nothing goes wrong, and that you stay invisible, but if you don't do this, the chances are high that sooner or later something might go terribly wrong."
+  },
+  {
+    "startTime": 1009.58,
+    "person": "Philipp",
+    "text": " Carol, did you forget something?"
+  },
+  {
+    "startTime": 1010.84,
+    "person": "Philipp",
+    "text": " No."
+  },
+  {
+    "startTime": 1010.94,
+    "person": "Philipp",
+    "text": " I did."
+  },
+  {
+    "startTime": 1012.42,
+    "person": "Karol",
+    "text": " Well, to that note, you said centralised integration team."
+  },
+  {
+    "startTime": 1018.72,
+    "person": "Karol",
+    "text": " Just to be fair to centralised integration teams, that is not a bad thing per se, but lack of business knowledge and lack of understanding of the business processes is a very problematic gap for integration developers and integration teams working, especially in large environments, and it differs depending on the maturity of an organisation."
+  },
+  {
+    "startTime": 1040.22,
+    "person": "Karol",
+    "text": " You might want to have that team centralised, or decentralised,"
+  },
+  {
+    "startTime": 1044.36,
+    "person": "Karol",
+    "text": " or domain partitioned, or all sorts of other things, which basically means you need to understand"
+  },
+  {
+    "startTime": 1052.6,
+    "person": "Karol",
+    "text": " how mature your organisation is, how mature your team is in terms of knowledge about the"
+  },
+  {
+    "startTime": 1057.5,
+    "person": "Karol",
+    "text": " organisation, about the business processes, et cetera, because, if it's immature, there is no"
+  },
+  {
+    "startTime": 1062.62,
+    "person": "Karol",
+    "text": " chance you're going to go distributed or at high scale."
+  },
+  {
+    "startTime": 1067.08,
+    "person": "Karol",
+    "text": " This is also the aspect of design, that when do we involve an integration architect or integration engineers in the design?"
+  },
+  {
+    "startTime": 1076.4,
+    "person": "Karol",
+    "text": " For a majority of companies, integration efforts are an afterthought."
+  },
+  {
+    "startTime": 1081.52,
+    "person": "Karol",
+    "text": " They build a system, and then, after they build it, they're like, oh, we need to integrate."
+  },
+  {
+    "startTime": 1087.02,
+    "person": "Karol",
+    "text": " Okay."
+  },
+  {
+    "startTime": 1088.22,
+    "person": "Karol",
+    "text": " We're just going to set up an API."
+  },
+  {
+    "startTime": 1089.52,
+    "person": "Karol",
+    "text": " That's it."
+  },
+  {
+    "startTime": 1091.16,
+    "person": "Karol",
+    "text": " Whereas, it's more complex."
+  },
+  {
+    "startTime": 1094.66,
+    "person": "Karol",
+    "text": " The bigger the ecosystem we're having, the more design up front is needed so that we actually decide what are the interactions between systems within the bounds of the business process, which basically means that we need to gather sufficient knowledge and involve integration specialists as early as possible, which is always an organisation problem, not a technical problem."
+  },
+  {
+    "startTime": 1116.62,
+    "person": "Karol",
+    "text": " Technically, we're doing a good job."
+  },
+  {
+    "startTime": 1119.1,
+    "person": "Karol",
+    "text": " Organisation-wise, that differs per organisation."
+  },
+  {
+    "startTime": 1123.99,
+    "person": "Alberto",
+    "text": " While you were talking, I was painting myself the metaphor of you cannot design a subway for a city without knowing what the business area and the residential area is, and without expecting the traffic."
+  },
+  {
+    "startTime": 1136.21,
+    "person": "Alberto",
+    "text": " You need to know the forces, presence, and future so that you can make good infrastructure for that."
+  },
+  {
+    "startTime": 1143.57,
+    "person": "Alberto",
+    "text": " Exactly."
+  },
+  {
+    "startTime": 1143.93,
+    "person": "Karol",
+    "text": " Well, you cannot predict the future, but you can make your infrastructure, well, in this case,"
+  },
+  {
+    "startTime": 1151.79,
+    "person": "Karol",
+    "text": " integration architecture, so that it is extensible to that extent that it can survive any future"
+  },
+  {
+    "startTime": 1158.25,
+    "person": "Karol",
+    "text": " changes, or most of the future changes, which is what Barry would talk about a lot in terms of"
+  },
+  {
+    "startTime": 1163.61,
+    "person": "Karol",
+    "text": " residues, and, as I spoke with Barry multiple times, Barry is, I don't know if you knew that,"
+  },
+  {
+    "startTime": 1171.43,
+    "person": "Karol",
+    "text": " Barry is a former integration architect."
+  },
+  {
+    "startTime": 1173.25,
+    "person": "Karol",
+    "text": " He used to do integration back in the day, and having an integration platform in an organisation, that's basically, for Barry, it's a residue."
+  },
+  {
+    "startTime": 1182.39,
+    "person": "Karol",
+    "text": " That's what he would say about this."
+  },
+  {
+    "startTime": 1183.83,
+    "person": "Karol",
+    "text": " So, there's basically, we're looking at something that solves a lot of problems, and there are many attractors to lead to the same problem which an integration platform will alleviate to a certain extent."
+  },
+  {
+    "startTime": 1193.95,
+    "person": "Karol",
+    "text": " Not all problems, but at least some of those in terms of communication can be solved by placing proper middleware."
+  },
+  {
+    "startTime": 1200.13,
+    "person": "Alberto",
+    "text": " Yeah."
+  },
+  {
+    "startTime": 1200.85,
+    "person": "Alberto",
+    "text": " This is where you might confirm or deny, but there is actually a little advantage in working with very large companies, is that change is a little bit slow."
+  },
+  {
+    "startTime": 1215.67,
+    "person": "Alberto",
+    "text": " I mean, you can predict the future a little bit longer, because the future takes a long time to materialise, and that was my experience with the larger ones."
+  },
+  {
+    "startTime": 1229.51,
+    "person": "Karol",
+    "text": " It really depends on the company."
+  },
+  {
+    "startTime": 1232.55,
+    "person": "Karol",
+    "text": " There are some that are very slow, and you're very right about that, but then there are those that are really volatile."
+  },
+  {
+    "startTime": 1238.67,
+    "person": "Karol",
+    "text": " To give you an example, I've been working for a company that literally bought off start-ups and their systems, and their products, and incorporated them into their ecosystem by just pulling out one system and placing another one because it was better."
+  },
+  {
+    "startTime": 1254.27,
+    "person": "Karol",
+    "text": " That volatility, that's a lot of work instantly, and it's difficult."
+  },
+  {
+    "startTime": 1261.87,
+    "person": "Karol",
+    "text": " It's not going to be like this."
+  },
+  {
+    "startTime": 1264.15,
+    "person": "Karol",
+    "text": " It's impossible, but suddenly you're faced with a lot of work that has a very, very short deadline."
+  },
+  {
+    "startTime": 1271.47,
+    "person": "Karol",
+    "text": " It really depends, and you cannot predict that because if you're far away from the business stakeholders who make these decisions over acquisitions, that's impossible to predict what's going to come next and which system you're going to have to replace entirely and plug it into your ecosystem through an integration platform."
+  },
+  {
+    "startTime": 1290.27,
+    "person": "Karol",
+    "text": " But if you have that integration platform, it's actually a lot easier to do."
+  },
+  {
+    "startTime": 1296.51,
+    "person": "Philipp",
+    "text": " Yeah, and on that note, I'd like to quote you here in the workshops."
+  },
+  {
+    "startTime": 1303.09,
+    "person": "Philipp",
+    "text": " If you have an external system, that is where you can put the blame on."
+  },
+  {
+    "startTime": 1308.63,
+    "person": "Philipp",
+    "text": " Having these external systems is helping also to understand where are the integration points directly from the event storming."
+  },
+  {
+    "startTime": 1317.51,
+    "person": "Philipp",
+    "text": " If you understand your solution or your process from the business story, and you see the external points, and you also see, okay, now this bounded context will live in this other system, that gives you an idea where the integration points are."
+  },
+  {
+    "startTime": 1334.73,
+    "person": "Philipp",
+    "text": " Because if you have a bounded context living in one vendor and the other bounded context actually, which should be close together, are living in the next system, so you have at least a hint that there might be some tighter coupling between two bounded contexts living in different systems, which can lead to wanted or unwanted consequences."
+  },
+  {
+    "startTime": 1361.57,
+    "person": "Alberto",
+    "text": " That's cool."
+  },
+  {
+    "startTime": 1364.55,
+    "person": "Alberto",
+    "text": " Next question."
+  },
+  {
+    "startTime": 1366.93,
+    "person": "Alberto",
+    "text": " You mentioned that you came from different backgrounds, you were kind of complementary, sorry for being the Italian doing this."
+  },
+  {
+    "startTime": 1373.71,
+    "person": "Alberto",
+    "text": " Now I'm curious, what were the most interesting blind spots of the two disciplines?"
+  },
+  {
+    "startTime": 1387.16,
+    "person": "Karol",
+    "text": " I know on which blind spot for Philipp we spent the most time."
+  },
+  {
+    "startTime": 1398.16,
+    "person": "Philipp",
+    "text": " Let's critique the domain-driven design first."
+  },
+  {
+    "startTime": 1402.92,
+    "person": "Philipp",
+    "text": " That might be the easier one, at least for me."
+  },
+  {
+    "startTime": 1405.72,
+    "person": "Philipp",
+    "text": " That is the point that we as a community, in the DGD community, we are thinking in systems, which is not bad, but we are always within the system."
+  },
+  {
+    "startTime": 1417.34,
+    "person": "Philipp",
+    "text": " We never think it across beyond the domain system."
+  },
+  {
+    "startTime": 1422.38,
+    "person": "Philipp",
+    "text": " And having this integration aspect in mind, helps you also design differently."
+  },
+  {
+    "startTime": 1428.98,
+    "person": "Philipp",
+    "text": " That you, for example, if you want to expose an API, you make it verbose, understandable, somehow cohesive."
+  },
+  {
+    "startTime": 1439.84,
+    "person": "Philipp",
+    "text": " And you also think of, hey, is this maybe an anti-corruption layer, which is protecting my core business from something from the outside and not just exposing your database model via REST. Bad behaviour, but you know what I mean."
+  },
+  {
+    "startTime": 1458.14,
+    "person": "Philipp",
+    "text": " And also for me, the learning curve and integration was that the rules there are a bit different than within the system."
+  },
+  {
+    "startTime": 1466.8,
+    "person": "Philipp",
+    "text": " Very, very different in terms of how you take design decisions, very different in the thinking patterns."
+  },
+  {
+    "startTime": 1481.88,
+    "person": "Philipp",
+    "text": " And yeah, that was for me, especially when it comes to API-led, that was really mind-boggling for me, how this kind of architectural style works."
+  },
+  {
+    "startTime": 1494.98,
+    "person": "Philipp",
+    "text": " And also that you should not use Kafka for integrating or use it for a message-based integration."
+  },
+  {
+    "startTime": 1505.52,
+    "person": "Philipp",
+    "text": " But that is, Karo, please continue before I dig my grave here."
+  },
+  {
+    "startTime": 1513.74,
+    "person": "Karol",
+    "text": " People know this about me."
+  },
+  {
+    "startTime": 1515.2,
+    "person": "Karol",
+    "text": " I'm not a huge Kafka fan."
+  },
+  {
+    "startTime": 1516.96,
+    "person": "Karol",
+    "text": " I understand what Kafka is and that it has its use cases."
+  },
+  {
+    "startTime": 1521.62,
+    "person": "Karol",
+    "text": " But for me, Kafka is a cargo cult that is basically, I could consider, if Kafka was a pattern, it would be an anti-pattern."
+  },
+  {
+    "startTime": 1530.76,
+    "person": "Karol",
+    "text": " So it has its uses, but limited to a specific case."
+  },
+  {
+    "startTime": 1535.08,
+    "person": "Karol",
+    "text": " But to that extent, we created a bit of a puzzle for Eric Evans, which we presented to him in 2025."
+  },
+  {
+    "startTime": 1541.46,
+    "person": "Karol",
+    "text": " Exactly what Philip was mentioning, understanding API-led architecture and the number of layers there and the abstractions, and what they do and why they do that, and what are the relationships between those abstractions."
+  },
+  {
+    "startTime": 1555.22,
+    "person": "Karol",
+    "text": " This is something at that time, we couldn't describe with context mapping."
+  },
+  {
+    "startTime": 1560.28,
+    "person": "Karol",
+    "text": " That's why we had to reinvent context mapping vocabulary to a certain extent."
+  },
+  {
+    "startTime": 1568.98,
+    "person": "Karol",
+    "text": " And for Philip, that was one of the biggest blind spots where we spent literally three hours on a call consecutively straight to just talk about API-led architecture, to talk about integration platforms, and for me to explain the dynamics between the different abstractions that were happening there."
+  },
+  {
+    "startTime": 1587.94,
+    "person": "Karol",
+    "text": " For me personally, and this is where I was thinking, Philip, every morning when I was on the bus sitting reading a book, and I was probably reading, at that time, Domain-Driven Refactoring by Alessandro Cola and Alberto Acerbis."
+  },
+  {
+    "startTime": 1605.24,
+    "person": "Karol",
+    "text": " Sorry, I'm butchering Italian names!"
+  },
+  {
+    "startTime": 1611.24,
+    "person": "Karol",
+    "text": " And I was like, fair enough!"
+  },
+  {
+    "startTime": 1617.4,
+    "person": "Karol",
+    "text": " And I was like, the first half of the book, well, the first four chapters are really good introductions to domain-driven design, which I was lacking in terms of a structured introduction."
+  },
+  {
+    "startTime": 1629.88,
+    "person": "Karol",
+    "text": " My knowledge about domain-driven design is right through conversation or various examples."
+  },
+  {
+    "startTime": 1638.18,
+    "person": "Karol",
+    "text": " And I was reading that, it was like certain concepts from domain-driven design on a system level were very foreign to me, again, because I never designed a domain system myself in the 15 years of my career, because my focus is only on interoperability between domain systems."
+  },
+  {
+    "startTime": 1655.84,
+    "person": "Karol",
+    "text": " So I was like, okay, I have no idea what you guys are talking here about."
+  },
+  {
+    "startTime": 1663.04,
+    "person": "Karol",
+    "text": " What is an aggregate?"
+  },
+  {
+    "startTime": 1664.0,
+    "person": "Karol",
+    "text": " What is a value object?"
+  },
+  {
+    "startTime": 1665.3,
+    "person": "Karol",
+    "text": " How do they differ?"
+  },
+  {
+    "startTime": 1666.74,
+    "person": "Karol",
+    "text": " Et cetera."
+  },
+  {
+    "startTime": 1667.34,
+    "person": "Karol",
+    "text": " For me, these are things that are very foreign, because we don't use these kind of things in integration."
+  },
+  {
+    "startTime": 1675.9,
+    "person": "Karol",
+    "text": " In integration, I have a data model written in XSD, WSDL, OpenAPI spec, and I have objects in that data model, and a tree-like structure, and that's the extent of it."
+  },
+  {
+    "startTime": 1688.74,
+    "person": "Karol",
+    "text": " And I don't really have to think about a lot more about that, other than if I do domain partitioning on an integration platform, yeah, then I have multiple definitions of the same object, being customer, order, whatever that may be, per a specific business domain."
+  },
+  {
+    "startTime": 1705.62,
+    "person": "Karol",
+    "text": " And that's it."
+  },
+  {
+    "startTime": 1706.78,
+    "person": "Karol",
+    "text": " In terms of modelling of data, integration is a lot simpler than domain systems."
+  },
+  {
+    "startTime": 1713.92,
+    "person": "Karol",
+    "text": " But in terms of modelling of behaviour, it is sometimes way more complex than domain systems, because there's a lot more to behaviour than the data model itself."
+  },
+  {
+    "startTime": 1730.41,
+    "person": "Karol",
+    "text": " So the base terms were really the mind-boggling part."
+  },
+  {
+    "startTime": 1734.39,
+    "person": "Karol",
+    "text": " Beautiful, beautiful."
+  },
+  {
+    "startTime": 1735.91,
+    "person": "Philipp",
+    "text": " But also, the discussions we had around event-storming and domain message flow, where we also had prepared these courses and the workshops, especially the first workshop at DDD Europe 25, I think we spent a lot of time discussing, hey, how to read it, how to understand it, what is the event decision command pattern, why does it work that way, et cetera."
+  },
+  {
+    "startTime": 1762.05,
+    "person": "Philipp",
+    "text": " So these are things where we really found, okay, there is, between these two worlds, there is some kind of misunderstanding, we need to bring them closer together, so that we really can make them understand each other."
+  },
+  {
+    "startTime": 1777.87,
+    "person": "Philipp",
+    "text": " Because if you have, for example, a business analyst, a system architect,"
+  },
+  {
+    "startTime": 1782.91,
+    "person": "Philipp",
+    "text": " knowing about domain-driven design, and you can talk in their language as an integration architect"
+  },
+  {
+    "startTime": 1789.33,
+    "person": "Philipp",
+    "text": " and say, hey, what are the events, what are the pivotal events of that bounded context coming out,"
+  },
+  {
+    "startTime": 1795.15,
+    "person": "Philipp",
+    "text": " and where do I need to check for these changes, what are the read models that you are exposing,"
+  },
+  {
+    "startTime": 1801.83,
+    "person": "Philipp",
+    "text": " and all these kind of things make the conversation easier, because you have a common vocabulary."
+  },
+  {
+    "startTime": 1808.79,
+    "person": "Philipp",
+    "text": " It will be a critical language that you understand, and that makes also life easier, and from the feedback which we got from participants were more or less, oh, now I have something to talk to my system architects about, now we can take a look at the business process and the business behaviour, and take a look how the components behave."
+  },
+  {
+    "startTime": 1832.3,
+    "person": "Alberto",
+    "text": " Awesome, awesome."
+  },
+  {
+    "startTime": 1834.02,
+    "person": "Alberto",
+    "text": " I'm actually going to the closing question, checking the time, and we probably already overrun, so tough question, short answer, and the question is, how is the last generation of AI LLMs impacting your territory?"
+  },
+  {
+    "startTime": 1857.26,
+    "person": "Alberto",
+    "text": " You have 16 seconds to answer."
+  },
+  {
+    "startTime": 1861.32,
+    "person": "Philipp",
+    "text": " A lot."
+  },
+  {
+    "startTime": 1864.2,
+    "person": "Alberto",
+    "text": " A little more, but yeah."
+  },
+  {
+    "startTime": 1865.98,
+    "person": "Philipp",
+    "text": " Yeah, a lot, so just a new proverb or pun we are framing,"
+  },
+  {
+    "startTime": 1872.9,
+    "person": "Philipp",
+    "text": " if you want to return to Zoho, put as much integration logic in your MCP as possible,"
+  },
+  {
+    "startTime": 1880.02,
+    "person": "Philipp",
+    "text": " or business logic in your MCP as possible, so it means MCPs are the new integration brokers"
+  },
+  {
+    "startTime": 1887.12,
+    "person": "Philipp",
+    "text": " in essence, and so be careful what you do here, because it's a mediator, an ACL between"
+  },
+  {
+    "startTime": 1896.58,
+    "person": "Philipp",
+    "text": " your domain system and your agent, so kudos to Michael Ploet about context mapping in the age"
+  },
+  {
+    "startTime": 1906.34,
+    "person": "Philipp",
+    "text": " of AI, awesome block series, so also pointing this out, and it's obvious that we have"
+  },
+  {
+    "startTime": 1916.92,
+    "person": "Philipp",
+    "text": " sooner or later a lot to do with cleaning up the integrations between the LLMs and the domain"
+  },
+  {
+    "startTime": 1923.28,
+    "person": "Philipp",
+    "text": " systems, at least from my perspective, and working in my 9 to 5 for SAP, and we are currently"
+  },
+  {
+    "startTime": 1929.9,
+    "person": "Philipp",
+    "text": " building a lot of MCPs for various systems, that will be something, yeah, where we need to"
+  },
+  {
+    "startTime": 1938.98,
+    "person": "Philipp",
+    "text": " understand the business better, so that agents do not go rogue."
+  },
+  {
+    "startTime": 1945.38,
+    "person": "Karol",
+    "text": " From my perspective,"
+  },
+  {
+    "startTime": 1947.56,
+    "person": "Karol",
+    "text": " looking at architecture itself, LLMs don't really mess that much up, because LLMs are absolutely"
+  },
+  {
+    "startTime": 1954.86,
+    "person": "Karol",
+    "text": " horrendous at architecture, so that's good for me as an architect, but at the level of using"
+  },
+  {
+    "startTime": 1962.7,
+    "person": "Karol",
+    "text": " agentic AI, LLMs in various IT ecosystems and setups, that means there is more emphasis on"
+  },
+  {
+    "startTime": 1970.74,
+    "person": "Karol",
+    "text": " integration architecture and data architecture to clean it up before we start introducing them"
+  },
+  {
+    "startTime": 1975.18,
+    "person": "Karol",
+    "text": " and connecting them to our domain systems, because without that, well, yes, either we're"
+  },
+  {
+    "startTime": 1981.58,
+    "person": "Karol",
+    "text": " going to repeat the lovely mistakes of service-orientated architecture, where people put"
+  },
+  {
+    "startTime": 1986.24,
+    "person": "Karol",
+    "text": " too much logic into the ESBs, and all those ESB and SOA projects just completely failed,"
+  },
+  {
+    "startTime": 1992.46,
+    "person": "Karol",
+    "text": " and there's plenty of examples from 20 years back where that happened, or we're going to just have"
+  },
+  {
+    "startTime": 1998.46,
+    "person": "Karol",
+    "text": " lots of lovely hallucinations in the AI agents, because their data sources are not domain-aligned,"
+  },
+  {
+    "startTime": 2006.78,
+    "person": "Karol",
+    "text": " which means they will produce a lot of things that are not exactly cohesive."
+  },
+  {
+    "startTime": 2010.56,
+    "person": "Philipp",
+    "text": " On that note, I know, Alessandro, we are a bit over time, but the topic of ubiquitous language"
+  },
+  {
+    "startTime": 2017.22,
+    "person": "Philipp",
+    "text": " domain-driven design integration in ontology will become the next big thing we need to look at,"
+  },
+  {
+    "startTime": 2022.64,
+    "person": "Philipp",
+    "text": " because a knowledge graph will guide agents where to grab data from which system using MCPs,"
+  },
+  {
+    "startTime": 2030.86,
+    "person": "Philipp",
+    "text": " so this will be something where domain-driven design really can shine on the system level as"
+  },
+  {
+    "startTime": 2036.68,
+    "person": "Philipp",
+    "text": " well as on the ecosystem level."
+  },
+  {
+    "startTime": 2039.38,
+    "person": "Karol",
+    "text": " And then integration architecture can provide proper guardrails for exposing data in a safe, observable, and auditable way to all those agents running there in the wild."
+  },
+  {
+    "startTime": 2053.0,
+    "person": "Alberto",
+    "text": " That's pretty cool."
+  },
+  {
+    "startTime": 2054.84,
+    "person": "Alberto",
+    "text": " Got the message from Alessandro."
+  },
+  {
+    "startTime": 2057.14,
+    "person": "Alberto",
+    "text": " Thank you, everybody who joined and listened."
+  },
+  {
+    "startTime": 2062.12,
+    "person": "Alberto",
+    "text": " Thank you, Carol, and Fidip, and my last word to Alessandro."
+  },
+  {
+    "startTime": 2068.2,
+    "person": "Alessandra",
+    "text": " Yes, thanks so much, Carol, Fidip, and Alberto for sharing your knowledge with us."
+  },
+  {
+    "startTime": 2074.84,
+    "person": "Alessandra",
+    "text": " We will see you soon at the workshop, of course, online workshop."
+  },
+  {
+    "startTime": 2080.04,
+    "person": "Alessandra",
+    "text": " So, if you want to join us, please, you can join us now by just using the QR code that I'm sharing now on the video or checking the website."
+  },
+  {
+    "startTime": 2092.72,
+    "person": "Alessandra",
+    "text": " So, thanks so much again, and see you soon."
+  },
+  {
+    "startTime": 2096.1,
+    "person": "Alessandra",
+    "text": " Bye-bye."
+  },
+  {
+    "startTime": 2097.2,
+    "person": "Alberto",
+    "text": " Thank you."
+  },
+  {
+    "startTime": 2098.56,
+    "person": "Alessandra",
+    "text": " Bye."
+  }
+]
