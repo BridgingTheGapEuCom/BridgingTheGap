@@ -21,6 +21,7 @@
 </template>
 
 <script lang="ts" setup>
+import 'v-calendar/style.css'
 import type { Event } from '~/Types/Event'
 import { eventAnchor, eventStart } from '~/utils/events'
 
@@ -30,6 +31,9 @@ const props = defineProps<{
   displayedMonth: Date
   earliestDate?: Date
 }>()
+
+// Loaded on demand so v-calendar (and popper) stay out of the global entry chunk
+const VCalendar = defineAsyncComponent(() => import('v-calendar').then((m) => m.Calendar))
 
 const emit = defineEmits<{
   navigate: [anchor: string]

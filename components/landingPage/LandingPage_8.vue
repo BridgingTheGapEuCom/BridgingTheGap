@@ -32,7 +32,7 @@
       {{ SubscribeMessage }}
     </div>
     <div class="text-center flex flex-col items-center justify-center">
-      <img src="~/assets/logo.webp" class="dark:invert" style="width: 20dvh" />
+      <img src="~/assets/logo.webp" alt="" class="dark:invert" style="width: 20dvh" />
       <b>BridgingTheGap.eu.com</b>
     </div>
   </LandingPageLandingLayout>

@@ -6,6 +6,7 @@ import articlesData from '~/articles.json'
 import articlesContentData from '~/articlesContent.json'
 import eventsData from '~/events.json'
 import type { SearchContentType, SearchResponse, SearchResultItem } from '~/utils/search'
+import { extractYoutubeVideoId } from '~/utils/streamEvent'
 
 interface SearchDocument extends SearchResultItem {
   searchableDescription: string
@@ -44,7 +45,7 @@ const streamDurationMinutes = (event: StreamEvent) => {
 }
 
 const streamLink = (event: StreamEvent) => {
-  if (event.YT) return `/streams/${event.YT.replace(/.*\//, '')}`
+  if (event.YT) return `/streams/${extractYoutubeVideoId(event.YT)}`
   const slug = event.name.replaceAll(' ', '_').replace(/[()?"'‘’]/g, '')
   return `/streams/${slug}`
 }
