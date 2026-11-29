@@ -106,9 +106,7 @@
           <Icon name="akar-icons:discord-fill" aria-hidden="true" />
           Join us on Discord
         </a>
-        <NuxtLink class="text-action" to="/aboutTheProject"
-          >Learn more about us <span>→</span></NuxtLink
-        >
+        <NuxtLink class="text-action" to="/about">Learn more about us <span>→</span></NuxtLink>
       </div>
     </section>
   </div>
@@ -130,7 +128,7 @@ import type { Event } from '~/Types/Event'
 import articlesData from '~/articles.json'
 import eventsData from '~/events.json'
 import { eventAnchor } from '~/utils/events'
-import { resolveStreamSpeakerPhoto } from '~/utils/streamEvent'
+import { extractYoutubeVideoId, resolveStreamSpeakerPhoto } from '~/utils/streamEvent'
 
 const route = useRoute()
 if (route.query.tags || route.query.type || route.query.q) {
@@ -138,6 +136,7 @@ if (route.query.tags || route.query.type || route.query.q) {
 }
 
 usePageSeo({
+  title: 'BridgingTheGap.eu.com | Integration Architecture Articles & Streams',
   description: 'Practical, vendor-neutral articles and expert streams for integration architects.',
   path: '/'
 })
@@ -244,7 +243,7 @@ const upcomingEvent = computed(() => {
 })
 
 function streamLink(event: Event) {
-  if (event.YT) return `/streams/${event.YT.replace(/.*\//, '')}`
+  if (event.YT) return `/streams/${extractYoutubeVideoId(event.YT)}`
 
   const slug = event.name.replaceAll(' ', '_').replace(/[()?\u2018\u2019']/g, '')
   return `/streams/${slug}`

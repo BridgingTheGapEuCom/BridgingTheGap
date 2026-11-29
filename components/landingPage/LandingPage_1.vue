@@ -2,11 +2,11 @@
   <LandingPageLandingLayout
     :page-id="1"
   >
-    <div class="text-center flex flex-col items-center justify-center">
+    <h1 class="landing-title text-center flex flex-col items-center justify-center">
       <b style="font-size: min(4.3dvh, 13dvw)">Tame Your</b>
       <b style="font-size: min(5dvh, 15dvw)">Integrations</b>
       <b style="font-size: min(4.3dvh, 13dvw)">For Good</b>
-    </div>
+    </h1>
     <div class="text-center flex flex-col items-center justify-center">
       <b style="font-size: min(3dvh, 6.5dvw)">Effective Enterprise</b>
       <b style="font-size: min(3dvh, 6.5dvw)">Application Integration</b>
@@ -56,4 +56,12 @@
 
 <script setup lang="ts"></script>
 
-<style scoped></style>
+<style scoped>
+/* Keep the hero's original look; the h1 is there for document structure */
+.landing-title {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+</style>

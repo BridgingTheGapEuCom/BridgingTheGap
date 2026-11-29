@@ -1,4 +1,4 @@
-import { absoluteUrl, DEFAULT_OG_IMAGE } from '~/utils/seo'
+import { absoluteUrl, DEFAULT_OG_IMAGE, truncateDescription } from '~/utils/seo'
 
 interface PageSeoOptions {
   title?: string
@@ -8,7 +8,8 @@ interface PageSeoOptions {
 }
 
 export function usePageSeo(options: PageSeoOptions) {
-  const ogImage = options.ogImage ?? DEFAULT_OG_IMAGE
+  const ogImage = useShareImage()(options.ogImage ?? DEFAULT_OG_IMAGE)
+  const description = truncateDescription(options.description)
   const ogUrl = options.path ? absoluteUrl(options.path) : undefined
 
   useHead({
@@ -21,15 +22,11 @@ export function usePageSeo(options: PageSeoOptions) {
   useSeoMeta({
     ...(options.title && {
       title: options.title,
-      ogTitle: options.title,
-      twitterTitle: options.title
+      ogTitle: options.title
     }),
-    description: options.description,
-    ogDescription: options.description,
-    twitterDescription: options.description,
+    description,
+    ogDescription: description,
     ogImage,
-    twitterImage: ogImage,
-    twitterCard: 'summary_large_image',
     ogUrl
   })
 }

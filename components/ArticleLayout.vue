@@ -158,7 +158,14 @@
 <script lang="ts" setup>
 import type { Article, Author, Reviewer } from '~/Types/Article'
 import articlesData from '~/articles.json'
-import { DEFAULT_OG_IMAGE, getArticleOgImage, SITE_NAME, SITE_URL } from '~/utils/seo'
+import {
+  DEFAULT_OG_IMAGE,
+  getArticleOgImage,
+  PUBLISHER_SCHEMA,
+  resolveShareImage,
+  SITE_URL,
+  truncateDescription
+} from '~/utils/seo'
 
 interface LinkedAuthor {
   author: string
@@ -386,10 +393,23 @@ watch(
   }
 )
 
+// Articles without their own share image (see appConfig.shareImageSizes) fall back to the default
+const { shareImageSizes } = useAppConfig()
+const articleOgImage = computed(() => {
+  const name = articleMeta.value?.name
+  const own = name ? getArticleOgImage(name) : undefined
+  return resolveShareImage(
+    own && own.replace(SITE_URL, '') in shareImageSizes ? own : DEFAULT_OG_IMAGE,
+    shareImageSizes
+  )
+})
+const articleDescription = computed(() =>
+  articleMeta.value ? truncateDescription(articleMeta.value.short) : undefined
+)
+
 useHead(() => {
   if (!articleMeta.value) return {}
   const articleUrl = `${SITE_URL}/articles/${articleMeta.value.name}`
-  const articleOgImage = getArticleOgImage(articleMeta.value.name)
   return {
     title: articleMeta.value.title,
     link: [{ rel: 'canonical', href: articleUrl }],
@@ -401,7 +421,8 @@ useHead(() => {
           '@context': 'https://schema.org',
           '@type': 'Article',
           headline: articleMeta.value.title,
-          image: [articleOgImage],
+          description: articleDescription.value,
+          image: [articleOgImage.value.url],
           datePublished: articleMeta.value.publishDate,
           dateModified: articleMeta.value.lastUpdate,
           author: articleMeta.value.authors.map((author: Author) => ({
@@ -411,12 +432,7 @@ useHead(() => {
           })),
           url: articleUrl,
           mainEntityOfPage: articleUrl,
-          publisher: {
-            '@type': 'Organization',
-            name: SITE_NAME,
-            url: SITE_URL,
-            logo: { '@type': 'ImageObject', url: DEFAULT_OG_IMAGE }
-          }
+          publisher: PUBLISHER_SCHEMA
         })
       }
     ]
@@ -427,13 +443,11 @@ useSeoMeta({
   ogType: 'article',
   title: () => articleMeta.value?.title,
   ogTitle: () => articleMeta.value?.title,
-  twitterTitle: () => articleMeta.value?.title,
-  description: () => articleMeta.value?.short,
-  ogDescription: () => articleMeta.value?.short,
-  twitterDescription: () => articleMeta.value?.short,
-  ogImage: () => (articleMeta.value ? getArticleOgImage(articleMeta.value.name) : undefined),
-  twitterImage: () => (articleMeta.value ? getArticleOgImage(articleMeta.value.name) : undefined),
-  twitterCard: 'summary_large_image',
+  description: () => articleDescription.value,
+  ogDescription: () => articleDescription.value,
+  ogImage: () => (articleMeta.value ? articleOgImage.value : undefined),
+  articlePublishedTime: () => articleMeta.value?.publishDate,
+  articleModifiedTime: () => articleMeta.value?.lastUpdate,
   ogUrl: () => (articleMeta.value ? `${SITE_URL}/articles/${articleMeta.value.name}` : undefined),
   author: () => articleMeta.value?.authors.map((author) => author.author)
 })

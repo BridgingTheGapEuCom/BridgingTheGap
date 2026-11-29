@@ -42,26 +42,15 @@
 
       <div class="video-frame">
         <ClientOnly>
+          <!-- Loaded with the page (no autoplay) so search engines can detect the video -->
           <ScriptYouTubePlayer
-            v-if="playerActivated && videoId"
+            v-if="videoId && !invalidCredential"
             ref="youtube"
             :video-id="videoId"
             trigger="immediate"
             @ready="onPlayerReady"
+            @state-change="onPlayerStateChange"
           />
-          <button
-            v-else-if="videoId && !invalidCredential"
-            class="video-poster"
-            type="button"
-            :aria-label="`Play ${title}`"
-            @click="activateVideo()"
-          >
-            <img v-if="event?.img" :alt="''" :src="event.img" />
-            <img v-else :alt="''" class="fallback-artwork" src="/logo.webp" />
-            <span class="poster-shade" />
-            <span class="play-button" aria-hidden="true"><span /></span>
-            <span class="play-label">Play stream</span>
-          </button>
           <div v-else class="video-message">
             <img v-if="event?.img" :alt="''" :src="event.img" />
             <div>
@@ -264,6 +253,9 @@ type YouTubePlayer = {
 
 type YouTubeComponent = ComponentPublicInstance & { player?: YouTubePlayer }
 
+// YT.PlayerState.PLAYING
+const YOUTUBE_PLAYING = 1
+
 const youtube = ref<YouTubeComponent | null>(null)
 const transcriptList = useTemplateRef<HTMLOListElement>('transcriptList')
 const watchTranscriptButton = useTemplateRef<HTMLButtonElement>('watchTranscriptButton')
@@ -386,12 +378,21 @@ function activateVideo(startTime?: number) {
 
 function onPlayerReady() {
   player.value = youtube.value?.player ?? null
-  playFromPendingTime()
+  // Only start playback if a transcript line was clicked before the player was ready
+  if (playerActivated.value) playFromPendingTime()
   if (progressInterval) clearInterval(progressInterval)
   progressInterval = setInterval(() => {
     const nextTime = player.value?.getCurrentTime?.()
     if (typeof nextTime === 'number') currentTime.value = nextTime
   }, 250)
+}
+
+// Playback started from YouTube's own controls: switch on transcript sync
+function onPlayerStateChange(event: { data?: number }) {
+  if (event?.data === YOUTUBE_PLAYING) {
+    playerActivated.value = true
+    autoFollowPaused.value = false
+  }
 }
 
 function playFromPendingTime() {
@@ -654,76 +655,17 @@ h1 {
 .video-frame :deep(iframe),
 .video-frame :deep(iframe + div),
 .video-frame :deep(> div),
-.video-poster,
 .video-message,
 .video-placeholder {
   width: 100% !important;
   height: 100% !important;
 }
 
-.video-poster {
-  position: relative;
-  display: block;
-  padding: 0;
-  overflow: hidden;
-  border: 0;
-  background: #171717;
-  color: white;
-  cursor: pointer;
-}
-
-.video-poster img,
 .video-message > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   filter: grayscale(1);
-}
-
-.video-poster .fallback-artwork {
-  object-fit: contain;
-  padding: 16%;
-}
-
-.poster-shade {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, transparent 45%, rgb(0 0 0 / 55%));
-}
-
-.play-button {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  display: grid;
-  width: clamp(4rem, 8vw, 5.5rem);
-  aspect-ratio: 1;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--editorial-surface);
-  box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 30%);
-  transform: translate(-50%, -50%);
-  transition: transform 180ms ease;
-}
-
-.play-button span {
-  width: 0;
-  height: 0;
-  margin-left: 0.3rem;
-  border-top: 0.65rem solid transparent;
-  border-bottom: 0.65rem solid transparent;
-  border-left: 1rem solid var(--editorial-text);
-}
-
-.video-poster:hover .play-button {
-  transform: translate(-50%, -50%) scale(1.08);
-}
-
-.play-label {
-  position: absolute;
-  right: 1.25rem;
-  bottom: 1rem;
-  font-weight: 700;
 }
 
 .video-message {
@@ -1163,7 +1105,6 @@ h2 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .play-button,
   .transcript-list li {
     transition: none;
   }

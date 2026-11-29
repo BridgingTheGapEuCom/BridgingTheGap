@@ -2,8 +2,10 @@
   <div class="about-page">
     <header class="about-hero">
       <p class="about-eyebrow">About</p>
-      <h1>The people and idea behind</h1>
-      <h1>BridgingTheGap.eu.com</h1>
+      <h1>
+        <span>The people and idea behind</span>
+        <span>BridgingTheGap.eu.com</span>
+      </h1>
       <div class="about-bridge" aria-hidden="true">
         <img src="~/assets/logo.webp" alt="" />
       </div>
@@ -242,6 +244,14 @@ const team: TeamMember[] = [
   font-size: clamp(2rem, 4vw, 3.15rem);
   line-height: 1.04;
   letter-spacing: -0.045em;
+}
+
+.about-hero h1 span {
+  display: block;
+}
+
+.about-hero h1 span + span {
+  margin-top: 0.75rem;
 }
 
 .about-bridge {

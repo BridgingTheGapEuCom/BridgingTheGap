@@ -1,4 +1,21 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { imageMeta } from 'image-meta'
+
+// Pixel sizes of every share image, keyed by public path, so pages can emit
+// og:image:width/height. An article has its own image only if it appears here.
+const shareImagePaths = [
+  '/og-default.png',
+  ...readdirSync('public/articles')
+    .filter((name) => existsSync(`public/articles/${name}/image.webp`))
+    .map((name) => `/articles/${name}/image.webp`),
+  ...readdirSync('public/events').map((file) => `/events/${file}`)
+]
+const shareImageSizes: Record<string, [number, number]> = {}
+for (const path of shareImagePaths) {
+  const { width, height } = imageMeta(readFileSync(`public${path}`))
+  if (width && height) shareImageSizes[path] = [width, height]
+}
 
 const isDevelopment = process.env.NODE_ENV === 'development'
 const allowedOrigins = [
@@ -16,6 +33,20 @@ export default defineNuxtConfig({
 
   css: ['~/assets/style/main.scss'],
   vite: {
+    // nuxt-security's removeLoggers sets `esbuild.drop`, which Vite 8 (Rolldown/Oxc) ignores,
+    // so console/debugger removal is configured on the Oxc minifier directly instead.
+    build: {
+      rolldownOptions: {
+        output: {
+          minify: {
+            compress: {
+              dropConsole: true,
+              dropDebugger: true
+            }
+          }
+        }
+      }
+    },
     optimizeDeps: {
       include: ['v-calendar', 'vue-recaptcha-v3', '@mdi/js', '@vueuse/core']
     },
@@ -30,6 +61,8 @@ export default defineNuxtConfig({
 
   security: {
     strict: true,
+    // Handled by vite.build.rolldownOptions.output.minify above
+    removeLoggers: false,
     nonce: true,
     sri: true,
     requestSizeLimiter: {
@@ -130,12 +163,14 @@ export default defineNuxtConfig({
   },
 
   sitemap: {
-    sources: ['/api/__sitemap__/streams'],
+    sources: ['/api/__sitemap__/streams', '/api/__sitemap__/articles'],
     exclude: ['/unsubscribePage', '/issuedBadge']
   },
 
   seo: {
-    canonicalLowercase: false
+    canonicalLowercase: false,
+    // twitter:card is added server-side instead (server/plugins/twitterCard.ts)
+    automaticTwitterTags: false
   },
 
   devServer: {
@@ -180,6 +215,10 @@ export default defineNuxtConfig({
         trailingSlash: 'remove'
       }
     }
+  },
+
+  appConfig: {
+    shareImageSizes
   },
 
   app: {

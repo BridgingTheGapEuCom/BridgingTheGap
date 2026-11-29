@@ -216,7 +216,7 @@ import type { LocationQueryRaw } from 'vue-router'
 import type { Article, ArticleContentRaw } from '~/Types/Article'
 import type { Event as StreamEvent, EventDetailsDate } from '~/Types/Event'
 import articlesContentData from '~/articlesContent.json'
-import { resolveStreamSpeakerPhoto } from '~/utils/streamEvent'
+import { extractYoutubeVideoId, resolveStreamSpeakerPhoto } from '~/utils/streamEvent'
 
 type ContentType = 'all' | 'articles' | 'streams'
 type SortOrder = 'newest' | 'oldest' | 'title'
@@ -350,7 +350,7 @@ const streamDurationMinutes = (event: StreamEvent) => {
 }
 
 const streamLink = (event: StreamEvent) => {
-  if (event.YT) return `/streams/${event.YT.replace(/.*\//, '')}`
+  if (event.YT) return `/streams/${extractYoutubeVideoId(event.YT)}`
   const slug = event.name.replaceAll(' ', '_').replace(/[()?"'‘’]/g, '')
   return `/streams/${slug}`
 }

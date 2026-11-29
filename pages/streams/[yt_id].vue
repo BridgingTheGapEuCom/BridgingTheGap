@@ -17,7 +17,8 @@ import {
   getStreamDescription,
   isYoutubeVideoId
 } from '~/utils/streamEvent'
-import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from '~/utils/seo'
+import { DEFAULT_OG_IMAGE, PUBLISHER_SCHEMA, SITE_URL, truncateDescription } from '~/utils/seo'
+import { eventSummaryText, isStreamRecorded } from '~/utils/events'
 
 const route = useRoute()
 const routeParam = String(route.params.yt_id ?? '')
@@ -62,17 +63,20 @@ onMounted(async () => {
 })
 
 const pageTitle = event?.name.replace(/^Loosely Coupled\s*-\s*/i, '') ?? 'Stream recording'
-const pageDescription = event
-  ? event.summary || getStreamDescription(event)
-  : 'Watch a BridgingTheGap.eu.com stream recording.'
+const pageDescription = truncateDescription(
+  event
+    ? event.summary || getStreamDescription(event)
+    : 'Watch a BridgingTheGap.eu.com stream recording.'
+)
 const canonicalUrl = `${SITE_URL}/streams/${videoId ?? requestedVideoId}`
-const ogImage = event?.img ? `${SITE_URL}${event.img}` : DEFAULT_OG_IMAGE
+const ogImage = useShareImage()(event?.img || DEFAULT_OG_IMAGE)
 
 useHead({
   title: pageTitle,
   link: [{ rel: 'canonical', href: canonicalUrl }],
   script:
-    event && videoId
+    // Only recordings that exist; upcoming streams have no video yet
+    event && videoId && isStreamRecorded(event)
       ? [
           {
             key: 'video-schema',
@@ -81,18 +85,13 @@ useHead({
               '@context': 'https://schema.org',
               '@type': 'VideoObject',
               name: pageTitle,
-              description: event.summary || getStreamDescription(event, 500),
-              thumbnailUrl: ogImage,
+              description: truncateDescription(eventSummaryText(event), 500),
+              thumbnailUrl: ogImage.url,
               uploadDate: event.date,
               embedUrl: `https://www.youtube.com/embed/${videoId}`,
               contentUrl: `https://www.youtube.com/watch?v=${videoId}`,
               url: canonicalUrl,
-              publisher: {
-                '@type': 'Organization',
-                name: SITE_NAME,
-                url: SITE_URL,
-                logo: { '@type': 'ImageObject', url: DEFAULT_OG_IMAGE }
-              }
+              publisher: PUBLISHER_SCHEMA
             })
           }
         ]
@@ -102,14 +101,10 @@ useHead({
 useSeoMeta({
   title: pageTitle,
   ogTitle: pageTitle,
-  twitterTitle: pageTitle,
   description: pageDescription,
   ogDescription: pageDescription,
-  twitterDescription: pageDescription,
   ogType: videoId ? 'video.other' : 'website',
   ogUrl: canonicalUrl,
-  ogImage,
-  twitterImage: ogImage,
-  twitterCard: 'summary_large_image'
+  ogImage
 })
 </script>

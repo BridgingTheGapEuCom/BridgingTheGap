@@ -46,6 +46,7 @@
               >
                 <img
                   :src="member.picture"
+                  :alt="`${member.name} ${member.lastName}`"
                   class="rounded-full w-full h-full"
                 >
               </div>

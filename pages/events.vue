@@ -52,7 +52,8 @@
 import { DateTime } from 'luxon'
 import { EventType, type Event } from '~/Types/Event'
 import eventsData from '~/events.json'
-import { chronologicalEvents, eventAnchor, eventStart } from '~/utils/events'
+import { chronologicalEvents, eventAnchor, eventEnd, eventSchema, eventStart } from '~/utils/events'
+import { PUBLISHER_SCHEMA, SITE_URL } from '~/utils/seo'
 
 type EventTypeFilter = EventType | 'all'
 
@@ -76,6 +77,19 @@ const eventLocale = useState('event-locale', () => {
 })
 provide('eventLocale', readonly(eventLocale))
 const allEvents = chronologicalEvents(eventsData as Event[])
+
+// Structured data for events that haven't ended yet (search engines ignore past events)
+useHead({
+  script: allEvents
+    .filter((event) => eventEnd(event).toMillis() >= Date.now())
+    .map((event) => ({
+      key: `event-schema-${event.eventId}`,
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify(
+        eventSchema(event, `${SITE_URL}/events#${eventAnchor(event)}`, SITE_URL, PUBLISHER_SCHEMA)
+      )
+    }))
+})
 const now = DateTime.utc()
 const defaultStart = now.startOf('month')
 const queryValue = (value: unknown) =>
