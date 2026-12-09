@@ -1821,7 +1821,7 @@
     "eventId": "03a2di",
     "img": "/events/Loosely_Coupled_APIs_-_moving_beyond_specification_and_documentation_to_actionable_knowledge.webp",
     "description": "In today's distributed IT world APIs are everywhere! We use them to send statuses, query data, post social-media posts, and most of all we use them in systems in our organizations. But do we really understand the landscapes they create?\n\nLet’s discuss why an API catalog is only a starting point! How can OpenAPI and AsyncAPI contracts, quality checks, enterprise architecture, ownership, and runtime relationships be connected? Can we digest this knowledge and derive more meaning out of it?\n\nJoining us this session is Daniel Kocot, Principal Integration Architect @ adorsys, and together we will take a look at what a graph-based knowledge layer makes possible. Can we, using the API Knowledge Stack as a practical example, follow the path from an API definition and a quality finding to an actionable view of the API, its context, its responsibilities, and its next steps.\n\nWe’ll be also looking beyond discovery: how APIs can become curated API products, how teams can preserve the intended use and trust, and how organizations can keep their knowledge useful without turning governance into bloated bureaucracy.\n\nHow do we move from knowing where an API is to understanding what it means and what to do with it?\n\nJoin us in the discussion!",
-    "date": "2026-11-11",
+    "date": "2027-01-06",
     "eventType": "Stream",
     "tags": ["Stream"],
     "speakers": [
@@ -1840,8 +1840,8 @@
     "details": {
       "date": {
         "type": "date",
-        "startDate": "2026-11-11",
-        "endDate": "2026-11-11",
+        "startDate": "2027-01-06",
+        "endDate": "2027-01-06",
         "startTime": "19:00",
         "endTime": "21:00"
       },
@@ -2174,6 +2174,44 @@
         "name": "Asbjørn Ulsberg",
         "role": "Code janitor",
         "photo": "Asbjorn_Ulsberg.webp"
+      },
+      {
+        "name": "Karol Skrzymowski",
+        "role": "Integration Architect",
+        "photo": "/Karol_portrait.webp",
+        "isHost": true
+      }
+    ]
+  },
+  {
+    "eventId": "03mITu",
+    "name": "Communicating software architecture through viewpoints and perspectives",
+    "img": "/events/Loosely_Coupled_Communicating_software_architecture_through_viewpoints_and_perspectives.webp",
+    "description": "Communicating architecture is probably the most difficult part of the job of an architect. Most of us can draft a diagram, and capture all of the complexity of our designs through documentation. Does that mean that the architecture is properly communicated? Most likely no…\n\nThroughout my career I have seen plenty of documentation and diagrams. Some amazing, others so confusing that they required several meetings with multiple people to understand. Ideas, designs, plans need to be conveyed with clarity in a way that is comprehensible to various stakeholders. A messy diagram is just the peak of an iceberg, when the structure of the design document is convoluted and confusing.\n\nThis is where modeling comes to play! Showing ideas, concepts and solutions through viewpoints, perspectives and specific modeling frameworks brings long lost clarity. After all, if a picture says a thousand words, then properly documented models can say a million words.\n\nSo let’s dive into modeling! And guiding us through this journey will be Ilya Hardzeenka, Principal Architect at Vonage, founder of Software Architecture Guild, and author of Modeling Software Architecture! We’ll discuss the use of modeling, with C4, viewpoints and perspectives to better communicate our architecture to various stakeholders!\n\nJoin the conversation!",
+    "date": "2026-12-16",
+    "eventType": "Stream",
+    "tags": [
+      "Stream"
+    ],
+    "details": {
+      "date": {
+        "type": "date",
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-16",
+        "startTime": "19:00",
+        "endTime": "21:00"
+      },
+      "place": "Live Stream on LinkedIn and YouTube",
+      "eventTopic": "Communicating software architecture through viewpoints and perspectives",
+      "eventType": "Live Stream Discussion"
+    },
+    "LN": "https://www.linkedin.com/events/7536426057894129665/",
+    "YT": "https://youtube.com/live/dFMX5xLa2AM",
+    "speakers": [
+      {
+        "name": "Ilya Hardzeenka",
+        "role": "Lead Software and Data Architect | Founder of Software Architecture Guild",
+        "photo": "Ilya_Hardzeenka.webp"
       },
       {
         "name": "Karol Skrzymowski",
