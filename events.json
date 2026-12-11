@@ -2220,5 +2220,44 @@
         "isHost": true
       }
     ]
+  },
+  {
+    "eventId": "03xWJq",
+    "name": "BridgingTheGap Community Kickoff 2027",
+    "img": "/events/BTG_community_1_2027.webp",
+    "description": "Join us for the very first official BridgingTheGap Community Event! We welcome all who are interested in the Integration Architecture and Integration Engineering practice! No matter how many years of experience you have in this field! This interactive gathering is for practitioners across time zones - from the Americas to Europe and Australia - to connect, share real-world challenges, and shape what our community builds together in 2027.\n\nThis event will not be streamed!\n\nWhen: Saturday, January 16, 2027 | 18:00 – 22:00 CET (14:00 – 18:00 BRT | 04:00 – 08:00 AEDT, Jan 17)\nWhere: BridgingTheGap Virtual Office on WorkAdventure\n\nEvent Schedule (All Times in CET)\n\n• 18:00 – Doors Open & Virtual Office Warm-Up: Drop into our WorkAdventure virtual office, test your audio/video, explore the space, and say hello to fellow architects and engineers.\n• 18:30 – Welcome & BridgingTheGap Kickoff: A quick welcome from Karol Skrzymowski and the BridgingTheGap team to kick off our first community gathering.\n• 18:45 – Interactive Networking (1-2-4-All): Meet fellow practitioners in small, structured breakout conversations to share the integration architecture problems you are currently solving.\n• 19:20 – Community Co-Creation Brainstorm: Help shape the future of BridgingTheGap—tell us what topics, formats, peer sparring, and resources you want most from an Integration Architecture community in 2027.\n• 19:45 – Short Break: Grab a coffee or stretch before our headline session begins.\n• 20:00 – Featured Talk: \"It's like 10,000 streams when what you need is a queue\" with Chris Simon: Chris Simon (Technology Coach & Advisor, Co-founder of DDD Australia & ADAConf) explores what happens when DDD's \"orange sticky note\" hits runtime. Learn how to evaluate event streaming platforms (like Kafka) versus queueing systems (like RabbitMQ, Azure Service Bus, and AWS SNS/SQS) to avoid head-of-line blocking, dropped messages, and accidental coupling.\n• 20:45 – Live Q&A with Chris Simon: Bring your toughest questions on Event-Driven Architecture, messaging paradigms, and runtime design.\n• 21:00 – What's Coming in 2027: Get an exclusive preview of upcoming BridgingTheGap.academy courses, Loosely Coupled live streams, hands-on workshops, and future community meetups.\n• 21:10 – Lean Coffee & Open Architecture Discussion: Vote on the topics sparked by Chris's talk and our earlier conversations, and dive into open peer-to-peer architecture discussions.\n• 21:55 – Wrap-Up & Casual Hangout: Closing remarks, followed by an open virtual office for anyone who wants to stick around and chat.\n\nSee you soon!",
+    "date": "2027-01-16",
+    "eventType": "Meetup",
+    "tags": ["Meetup"],
+    "details": {
+      "date": {
+        "type": "date",
+        "startDate": "2027-01-16",
+        "endDate": "2027-01-16",
+        "startTime": "18:00",
+        "endTime": "23:00"
+      },
+      "place": "BridgingTheGap Virtual Office @ WorkAdventure",
+      "eventTopic": "BridgingTheGap Community Kickoff 2027",
+      "eventType": "Community Meetup",
+      "eventLink": {
+        "type": "link",
+        "link": "https://play.workadventu.re/@/bridgingthegap/bridgingthegap/conference-campus",
+        "name": "BridgingTheGap Virtual Office @ WorkAdventure"
+      }
+    },
+    "speakers": [
+      {
+        "name": "Chris Simon",
+        "role": "Technology Coach and Advisor",
+        "photo": "Chris_Simon.webp"
+      },
+      {
+        "name": "Karol Skrzymowski",
+        "role": "Integration Architect",
+        "photo": "/Karol_portrait.webp",
+        "isHost": true
+      }
+    ]
   }
 ]
