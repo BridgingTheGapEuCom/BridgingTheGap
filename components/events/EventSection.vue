@@ -4,7 +4,7 @@
     :id="anchor"
     :data-event-anchor="anchor"
     class="event-section"
-    :class="{ 'is-active': active }"
+    :class="{ 'is-active': active, 'is-past': isPast }"
     :aria-labelledby="`${anchor}-title`"
   >
     <span class="timeline-marker" aria-hidden="true" />
@@ -38,7 +38,7 @@
 <script lang="ts" setup>
 import { DateTime } from 'luxon'
 import type { Event } from '~/Types/Event'
-import { eventDateDetails } from '~/utils/events'
+import { eventDateDetails, eventEnd } from '~/utils/events'
 
 const props = defineProps<{ event: Event; anchor: string; active: boolean }>()
 const eventLocale = inject<Readonly<Ref<string>>>(
@@ -49,6 +49,7 @@ const eventLocale = inject<Readonly<Ref<string>>>(
 const details = computed(() => eventDateDetails(props.event))
 const { displayStart, displayTimeRange } = useEventTime()
 const start = computed(() => displayStart(props.event))
+const isPast = computed(() => eventEnd(props.event).toMillis() < Date.now())
 const formatDateRange = computed(() => {
   const startLabel = start.value
     .setLocale(eventLocale.value)
@@ -190,8 +191,12 @@ h2 {
   border: 1px solid var(--editorial-border);
   border-radius: 0.25rem;
   background: var(--editorial-surface-muted);
-  filter: grayscale(1);
   object-fit: contain;
+}
+
+/* Artwork and speaker portraits */
+.is-past :deep(img) {
+  filter: grayscale(1);
 }
 
 .event-story :deep(.event-description) {

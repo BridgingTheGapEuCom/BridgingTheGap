@@ -84,7 +84,6 @@ img,
   border: 1px solid var(--editorial-border-strong);
   border-radius: 50%;
   object-fit: cover;
-  filter: grayscale(1);
 }
 
 .speaker-initials {
