@@ -68,8 +68,10 @@
           <p class="content-label">Upcoming event</p>
           <div class="upcoming-content">
             <span class="date-tile" aria-hidden="true">
-              <span>{{ formatMonth(upcomingEvent.date) }}</span>
-              <strong>{{ formatDay(upcomingEvent.date) }}</strong>
+              <span>{{
+                displayStart(upcomingEvent).setLocale('en').toFormat('LLL').toUpperCase()
+              }}</span>
+              <strong>{{ displayStart(upcomingEvent).toFormat('dd') }}</strong>
             </span>
             <div>
               <h3 id="upcoming-title">{{ upcomingEvent.name }}</h3>
@@ -127,7 +129,7 @@ import type { Article } from '~/Types/Article'
 import type { Event } from '~/Types/Event'
 import articlesData from '~/articles.json'
 import eventsData from '~/events.json'
-import { eventAnchor } from '~/utils/events'
+import { eventAnchor, eventEnd, eventStart, isStreamRecorded } from '~/utils/events'
 import { extractYoutubeVideoId, resolveStreamSpeakerPhoto } from '~/utils/streamEvent'
 
 const route = useRoute()
@@ -159,11 +161,11 @@ type FeaturedPerson = {
 
 const articles = articlesData as Article[]
 const events = eventsData as Event[]
+const { displayStart, displayTimeRange } = useEventTime()
 const eventTypeTags = new Set(['Stream', 'Workshop', 'Meetup', 'Training'])
-const now = new Date()
 
 const recordedStreams = events.filter(
-  (event) => event.eventType === 'Stream' && new Date(event.date) < now
+  (event) => event.eventType === 'Stream' && isStreamRecorded(event)
 )
 
 const featuredTopics = computed(() => {
@@ -238,8 +240,8 @@ const latestContent = computed<FeaturedItem[]>(() => {
 
 const upcomingEvent = computed(() => {
   return [...events]
-    .filter((event) => new Date(event.date) >= now)
-    .sort((a, b) => Date.parse(a.date as string) - Date.parse(b.date as string))[0]
+    .filter((event) => eventEnd(event).toMillis() >= Date.now())
+    .sort((a, b) => eventStart(a).toMillis() - eventStart(b).toMillis())[0]
 })
 
 function streamLink(event: Event) {
@@ -266,21 +268,7 @@ function formatDate(date: string | Date) {
   }).format(new Date(date))
 }
 
-function formatMonth(date: string | Date) {
-  return new Intl.DateTimeFormat('en', { month: 'short' }).format(new Date(date)).toUpperCase()
-}
-
-function formatDay(date: string | Date) {
-  return new Intl.DateTimeFormat('en', { day: '2-digit' }).format(new Date(date))
-}
-
 function formatEventTime(event: Event) {
-  const dateDetails = Object.values(event.details).find(
-    (detail) => typeof detail === 'object' && detail !== null && 'startTime' in detail
-  )
-
-  if (!dateDetails || !('startTime' in dateDetails)) return formatDate(event.date)
-
-  return `${formatDate(event.date)} · ${dateDetails.startTime}${dateDetails.timezone ? ` ${dateDetails.timezone}` : ''}`
+  return `${displayStart(event).setLocale('en').toFormat('LLL d, yyyy')} · ${displayTimeRange(event)}`
 }
 </script>

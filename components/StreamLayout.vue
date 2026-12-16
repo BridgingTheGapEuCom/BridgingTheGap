@@ -12,8 +12,7 @@
 
       <div v-if="event" class="stream-meta">
         <span>{{ formattedDate }}</span>
-        <span v-if="dateDetails?.startTime">{{ dateDetails.startTime }}</span>
-        <span v-if="dateDetails?.timezone">{{ dateDetails.timezone }}</span>
+        <span>{{ displayTimeRange(event) }}</span>
         <a v-if="linkedInUrl" :href="linkedInUrl" rel="noopener noreferrer" target="_blank">
           <SvgIcon :path="mdiLinkedin" :size="19" type="mdi" />
           LinkedIn
@@ -233,7 +232,7 @@
 import SvgIcon from '@jamescoyle/vue-icon'
 import { mdiClose, mdiLinkedin, mdiMagnify, mdiYoutube } from '@mdi/js'
 import type { ComponentPublicInstance } from 'vue'
-import type { Event, EventDetailsDate, EventSpeaker, TranscriptLine } from '~/Types/Event'
+import type { Event, EventSpeaker, TranscriptLine } from '~/Types/Event'
 import { resolveStreamSpeakerPhoto } from '~/utils/streamEvent'
 
 const props = defineProps<{
@@ -285,15 +284,10 @@ const byline = computed(() => {
     parts.push(`Hosted by ${formatNames(hosts.value.map(({ name }) => name))}`)
   return parts.join(' · ')
 })
-const dateDetails = computed<EventDetailsDate | undefined>(() => {
-  const detail = props.event?.details.date
-  if (detail && typeof detail === 'object' && 'startTime' in detail) return detail
-  return undefined
-})
-const formattedDate = computed(() => {
-  if (!props.event?.date) return ''
-  return new Intl.DateTimeFormat('en-GB', { dateStyle: 'long' }).format(new Date(props.event.date))
-})
+const { displayStart, displayTimeRange } = useEventTime()
+const formattedDate = computed(() =>
+  props.event ? displayStart(props.event).setLocale('en-GB').toFormat('d LLLL yyyy') : ''
+)
 const linkedInUrl = computed(() => normalizeUrl(props.event?.LN))
 const youtubeUrl = computed(() =>
   props.videoId ? `https://www.youtube.com/watch?v=${props.videoId}` : normalizeUrl(props.event?.YT)

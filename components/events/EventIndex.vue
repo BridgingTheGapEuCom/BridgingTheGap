@@ -9,8 +9,8 @@
             :aria-current="eventAnchor(event) === activeAnchor ? 'location' : undefined"
             @click.prevent="$emit('navigate', eventAnchor(event))"
           >
-            <time :datetime="eventStart(event).toISO() ?? String(event.date)">
-              {{ eventStart(event).toFormat('dd') }}
+            <time :datetime="displayStart(event).toISO() ?? String(event.date)">
+              {{ displayStart(event).toFormat('dd') }}
             </time>
             <span>{{ event.name }}</span>
           </a>
@@ -22,9 +22,10 @@
 
 <script lang="ts" setup>
 import type { Event } from '~/Types/Event'
-import { eventAnchor, eventStart } from '~/utils/events'
+import { eventAnchor } from '~/utils/events'
 
 const props = defineProps<{ events: Event[]; activeAnchor?: string }>()
+const { displayStart } = useEventTime()
 const eventLocale = inject<Readonly<Ref<string>>>(
   'eventLocale',
   computed(() => 'en')
@@ -35,7 +36,7 @@ defineEmits<{ navigate: [anchor: string] }>()
 const groups = computed(() => {
   const grouped = new Map<string, Event[]>()
   for (const event of props.events) {
-    const label = eventStart(event).setLocale(eventLocale.value).toFormat('LLLL yyyy')
+    const label = displayStart(event).setLocale(eventLocale.value).toFormat('LLLL yyyy')
     grouped.set(label, [...(grouped.get(label) ?? []), event])
   }
   return [...grouped].map(([label, events]) => ({ label, events }))

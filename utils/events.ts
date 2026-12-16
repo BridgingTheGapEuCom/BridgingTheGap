@@ -3,6 +3,9 @@ import type { Event, EventDetailsDate, EventDetailsLink } from '~/Types/Event'
 import { EventDetailTypes, EventType } from '~/Types/Event'
 import { truncateDescription } from '~/utils/seo'
 
+/** Times in events.json are Polish local time (CET/CEST) unless an event sets its own timezone. */
+export const EVENT_ZONE = 'Europe/Warsaw'
+
 export function eventDateDetails(event: Event): EventDetailsDate {
   return event.details[EventDetailTypes.Date] as EventDetailsDate
 }
@@ -42,7 +45,7 @@ export function normalizeExternalUrl(url: string): string {
 }
 
 function eventZone(details: EventDetailsDate): string {
-  return details.timezone?.replace(/^GMT(?=[+-]\d{1,2}$)/, 'UTC') || 'UTC'
+  return details.timezone?.replace(/^GMT(?=[+-]\d{1,2}$)/, 'UTC') || EVENT_ZONE
 }
 
 export function eventEnd(event: Event): DateTime {
@@ -70,13 +73,18 @@ export function isStreamRecorded(event: Event): boolean {
 
 const ONLINE_PLACE = /online|live stream|virtual|webinar/i
 
+export function isOnlineEvent(event: Event): boolean {
+  const place = typeof event.details.place === 'string' ? event.details.place : ''
+  return ONLINE_PLACE.test(place) || event.eventType === EventType.Stream || !place
+}
+
 /**
  * schema.org Event for search engines (Google event rich results).
  * Online events get a VirtualLocation; anything else is treated as an in-person Place.
  */
 export function eventSchema(event: Event, pageUrl: string, siteUrl: string, organizer: object) {
   const place = typeof event.details.place === 'string' ? event.details.place : ''
-  const isOnline = ONLINE_PLACE.test(place) || event.eventType === EventType.Stream || !place
+  const isOnline = isOnlineEvent(event)
   const registrationLink = (event.details.eventLink as EventDetailsLink | undefined)?.link
   const onlineUrl = event.LN || event.YT || registrationLink || pageUrl
   const absolute = (path: string) =>
