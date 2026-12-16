@@ -19,7 +19,7 @@
         <div class="event-kicker">
           <span class="event-type">{{ event.eventType }}</span>
           <span>{{ formatDateRange }}</span>
-          <span>{{ details.startTime }}–{{ details.endTime }} {{ timezone }}</span>
+          <span>{{ displayTimeRange(event) }}</span>
         </div>
         <h2 :id="`${anchor}-title`">{{ event.name }}</h2>
       </div>
@@ -36,8 +36,9 @@
 </template>
 
 <script lang="ts" setup>
+import { DateTime } from 'luxon'
 import type { Event } from '~/Types/Event'
-import { eventDateDetails, eventStart } from '~/utils/events'
+import { eventDateDetails } from '~/utils/events'
 
 const props = defineProps<{ event: Event; anchor: string; active: boolean }>()
 const eventLocale = inject<Readonly<Ref<string>>>(
@@ -46,29 +47,30 @@ const eventLocale = inject<Readonly<Ref<string>>>(
 )
 
 const details = computed(() => eventDateDetails(props.event))
-const start = computed(() => eventStart(props.event))
-const timezone = computed(() => details.value.timezone || 'UTC')
+const { displayStart, displayTimeRange } = useEventTime()
+const start = computed(() => displayStart(props.event))
 const formatDateRange = computed(() => {
   const startLabel = start.value
     .setLocale(eventLocale.value)
     .toLocaleString({ day: 'numeric', month: 'long', year: 'numeric' })
   if (details.value.endDate === details.value.startDate) return startLabel
 
-  const end = start.value.set({
-    year: Number(details.value.endDate.slice(0, 4)),
-    month: Number(details.value.endDate.slice(5, 7)),
-    day: Number(details.value.endDate.slice(8, 10))
-  })
+  // Start of the last day's session, shifted along with the first one
+  const days = DateTime.fromISO(details.value.endDate).diff(
+    DateTime.fromISO(details.value.startDate),
+    'days'
+  ).days
+  const end = start.value.plus({ days: Math.round(days) })
   return `${startLabel} – ${end
     .setLocale(eventLocale.value)
     .toLocaleString({ day: 'numeric', month: 'long', year: 'numeric' })}`
 })
 
-function formatDay(date: ReturnType<typeof eventStart>) {
+function formatDay(date: DateTime) {
   return date.toFormat('dd')
 }
 
-function formatMonth(date: ReturnType<typeof eventStart>) {
+function formatMonth(date: DateTime) {
   return date.setLocale(eventLocale.value).toFormat('LLL').toLocaleUpperCase(eventLocale.value)
 }
 </script>

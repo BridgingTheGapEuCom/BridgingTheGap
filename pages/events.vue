@@ -52,7 +52,14 @@
 import { DateTime } from 'luxon'
 import { EventType, type Event } from '~/Types/Event'
 import eventsData from '~/events.json'
-import { chronologicalEvents, eventAnchor, eventEnd, eventSchema, eventStart } from '~/utils/events'
+import {
+  chronologicalEvents,
+  EVENT_ZONE,
+  eventAnchor,
+  eventEnd,
+  eventSchema,
+  eventStart
+} from '~/utils/events'
 import { PUBLISHER_SCHEMA, SITE_URL } from '~/utils/seo'
 
 type EventTypeFilter = EventType | 'all'
@@ -90,7 +97,8 @@ useHead({
       )
     }))
 })
-const now = DateTime.utc()
+const { displayStart } = useEventTime()
+const now = DateTime.now().setZone(EVENT_ZONE)
 const defaultStart = now.startOf('month')
 const queryValue = (value: unknown) =>
   Array.isArray(value) ? String(value[0] ?? '') : String(value ?? '')
@@ -196,7 +204,7 @@ let isExtendingRange = false
 let rangeExtensionEndTimer: number | undefined
 
 function monthForEvent(event?: Event) {
-  const start = event ? eventStart(event) : now
+  const start = event ? displayStart(event) : now
   return new Date(Date.UTC(start.year, start.month - 1, 1))
 }
 
@@ -278,7 +286,7 @@ function setEventType(eventType: EventTypeFilter) {
 async function updateDisplayedMonth(month: Date) {
   const monthStart = DateTime.fromObject(
     { year: month.getUTCFullYear(), month: month.getUTCMonth() + 1, day: 1 },
-    { zone: 'utc' }
+    { zone: EVENT_ZONE }
   )
   await extendRangeStart(monthStart)
   displayedMonth.value = month

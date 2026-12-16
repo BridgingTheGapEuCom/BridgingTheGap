@@ -85,7 +85,7 @@
 
 <script lang="ts" setup>
 import { EventType, type Event } from '~/Types/Event'
-import { eventAnchor, eventStart } from '~/utils/events'
+import { eventAnchor } from '~/utils/events'
 
 type EventTypeFilter = EventType | 'all'
 
@@ -108,6 +108,7 @@ const emit = defineEmits<{
 }>()
 
 const mobileOpen = ref(false)
+const { displayStart } = useEventTime()
 const eventLocale = inject<Readonly<Ref<string>>>(
   'eventLocale',
   computed(() => 'en')
@@ -125,7 +126,7 @@ const eventTypeOptions = computed(() => [
 ])
 const activeLabel = computed(() => {
   if (!activeEvent.value) return 'Browse the event calendar'
-  return `${eventStart(activeEvent.value).setLocale(eventLocale.value).toFormat('d LLL')} — ${activeEvent.value.name}`
+  return `${displayStart(activeEvent.value).setLocale(eventLocale.value).toFormat('d LLL')} — ${activeEvent.value.name}`
 })
 
 function onToggle(event: globalThis.Event) {

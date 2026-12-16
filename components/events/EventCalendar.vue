@@ -23,7 +23,7 @@
 <script lang="ts" setup>
 import 'v-calendar/style.css'
 import type { Event } from '~/Types/Event'
-import { eventAnchor, eventStart } from '~/utils/events'
+import { eventAnchor } from '~/utils/events'
 
 const props = defineProps<{
   events: Event[]
@@ -53,10 +53,18 @@ const eventLocale = inject<Readonly<Ref<string>>>(
 )
 const isDark = computed(() => darkTheme.value)
 
+const { displayStart } = useEventTime()
+
+// v-calendar works in browser-local days, so rebuild the displayed day as a local date
+function calendarDay(event: Event) {
+  const { year, month, day } = displayStart(event)
+  return new Date(year, month - 1, day)
+}
+
 const attributes = computed(() =>
   props.events.map((event) => ({
     key: eventAnchor(event),
-    dates: eventStart(event).toJSDate(),
+    dates: calendarDay(event),
     dot:
       eventAnchor(event) === props.activeAnchor
         ? { class: 'active-event-dot', style: { backgroundColor: 'var(--editorial-text)' } }
@@ -83,7 +91,7 @@ watch(calendar, (instance) => {
 
 function selectDay(day: { date: Date }) {
   const selected = props.events.find((event) => {
-    const start = eventStart(event)
+    const start = displayStart(event)
     return (
       start.year === day.date.getFullYear() &&
       start.month === day.date.getMonth() + 1 &&
