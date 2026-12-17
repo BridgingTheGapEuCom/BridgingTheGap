@@ -2259,5 +2259,41 @@
         "isHost": true
       }
     ]
+  },
+  {
+    "name": "MCP, Avoiding the SOA Trap",
+    "eventId": "03BWUw",
+    "img": "/events/Webinar_MCP_Avoiding_the_SOA_Trap.webp",
+    "description": "Model Context Protocol (MCP) is an open-source standard that allows A.I. agents and LLMs to connect with external sources. Essentially, A.I. agents use MCP as an integration hub to connect to data sources, tools, and even systems. Sound familiar? It should, because it’s very similar to the goals of Service-Oriented Architecture (SOA) back in the mid 2000’s. Those who experienced the SOA bubble know all to well how that turned out (hint: not good). In this provocative talk Mark Richards and Karol Skrzymowski explain how to avoid the SOA trap with MCP by describing the proper way to integrate MCP and A.I. agents into your ecosystem.\n\nWhat will you learn:\n• History of SOA and why it became an antipattern\n• What is MCP and how does it work in an integration environment?\n• MCP tools and business logic\n• The intersection of MCP and Integration Architecture\n• How to avoid the SOA trap with MCP",
+    "date": "2027-01-27",
+    "eventType": "Webinar",
+    "tags": ["Webinar"],
+    "speakers": [
+      {
+        "name": "Karol Skrzymowski",
+        "role": "Integration Architect",
+        "photo": "/Karol_portrait.webp",
+        "isHost": true
+      },
+      {
+        "name": "Mark Richards",
+        "role": "Founder @ DeveloperToArchitect.com, Published Author",
+        "photo": "/streams/Mark_Richards.webp"
+      }
+    ],
+    "details": {
+      "date": {
+        "type": "date",
+        "startDate": "2027-01-27",
+        "endDate": "2027-01-27",
+        "startTime": "19:00",
+        "endTime": "21:00"
+      },
+      "place": "Live Stream on LinkedIn and YouTube",
+      "eventTopic": "MCP and how to avoid the hurdles of ",
+      "eventType": "Live Stream Webinar"
+    },
+    "LN": "https://www.linkedin.com/events/7539298567660871682/",
+    "YT": "https://youtube.com/live/muewkJ1175k"
   }
 ]
